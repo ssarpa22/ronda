@@ -33,7 +33,7 @@ R56 investigó software para clínicas y consultorios veterinarios. Un comparado
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R56 — software para clínicas y consultorios veterinarios](../01-rondas/50-59/r56-software-veterinarias.md).
+Documento: [R56 — software para clínicas y consultorios veterinarios](../01-rubros/05-salud-y-ciencias-de-vida/r56-software-veterinarias.md).
 
 ## Investigación anterior: R55
 R55 investigó software para mandatarios y gestorías del automotor. La DNRPA mantiene SITE y un portal específico para mandatarios. Se encontraron Argestor (ARS 24.900–49.900/mes), Gestor AR (ARS 39.900/mes o ARS 379.900/año), Gestoría Automotor (ARS 15.999–49.999/mes) y Autoforms (planes anuales por volumen). Multita ofrece una herramienta complementaria de consulta/cotización de multas desde ARS 49.000/mes. Las funciones cubren trámites, clientes, vehículos, formularios, presupuestos, liquidaciones, caja, delegación, WhatsApp y portal.
@@ -42,7 +42,7 @@ R55 investigó software para mandatarios y gestorías del automotor. La DNRPA ma
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R55 — mandatarios y gestorías del automotor](../01-rondas/50-59/r55-mandatarios-gestorias-automotor.md).
+Documento: [R55 — mandatarios y gestorías del automotor](../01-rubros/03-comercio-finanzas-y-administracion/r55-mandatarios-gestorias-automotor.md).
 
 ## Última investigación anterior: R46
 R46 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
@@ -53,7 +53,7 @@ R46 investigó operadores de alquiler de baños químicos y sanitarios portátil
 
 **Límites:** investigación secundaria; compras públicas prueban demanda del servicio, no demanda de software. Sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R46 — baños químicos y sanitarios portátiles](../01-rondas/40-49/r46-banos-quimicos-y-sanitarios-portatiles.md).
+Documento: [R46 — baños químicos y sanitarios portátiles](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r46-banos-quimicos-y-sanitarios-portatiles.md).
 
 ## Antecedente: R45
 R45 investigó empresas de control de plagas y fumigación. ANMAT regula productos domisanitarios y ciertos establecimientos según tipo de actividad y circulación interjurisdiccional; esto no equivale a una habilitación universal de aplicadores. Se identificaron PlagasApp, Emplag, Auvo, AteneaSoft, BCentral.tech, FumControl, Central MIP y FumiSYS.
@@ -64,7 +64,7 @@ R45 investigó empresas de control de plagas y fumigación. ANMAT regula product
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R45 — control de plagas y fumigación](../01-rondas/40-49/r45-control-plagas-y-fumigacion.md).
+Documento: [R45 — control de plagas y fumigación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r45-control-plagas-y-fumigacion.md).
 
 ## Antecedente: R44
 R44 investigó autoescuelas y academias de conducción. La Ley 2148 de CABA incluye registros de alumnos, vehículos e instructores, seguro y requisitos de dotación; no se extrapolan esas reglas a otras jurisdicciones. Se identificaron Drivia, Volante by Kopia, 4driving, Vialsys, Digital Nexo, Mi Escuela de Manejo Digital, ManejoTotal, ConduceMax y CEACloud.
@@ -75,7 +75,7 @@ R44 investigó autoescuelas y academias de conducción. La Ley 2148 de CABA incl
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R44 — autoescuelas y academias de conducción](../01-rondas/40-49/r44-autoescuelas-y-academias-conduccion.md).
+Documento: [R44 — autoescuelas y academias de conducción](../01-rubros/07-servicios-operativos-y-profesionales/r44-autoescuelas-y-academias-conduccion.md).
 
 ## Antecedente: R43
 R43 investigó talleres de reparación, servicios técnicos de electrónica/electrodomésticos y centros autorizados. Se revisaron la Ley 24.240, un directorio de services oficiales y la oferta de SAT Global, Mendly, STApp, SST 2.5, Nixora, Flicty, Fixtrack, Kontto y Líder Gestión.
@@ -86,7 +86,7 @@ R43 investigó talleres de reparación, servicios técnicos de electrónica/elec
 
 **Límites:** investigación secundaria; sin entrevistas propias, pruebas funcionales, pilotos, clientes ni pagos. Métricas de proveedores no auditadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R43 — servicios técnicos y talleres de reparación](../01-rondas/40-49/r43-servicios-tecnicos-y-talleres-reparacion.md).
+Documento: [R43 — servicios técnicos y talleres de reparación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r43-servicios-tecnicos-y-talleres-reparacion.md).
 
 ## Antecedente: R42
 R42 investigó cocherías, empresas funerarias, planes de previsión y administración de cementerios. Se encontraron requisitos operativos y documentales en normativa, beneficios de entidades y pliegos públicos. La competencia incluye JKMATE, GEFU/LogTech, SFUN, FuneDev y Kindred para funerarias; SAIP, CiviTEC y SIGeMi para cementerios, además de opciones internacionales.
@@ -97,7 +97,7 @@ R42 investigó cocherías, empresas funerarias, planes de previsión y administr
 
 **Límites:** investigación secundaria; no hubo entrevistas, pruebas funcionales, pilotos, clientes ni pagos. Las capacidades de proveedores son declaraciones comerciales; precios de competidores se tomaron de fuentes secundarias cuando no estaban publicados en primera parte. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R42 — servicios funerarios y gestión de cementerios](../01-rondas/40-49/r42-servicios-funerarios-y-gestion-cementerios.md).
+Documento: [R42 — servicios funerarios y gestión de cementerios](../01-rubros/07-servicios-operativos-y-profesionales/r42-servicios-funerarios-y-gestion-cementerios.md).
 
 ## Antecedente: R41
 R41 investigó lavanderías industriales y trazabilidad de ropa hospitalaria. Un pliego del Hospital del Bicentenario de Esteban Echeverría incluyó inventario por sector, movimientos, vida útil, envíos a lavandería externa, control de cargas y alertas por demoras. Lavadero Berazategui publica trazabilidad RFID; SMG Laundry describe un sistema propio; HID Acuity, Asis Idtrak y Tecnoimagen/Ibernex publican soluciones específicas.
@@ -106,7 +106,7 @@ R41 investigó lavanderías industriales y trazabilidad de ropa hospitalaria. Un
 
 **Pregunta residual:** conciliación independiente de cantidades, faltantes, daños, tiempos y reclamos entre hospitales y lavanderías que usan sistemas incompatibles. Es una hipótesis sin validación.
 
-Documento: [R41 — lavanderías industriales y trazabilidad textil](../01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md).
+Documento: [R41 — lavanderías industriales y trazabilidad textil](../01-rubros/07-servicios-operativos-y-profesionales/r41-lavanderias-industriales-trazabilidad-textil.md).
 
 ## Antecedente: R40
 R40 investigó empresas de seguridad privada que coordinan guardias, turnos, reemplazos, asistencia, rondas y novedades. La Auditoría General de la Ciudad de Buenos Aires publicó en marzo de 2026 un informe sobre el ejercicio 2024 que describe control de cobertura, inspecciones físicas, verificación de dotación y actas; informa 30 verificadores y alrededor de 90 inspecciones diarias.
@@ -129,7 +129,7 @@ La competencia vertical es amplia: Softnik, Guarnic, CGuardPro y Rondas Pro publ
 
 **Límites:** investigación secundaria; claims privados no auditados; registros GBA no son censo nacional; alcance de SIMEL sujeto a Ley 24.051. Licitaciones son de servicios, no software. Sin entrevistas, pruebas, pilotos ni pagos; sin estimaciones TAM/MRR/ROI.
 
-Documento: [R48 — residuos patogénicos y trazabilidad](../01-rondas/40-49/r48-residuos-patogenicos-trazabilidad.md).
+Documento: [R48 — residuos patogénicos y trazabilidad](../01-rubros/06-ambiente-servicios-publicos-y-energia/r48-residuos-patogenicos-trazabilidad.md).
 
 ## Investigación anterior: R47 — cooperativas de agua potable
 
@@ -143,7 +143,7 @@ R47 investigó cooperativas argentinas proveedoras de agua potable. Un relevamie
 
 **Límites:** investigación secundaria; UNLP 2022 y OCDE/SIPH 2016 son referencias históricas. Claims de proveedores no auditados. Sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R47 — cooperativas de agua potable](../01-rondas/40-49/r47-cooperativas-agua-potable.md).
+Documento: [R47 — cooperativas de agua potable](../01-rubros/06-ambiente-servicios-publicos-y-energia/r47-cooperativas-agua-potable.md).
 
 ## Gates para autorizar desarrollo
 1. Cinco empresas confirman el mismo dolor concreto.
@@ -173,7 +173,7 @@ R49 investigó empresas que alquilan equipamiento médico domiciliario e institu
 
 **Límites:** investigación secundaria; no hubo entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. No se propone MVP.
 
-Documento: [R49 — alquiler de equipamiento médico domiciliario](../01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md).
+Documento: [R49 — alquiler de equipamiento médico domiciliario](../01-rubros/05-salud-y-ciencias-de-vida/r49-alquiler-equipamiento-medico-domiciliario.md).
 
 
 ## Última investigación: R50
@@ -190,7 +190,7 @@ R50 investigó empresas argentinas de mantenimiento y recarga de extintores.
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros. Los importes de licitaciones son por servicios, no software.
 
-Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/50-59/r50-mantenimiento-recarga-extintores.md).
+Documento: [R50 — mantenimiento y recarga de extintores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r50-mantenimiento-recarga-extintores.md).
 
 
 ## Última investigación: R51 — laboratorios de calibración metrológica
@@ -207,7 +207,7 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/50-59/r5
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y claims de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R51 — laboratorios de calibración metrológica](../01-rondas/50-59/r51-laboratorios-calibracion-metrologica.md).
+**Documento:** [R51 — laboratorios de calibración metrológica](../01-rubros/01-industria-manufactura-y-calidad/r51-laboratorios-calibracion-metrologica.md).
 
 
 ## Última investigación: R52 — laboratorios de análisis clínicos y bioquímicos
@@ -224,7 +224,7 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/50-59/r5
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. El PAL no es censo completo; el directorio privado no es registro oficial. Los precios y capacidades son declaraciones de proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/50-59/r52-laboratorios-analisis-clinicos.md).
+**Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rubros/05-salud-y-ciencias-de-vida/r52-laboratorios-analisis-clinicos.md).
 
 
 ## Última investigación: R53
@@ -236,7 +236,7 @@ R53 investigó software para profesionales independientes y consultoras argentin
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No hay censo fiable actual de consultoras/profesionales compradores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R53 — software para profesionales y consultoras de Higiene y Seguridad](../01-rondas/50-59/r53-consultoras-higiene-seguridad.md).
+Documento: [R53 — software para profesionales y consultoras de Higiene y Seguridad](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r53-consultoras-higiene-seguridad.md).
 
 
 ## Última investigación: R54
@@ -248,4 +248,4 @@ R54 investigó software para empresas conservadoras y mantenedoras argentinas de
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Precios/capacidades son declaraciones comerciales. El listado CAA no es censo; la normativa CABA no se extrapola a todo el país. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R54 — empresas conservadoras de ascensores](../01-rondas/50-59/r54-empresas-conservadoras-ascensores.md).
+Documento: [R54 — empresas conservadoras de ascensores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r54-empresas-conservadoras-ascensores.md).

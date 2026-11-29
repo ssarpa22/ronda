@@ -5,39 +5,34 @@
 **Vertical aprobada:** ninguna.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
-Ronda es un repositorio de investigación para encontrar oportunidades de software B2B con compradores identificables, problemas repetidos, competencia analizada y evidencia de presupuesto o compromiso de pago. Un NO-GO descarta la formulación investigada, no necesariamente todo un sector.
+Ronda busca oportunidades de software B2B con compradores identificables, problemas repetidos, competencia analizada y evidencia de presupuesto o compromiso de pago. Un NO-GO descarta la formulación investigada, no necesariamente todo un sector.
 
 ## Empezá por acá
+1. [Índice general](docs/README.md)
+2. [Investigaciones ordenadas por rubro](docs/01-rubros/README.md)
+3. [Estado actual y decisiones](docs/02-seguimiento/estado-actual.md)
+4. [Registro cronológico](docs/02-seguimiento/registro-de-avances.md)
+5. [Roadmap](docs/02-seguimiento/roadmap.md)
+6. [Validación comercial](docs/03-validacion/validacion-comercial.md)
 
-1. **[Índice general](docs/README.md)** — mapa completo del repositorio y acceso a todas las rondas.
-2. **[Estado actual](docs/02-seguimiento/estado-actual.md)** — decisiones, hipótesis abiertas y última investigación.
-3. **[Registro de avances](docs/02-seguimiento/registro-de-avances.md)** — cronología detallada de las rondas.
-4. **[Roadmap](docs/02-seguimiento/roadmap.md)** — etapas y criterios para avanzar.
-5. **[Validación comercial](docs/03-validacion/validacion-comercial.md)** — gates mínimos antes de desarrollar.
-6. **[Investigación transversal](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — línea de análisis sobre informalidad y brecha digital.
-7. **[R56 — software veterinario](docs/01-rondas/50-59/r56-software-veterinarias.md)** — último NO-GO documentado.
+## Organización
+| Carpeta | Contenido |
+|---|---|
+| `docs/00-marco/` | Marco de investigación, compradores, competencia y criterios |
+| `docs/01-rubros/` | Rondas clasificadas por rubro o problema investigado |
+| `docs/02-seguimiento/` | Estado, cronología y roadmap |
+| `docs/03-validacion/` | Criterios y plan de validación |
+| `docs/` (raíz) | Material histórico ampliado pendiente de consolidación |
 
-## Criterios para autorizar desarrollo
+El número de ronda se conserva en los nombres de archivo, pero las carpetas se organizan por tema. Los documentos históricos se mantienen: no se elimina información por asumir que es duplicada.
 
-No se desarrolla un MVP hasta cumplir, como mínimo:
+La investigación específica de la herramienta docente está en [TeachMe](https://github.com/ssarpa22/teachme), repositorio independiente.
 
+## Gates para autorizar desarrollo
 - 5 empresas confirman el mismo dolor operativo concreto.
 - 3 pilotos con datos reales y autorización.
 - 2 compromisos explícitos de pago.
 
-Estos son umbrales de decisión, no resultados alcanzados. Hasta el corte indicado no hay entrevistas propias, pilotos, clientes, pagos ni contactos comerciales documentados. La investigación es secundaria: las páginas de proveedores prueban oferta declarada, no ventas, satisfacción ni resultados independientes.
-
-## Estructura
-
-| Ruta | Contenido |
-|---|---|
-| [docs/00-marco/](docs/00-marco/) | Tesis, compradores, mercado, competencia y criterios transversales |
-| [docs/01-rondas/](docs/01-rondas/) | Investigaciones completas, agrupadas por decenas |
-| [docs/02-seguimiento/](docs/02-seguimiento/) | Estado, registro cronológico y roadmap |
-| [docs/03-validacion/](docs/03-validacion/) | Gates y plan de validación |
-
-La investigación específica de la herramienta docente está separada en [TeachMe](https://github.com/ssarpa22/teachme); no forma parte de Ronda.
-
-Los documentos puente antiguos que permanecen directamente en `docs/` se conservan para no romper enlaces históricos. El contenido vigente está en las carpetas temáticas indicadas en el índice.
+Son umbrales de decisión, no resultados alcanzados. No hay entrevistas propias, pilotos, clientes ni pagos documentados.
 
 **Última actualización:** 2026-11-29.
