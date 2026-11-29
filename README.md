@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 22 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 23 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -40,7 +40,7 @@ Esto es una hipótesis de investigación, no un producto aprobado. ServiCentral 
 
 Se encontraron requisitos documentales concretos en pliegos del IOSFA y una auditoría de AGCBA que documenta dispersión de archivos, planillas no normalizadas, problemas de trazabilidad y seguimiento de reclamos en la gestión pública del control de plagas. También se identificó un caso comercial publicado por ServiCentral donde un proveedor de control de plagas habría pasado de Excel/WhatsApp/papel a su sistema.
 
-Estas fuentes prueban que el proceso puede ser complejo y que existe competencia especializada. **No prueban** que las empresas privadas tengan el mismo problema, que estén insatisfechas con su software ni que pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
+Estas fuentes prueban que ciertos procesos pueden ser complejos y que existe competencia especializada. Las rondas posteriores también encontraron procesos reales en RMA, conciliación de cobranzas y otros segmentos, pero con cobertura competitiva relevante. **Nada de esto prueba** que exista una brecha rentable ni que los compradores pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
 
 ## Documentación
 
@@ -64,7 +64,7 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 - [Decimoctava ronda: portales END e intercambio de informes](docs/decimoctava-ronda-portales-end-intercambio-informes-cierre-documental-2026-11-29.md)
 - [Decimonovena ronda: evidencia real del flujo multi-proveedor END](docs/decimonovena-ronda-multiproveedor-end-y-validacion-del-dolor-2026-11-29.md)
 - [Vigésima ronda: comparación entre limpieza, estudios contables y consorcios](docs/vigesima-ronda-comparacion-limpieza-contable-consorcios-2026-11-29.md)
-- [Vigésima segunda ronda: RMA, garantías y devoluciones B2B](docs/vigesimosegunda-ronda-rma-garantias-devoluciones-b2b-argentina-2026-11-29.md)
+- [Vigésima segunda ronda: RMA, garantías y devoluciones B2B](docs/vigesimosegunda-ronda-rma-garantias-devoluciones-b2b-argentina-2026-11-29.md)\n- [Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B](docs/vigesimotercera-ronda-conciliacion-cuentas-corrientes-cobranzas-b2b-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
