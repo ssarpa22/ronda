@@ -9,7 +9,8 @@
 | Software genérico de rendición de reparto | NO-GO | ERP y apps argentinas cubren remitos, POD, entregas parciales, devoluciones, cobranzas y cierre |
 | Cadena de frío | En observación | Fallas regulatorias documentadas; falta evidencia independiente de brecha en compradores pequeños |
 | Confianza, cobro y disputas entre dadores y transportistas | Hipótesis abierta | Dolor sectorial señalado; falta determinar causa económica y solución no cubierta |
-| Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |\n| Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
+| Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |
+| Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
 
 ## Última investigación: R39
 R39 probó la hipótesis residual de conciliación entre distribuidor, ERP, transportista tercerizado y POD. El BID/UNSAM/Gobierno de CABA documentó en 2022 que operadores entrevistados ya usaban apps de entrega pero seguían cuestionando los remitos físicos firmados y sus demoras de rendición. Un trabajo académico de 2014 sobre Arcor Arroyito documentó rechazos por canales informales, remitos extraviados y demoras de más de 10 días en ciertos casos para localizar documentación y tramitar créditos. Reddit aporta una señal internacional individual reciente.
