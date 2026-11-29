@@ -491,3 +491,24 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, acceso a datos privados, clientes ni pagos. Avisos laborales prueban tareas, no presupuesto ni insatisfacción. Páginas comerciales prueban oferta publicada, no adopción o satisfacción. No se estimó TAM ni MRR.
 
 **Documento:** [Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B](vigesimotercera-ronda-conciliacion-cuentas-corrientes-cobranzas-b2b-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima cuarta ronda: control de liquidaciones, pesajes y mermas de granos
+
+**Trabajo realizado:** revisión de guías de control para productores, normativa y estándares de calidad de granos, oferta de auditoría independiente de liquidaciones y competencia de software vertical para acopios.
+
+**Hallazgos principales:**
+- La Sociedad Rural de Rosario recomienda controlar pesajes de destino, calidad por camión, acondicionamiento, mermas, fletes, precio y liquidación final; enumera diferencias entre balanzas y pérdidas de transporte, calidad y acondicionamiento.
+- Una nota de El Economista plantea que las diferencias entre precio vendido, liquidado y cobrado pueden pasar inadvertidas durante la cosecha y recomienda revisar kilos, humedad, mermas, fletes, comisiones, almacenaje y gastos.
+- Las normas de la Cámara Arbitral de Cereales/BCR y la Resolución 1075/1994 establecen tolerancias, bonificaciones, rebajas, fórmulas y métodos de muestreo específicos por cultivo. El control requiere aplicar la norma y el contrato correcto, no una regla universal.
+- SRI ofrece públicamente auditar LPG/1116A, cartas de porte, contratos, certificados de calidad y depósito para detectar mermas, diferencias de peso, fletes y comisiones; cobra un porcentaje sólo sobre dinero recuperado. Es señal de oferta comercial directa, pero no se verificaron clientes, recuperos ni resultados independientes.
+- Agrolify, Mantis, Physis, America GIS/AGIS, X-AGRO, Arballon+ y Nodo Granos publican soluciones verticales que cubren partes amplias o el circuito completo de acopio: balanza, calidad, mermas, contratos, certificaciones, liquidaciones, cuentas corrientes y portales.
+- La normativa de ARCA estructura las certificaciones y liquidaciones oficiales, pero no demuestra demanda por una capa adicional.
+
+**Decisión:** NO-GO para crear otro ERP de acopios o sistema genérico de liquidaciones. Mantener como hipótesis una herramienta independiente de auditoría preventiva para productores, sin autorizar desarrollo. La oportunidad es más concreta que otras investigadas, pero ya existe al menos un servicio especializado (SRI) y no hay evidencia independiente de frecuencia, recuperos, adopción ni disposición a pagar por software.
+
+**Próximo paso:** investigar la oferta de auditoría independiente: SRI y posibles competidores/asesores; buscar casos verificables, metodología, resultados y si la revisión se puede estandarizar con documentos y reglas o requiere criterio experto caso por caso. No contactar a nadie ni iniciar MVP sin autorización.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Guías y normas prueban relevancia de controles, no frecuencia estadística de errores. Webs comerciales prueban oferta publicada, no resultados independientes. No se estimó TAM, MRR ni montos recuperables.
+
+**Documento:** [Vigésima cuarta ronda: control de liquidaciones, pesajes y mermas de granos](vigesimocuarta-ronda-control-liquidaciones-pesajes-mermas-granos-argentina-2026-11-29.md).
