@@ -1005,3 +1005,20 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Claims de proveedores no equivalen a resultados independientes; la comparación de SFUN tiene interés comercial explícito. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables.
 
 **Documento:** [R42 — servicios funerarios y gestión de cementerios](../01-rondas/40-49/r42-servicios-funerarios-y-gestion-cementerios.md).
+
+
+## 2026-11-29 — R43: servicios técnicos y talleres de reparación
+
+**Pregunta:** ¿los talleres de reparación, servicios técnicos de electrónica/electrodomésticos y centros autorizados tienen una brecha operativa actual que no esté bien cubierta por software?
+
+**Evidencia de proceso:** la Ley 24.240 establece garantías legales y reglas de reparación/documentación. Un directorio comercial consultado lista 41 services oficiales/centros autorizados en categorías de electrodomésticos, climatización y TV; no es una estadística exhaustiva ni una medición de reclamos. SAT Global describe un flujo de recepción, diagnóstico, presupuesto, reparación, repuestos, seguimiento, entrega y cobro, y declara problemas como equipos demorados/extraviados, consultas repetitivas y diferencias de stock. Sus porcentajes de beneficio no tienen metodología pública y no se toman como evidencia independiente.
+
+**Auditoría competitiva:** SAT Global publica módulos para pequeños talleres, empresas medianas, redes multisucursal y centros oficiales/autorizados, incluyendo garantías de fabricantes, certificados, diagnóstico y expediente digital. Mendly publica reparaciones, presupuestos, fotos, seguimiento y plan de ARS 39.999/mes; declara haber hablado con cerca de 200 talleres de Mar del Plata, sin publicar metodología/resultados. STApp publica plan gratuito hasta 30 reparaciones y plan Profesional de ARS 19.999/mes con WhatsApp, stock, presupuestos y ARCA. SST 2.5, Nixora, Flicty, Fixtrack, Kontto y Líder Gestión completan una oferta local amplia.
+
+**Brechas examinadas:** órdenes y seguimiento, presupuestos/diagnóstico/repuestos/caja, garantías, operación multisucursal y conciliación de garantías fabricante–service. Los primeros cuatro flujos están cubiertos por productos existentes; la conciliación de garantías queda como hipótesis, pero no se encontraron fuentes independientes que demuestren frecuencia, impacto económico o falta de cobertura.
+
+**Decisión:** NO-GO para software genérico de talleres/servicios técnicos, órdenes de reparación, seguimiento, stock, caja, garantías o centros autorizados. La competencia es amplia y SAT Global cubre explícitamente el subsegmento autorizado. No se identificó una brecha demostrada que justifique otro producto.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, altas en demos, pilotos, clientes ni pagos. Métricas y beneficios de proveedores son claims comerciales. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables.
+
+**Documento:** [R43 — servicios técnicos y talleres de reparación](../01-rondas/40-49/r43-servicios-tecnicos-y-talleres-reparacion.md).
