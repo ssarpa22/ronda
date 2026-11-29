@@ -8,7 +8,7 @@ Este índice organiza la investigación sin resumir ni reemplazar los documentos
 - [Roadmap y criterios de salida](02-seguimiento/roadmap.md)
 - [Validación comercial y gates](03-validacion/validacion-comercial.md)
 
-## 2. Oportunidades independientes
+## 2. Oportunidades independientes\n\n### Investigación transversal: brecha digital, informalidad y distribución\nNueva línea de análisis para detectar procesos cotidianos que microoperadores resuelven con WhatsApp, llamadas, papel, Excel y memoria, y evaluar canales de adopción basados en confianza.\n- [Investigación transversal y evidencia inicial](investigacion-transversal-brecha-digital-y-distribucion.md)\n- [Criterio transversal para futuras rondas](00-marco/criterio-oportunidades-informalidad-y-distribucion.md)\n
 
 ### Agenda y gestión institucional del trabajo docente
 Investigación independiente sobre una agenda no áulica para calendario oficial, solicitudes institucionales, reuniones, normativa, actas, informes y seguimiento.
