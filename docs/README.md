@@ -8,7 +8,18 @@ Este índice organiza la investigación sin resumir ni reemplazar los documentos
 - [Roadmap y criterios de salida](02-seguimiento/roadmap.md)
 - [Validación comercial y gates](03-validacion/validacion-comercial.md)
 
-## 2. Marco de investigación
+## 2. Oportunidades independientes
+
+### Agenda y gestión institucional del trabajo docente
+Investigación independiente sobre una agenda no áulica para calendario oficial, solicitudes institucionales, reuniones, normativa, actas, informes y seguimiento.
+- [Inicio, resumen y veredicto preliminar](oportunidades/agenda-docente-institucional/README.md)
+- [Investigación de problema y flujo](oportunidades/agenda-docente-institucional/01-investigacion.md)
+- [Competencia y sustitutos](oportunidades/agenda-docente-institucional/02-competencia.md)
+- [Normativa, calendario y protección de datos](oportunidades/agenda-docente-institucional/03-normativa-y-datos.md)
+- [Hipótesis, riesgos y validación](oportunidades/agenda-docente-institucional/04-hipotesis-y-validacion.md)
+- [Fuentes consultadas](oportunidades/agenda-docente-institucional/05-fuentes.md)
+
+## 3. Marco de investigación
 | Documento | Para qué sirve |
 |---|---|
 | [Investigación de mercado](00-marco/investigacion-mercado.md) | Tesis inicial y evolución del mercado |
@@ -20,7 +31,7 @@ Este índice organiza la investigación sin resumir ni reemplazar los documentos
 | [Prospectos prioritarios](00-marco/prospectos-prioritarios.md) | Empresas identificadas públicamente |
 | [Producto y posicionamiento](00-marco/producto-y-posicionamiento.md) | Hipótesis de producto, no aprobación |
 
-## 3. Rondas completas
+## 4. Rondas completas
 
 ### Rondas 1–9 — hipótesis inicial y comparación
 - [R08 — control de acuerdos y excepciones](01-rondas/01-09/r08-control-acuerdos-y-excepciones.md)
@@ -67,7 +78,7 @@ R21 no tiene documento individual; su investigación está reflejada en el regis
 
 R31 está pendiente de recuperar/publicar como documento individual; el registro conserva el resultado. R37 tiene ampliaciones separadas para no mezclar preguntas y evidencia.
 
-## 4. Cómo interpretar la evidencia
+## 5. Cómo interpretar la evidencia
 - **Hecho documentado:** una fuente identificable respalda directamente el dato.
 - **Declaración comercial:** describe oferta o resultados propios; no equivale a verificación independiente.
 - **Caso individual:** sirve para formular hipótesis, no para extrapolar.
