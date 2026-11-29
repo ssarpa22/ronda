@@ -96,3 +96,9 @@ Calidad de datos maestros, catálogos y gobierno de información.
 - Los veredictos NO-GO descartan la formulación estudiada, no necesariamente todo el sector.
 - Las rondas exploratorias no siempre tienen un documento individual.
 - Las versiones ampliadas antiguas que siguen en la raíz de `docs/` se conservan como material histórico hasta consolidarlas; no se eliminan ni se consideran automáticamente duplicados.
+
+
+## Inmobiliario y administración de alquileres
+Inmobiliarias y operadores que administran contratos de alquiler, cobranzas, liquidaciones y mantenimiento de propiedades.
+
+- [R57 — administración de alquileres para inmobiliarias en Argentina](10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md)

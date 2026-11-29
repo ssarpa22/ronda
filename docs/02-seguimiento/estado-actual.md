@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R56 — software para clínicas y consultorios veterinarios (NO-GO).
+**Último avance:** R57 — administración de alquileres para inmobiliarias (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
+| R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |\n| R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
 | R55 — mandatarios y gestorías del automotor | NO-GO | Oferta local y herramientas oficiales cubren los flujos centrales. |
 | R54 — conservadoras de ascensores | NO-GO | Competidores locales cubren mantenimiento, órdenes, remitos, QR y facturación. |
 | R53 — Higiene y Seguridad laboral | NO-GO | Múltiples productos cubren cartera, visitas, informes, riesgos y vencimientos. |
@@ -26,7 +26,20 @@
 | R41 — lavanderías industriales | NO-GO | Existen sistemas especializados y desarrollos internos; no se probó brecha pagable. |
 | R40 — seguridad privada | NO-GO | Suites locales e internacionales cubren guardias, turnos, rondas y novedades. |
 
-## Última investigación: R56
+## Última investigación: R57
+R57 investigó software para inmobiliarias y administradores profesionales de alquileres en Argentina. Se identificaron compradores concretos (corredores, inmobiliarias y equipos administrativos), pero no un censo fiable de empresas compradoras. CUCICBA mantiene un directorio público con advertencia de datos incompletos; una referencia periodística cita alrededor de 40.000 corredores matriculados agrupados en COFECI, dato que no equivale a empresas ni compradores activos.
+
+**Dolor:** fuentes comerciales y testimonios describen problemas de ajustes, pagos parciales, mora, comprobantes, arreglos y liquidaciones. La evidencia es cualitativa y en parte proviene de proveedores con interés comercial.
+
+**Competencia:** FORUX, Llavego, Krenta, Rentaloop, Ubiquo, Renteric, Rentik, Habita, Inmu, Inmosoft y otros cubren ampliamente contratos, índices, cobranza, liquidaciones, portales, ARCA, importación con IA y, en algunos casos, mantenimiento y conciliación. Los precios públicos observados abarcan planes gratuitos y suscripciones mensuales de distintas escalas, desde alrededor de ARS 14.900 a más de ARS 140.000, con límites y condiciones diferentes.
+
+**Decisión:** NO-GO para otro SaaS generalista de administración de alquileres. El dolor existe como señal cualitativa, pero no se encontró una brecha residual repetida, desatendida y con evidencia de presupuesto o piloto. Los precios prueban monetización intentada, no ventas ni retención.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R57 — administración de alquileres para inmobiliarias](../01-rubros/10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md).
+
+## Investigación anterior: R56
 R56 investigó software para clínicas y consultorios veterinarios. Un comparador sectorial releva 11 sistemas argentinos, nueve con precios publicados. Entre ellos GVET (ARS 15.000–20.000/mes), Aturna VET (gratis–ARS 120.000/mes), MASCOTia (ARS 20.000–30.000), NALIX (ARS 20.000), Vet 360iA (gratis–ARS 49.000), VetApp (ARS 29.999–119.000) y VetPanel (ARS 50.000–80.000). La oferta cubre agenda, historias, vacunas, stock, caja, ARCA, recordatorios, portal de tutores y asistentes IA.
 
 **Decisión:** NO-GO para otro SaaS generalista veterinario. Hay competencia local intensa. Problemas de integraciones, inventario, reportes y documentación aparecen en testimonios internacionales, pero no se validaron como brecha repetida ni pagable en Argentina. La documentación por voz integrada al PIMS queda como hipótesis no validada, no como GO.

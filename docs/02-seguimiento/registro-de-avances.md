@@ -1257,3 +1257,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, pruebas, contactos, pilotos, clientes ni pagos. Precios y funciones son declaraciones públicas; claims de usuarios/calificaciones no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R56 — software para clínicas y consultorios veterinarios](../01-rondas/40-49/r56-software-veterinarias.md).
+
+
+## 2026-11-29 — R57: administración de alquileres para inmobiliarias argentinas
+
+**Pregunta:** ¿existe una brecha operativa repetida, no cubierta y con presupuesto para otro SaaS de administración de alquileres?
+
+**Compradores:** corredores matriculados, titulares de inmobiliarias, administradores profesionales y equipos que liquidan contratos de terceros. CUCICBA mantiene un directorio de matriculados/oficinas con advertencia de datos incompletos. Una nota periodística cita unos 40.000 corredores matriculados agrupados en COFECI, pero no se usa como censo de inmobiliarias ni de compradores activos.
+
+**Dolor reportado:** ajustes por índices, pagos parciales, mora, comprobantes dispersos, gastos/arreglos y liquidaciones a propietarios. Las fuentes principales son publicaciones de proveedores y un testimonio en Reddit de un participante de una inmobiliaria familiar; se clasifican como señales cualitativas, no como evidencia representativa.
+
+**Competencia:** FORUX, Llavego, Krenta, Rentaloop, Ubiquo, Renteric, Rentik, Habita, Inmu, Inmosoft y otros productos argentinos. Los sitios publican planes gratuitos y suscripciones mensuales, con precios observados desde ARS 14.900 hasta más de ARS 140.000 según producto, cartera y condiciones. La oferta incluye contratos, índices, cobranzas, pagos parciales, recibos, liquidaciones, portales, ARCA, IA para importar contratos y, en productos recientes, mantenimiento y conciliación.
+
+**Brecha residual:** no se encontró evidencia independiente de que conciliación de pagos, arreglos, liquidaciones, permisos multiempresa o mensajería permanezcan desatendidos. Productos existentes ya anuncian varias de estas capacidades.
+
+**Decisión:** NO-GO para SaaS generalista de administración de alquileres. El dolor es verosímil, pero la competencia local es extensa y la evidencia no demuestra una brecha repetida y pagable. Continuar con otra vertical en R58.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y funcionalidades son declaraciones públicas; no se verificaron ventas, retención ni adopción. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R57 — administración de alquileres para inmobiliarias](../01-rubros/10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md).

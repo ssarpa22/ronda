@@ -1,7 +1,7 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso.  
-**Última ronda:** R56 — software para clínicas y consultorios veterinarios (**NO-GO**).  
+**Última ronda:** R57 — administración de alquileres para inmobiliarias (**NO-GO**).  
 **Vertical aprobada:** ninguna.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
