@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R60 — software de gestión para clubes deportivos (NO-GO).
+**Último avance:** R61 — software para operadores de turismo estudiantil (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
+| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |\n| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
 | R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
 | R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
 | R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
@@ -313,3 +313,16 @@ R60 estudió software de gestión para clubes de barrio, asociaciones deportivas
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos ni pagos propios. Las métricas de uso y mora de proveedores se atribuyen a ellos. Encuesta autoseleccionada y muestra de clientes no representativas. No se estimaron TAM, MRR ni ROI.
 
 Documento: [R60 — gestión de clubes deportivos](../01-rubros/12-deportes-y-clubes/r60-software-gestion-clubes-deportivos-argentina.md).
+
+
+## R61 — Software para operadores de turismo estudiantil y viajes de egresados (2026-11-29)
+
+**Veredicto: NO-GO** para otro ERP/SaaS generalista de turismo estudiantil. Los compradores identificables son operadores organizadores, agencias comercializadoras, titulares, responsables de administración/cobranzas y equipos de operaciones. La regulación exige CTE a organizadores que contratan directamente; los operadores cargan contratos y pólizas en la plataforma oficial y deben gestionar documentación de prestadores y destinos. Esto acredita complejidad administrativa, no una brecha comercial.
+
+**Competencia directa:** Pupil/Softur cubre contratos por colegio, pasajeros, liberados, planes, chequeras, intereses, morosos, autogestión, cobros, manifiestos y seguros. Pax Manager publica ERP estudiantil con contratos, CRM, recaudación masiva, conciliación bancaria, ARCA, portal y bot de pólizas. iEVT ofrece cuotas por familia, reajustes, cobros y recordatorios; publica planes generales Lite ARS 78.000/mes y Pro ARS 112.000/mes con período trimestral, sin confirmar que esos precios incluyan el módulo estudiantil. GTOUR publica contratos, chequeras, recaudación, contingentes, logística, proveedores y reporting. Los demás proveedores ofrecen demo/cotización sin precio público consultado.
+
+**Brechas examinadas:** cumplimiento y pólizas, contratos y cambios de pasajeros, cuotas por familia, cobranzas, conciliación, rooming lists, logística y facturación. La oferta ya cubre los flujos principales. No se hallaron testimonios independientes repetidos que identifiquen un proceso desatendido y pagable.
+
+**Decisión:** NO-GO para otro sistema integral. No desarrollar ERP, CRM, portal de pagos ni gestor de pólizas genérico para este segmento. Solo reconsiderar ante evidencia de un flujo estrecho con fallas repetidas, comprador y presupuesto verificables.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, pilotos, clientes ni pagos. Precios, funcionalidades y métricas de uso son declaraciones comerciales, no ventas auditadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R61 — turismo estudiantil](../01-rubros/13-turismo-y-viajes/r61-software-turismo-estudiantil-argentina.md).
