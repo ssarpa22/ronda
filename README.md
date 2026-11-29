@@ -1,7 +1,7 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso.  
-**Última ronda:** R64 — software de gestión para ópticas (**NO-GO**).  
+**Última ronda:** R65 — software para laboratorios dentales (**NO-GO**).  
 **Vertical aprobada:** ninguna.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
