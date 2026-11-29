@@ -858,3 +858,20 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; sin contactos, entrevistas, pilotos, clientes, pagos ni datos privados. Los avisos prueban tareas, no ineficiencia. Los casos comerciales son claims. El estudio NEA+ es una sola empresa. No se estimó TAM, MRR, ROI, ahorro ni pérdidas evitables.
 
 **Documento:** [R38 — rendición y documentación en distribuidores](../01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md).
+
+
+## 2026-11-29 — Apertura de oportunidad independiente: agenda docente institucional
+
+Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucional/` para investigar una herramienta de organización del trabajo docente no áulico: calendario oficial contextualizado, solicitudes institucionales, reuniones, acuerdos, normativa, actas, informes y seguimiento.
+
+**Investigación inicial:** se revisaron el Decreto PBA 2299/11, la Resolución Conjunta 275/2026 (Calendario de Actividades Docentes), la Resolución 1664/17 (inclusión/DEI/PPI) y la Ley 25.326; también se relevaron ProfePanel, BRB Educa, Aulix, SInIDE, REDES, PAIDOS, SIGES y otras soluciones.
+
+**Hallazgo competitivo:** existe competencia directa. ProfePanel declara agenda, eventos, contactos, documentos, actas e informes; BRB Asesor de Dirección ofrece documentos institucionales y agenda; Aulix y SInIDE cubren funciones institucionales; REDES publica calendarios y agendas. NO-GO para agenda aislada, generador genérico de informes o sistema escolar integral.
+
+**Decisión:** CONTINUAR INVESTIGANDO, sin construir. La única hipótesis diferenciadora a comprobar es un workflow institucional personal que conecte requerimiento → norma/calendario → reunión → acta/acuerdos → tarea → seguimiento, sin duplicar sistemas oficiales.
+
+**Riesgo crítico:** DEI/PPI y documentos EOE pueden contener datos personales/sensibles de menores. No utilizar datos reales en demos ni almacenar expedientes sin revisión legal, autorización, controles de seguridad y finalidad definida. DEI en el marco PBA consultado refiere a Dispositivo Educativo de Inclusión; no es un formulario genérico ni debe automatizarse sin criterio profesional.
+
+**Pendiente prioritario:** confirmar jurisdicción, nivel, modalidad, gestión y rol de la docente que originó la idea. La investigación PBA es preliminar hasta esa confirmación.
+
+**Documentación:** [carpeta de oportunidad](../oportunidades/agenda-docente-institucional/README.md).
