@@ -59,6 +59,7 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 - [Decimotercera ronda: tamaño del segmento y competencia documental](docs/decimotercera-ronda-tamano-segmento-y-competencia-documental-2026-11-29.md)
 - [Decimocuarta ronda: dossiers de calidad y cierre documental industrial](docs/decimocuarta-ronda-dossiers-calidad-cierre-documental-industrial-2026-11-29.md)
 - [Decimoquinta ronda: fabricantes argentinos y trazabilidad de dossiers](docs/decimoquinta-ronda-fabricantes-argentinos-y-trazabilidad-dossiers-2026-11-29.md)
+- [Decimosexta ronda: microflujos de trazabilidad, soldadura y END](docs/decimosexta-ronda-microflujos-trazabilidad-soldadura-end-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
