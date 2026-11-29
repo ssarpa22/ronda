@@ -55,6 +55,23 @@ Este archivo es la bitácora de referencia. Cada avance debe incluir fecha, evid
 
 **Decisión:** investigar brechas concretas de onboarding y seguimiento de contratos; mantener bloqueado el MVP. Documento: [Fricciones y reseñas](fricciones-y-resenas.md).
 
+
+## 2026-11-29 — Quinta ronda: shortlist comercial con canales públicos
+
+Se creó una shortlist de seis prospectos prioritarios y nueve prospectos secundarios, con evidencia pública de abonos preventivos, cobertura, equipos o servicios, y canales comerciales publicados cuando estaban disponibles.
+
+Los perfiles con mejor señal pública:
+- AS Clima: declara 10 técnicos y 50 clientes abonados.
+- MG Zero: publica abonos preventivos, visitas programadas y canales de ventas/WhatsApp.
+- ABC Refrigeración: publica frecuencia de visitas semanal, mensual o bimestral y contratos preventivos.
+- Aire Rosario: comunica abonos preventivos/predictivos y archivo histórico del comportamiento mecánico.
+- Refrigeración de Marco: publica abonos mensuales y bimestrales.
+- Quatrini: publica cuadrillas, flota, abonos mensuales y más de 45 años de trayectoria.
+
+**Límite:** son señales públicas de encaje, no compradores confirmados. No hubo contacto, entrevistas ni manifestaciones de interés.
+
+Documento: [Prospectos prioritarios](prospectos-prioritarios.md).
+
 ## Registro de decisiones
 
 | Fecha | Decisión | Estado | Evidencia / motivo |
