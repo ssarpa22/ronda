@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** investigar precontrol documental para pequeñas contratistas de minería/Oil & Gas. Control de plagas generalista quedó muy competido; limpieza comercial sigue como alternativa.  
+> **Decisión actual:** investigar dossiers de calidad y cierre documental industrial para talleres/fabricantes y contratistas de montaje. Precontrol documental minero y limpieza comercial siguen como alternativas.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 Amplia; 13 rondas documentadas | Investigar contratistas mineras pequeñas, plataformas actuales y fricciones no resueltas |
+| Investigación de mercado | 🟡 Amplia; 14 rondas documentadas | Investigar contratistas mineras pequeñas, plataformas actuales y fricciones no resueltas |
 | Selección de segmento | 🟡 Hipótesis: precontrol documental de contratistas mineras/Oil & Gas | Comparar con limpieza comercial y HVAC |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -57,6 +57,7 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 - [Undécima ronda: evidencia operativa, auditorías y ServiCentral](docs/undecima-ronda-evidencia-operativa-auditorias-y-servicentral-2026-11-29.md)
 - [Duodécima ronda: control documental minero y contratistas](docs/duodecima-ronda-control-documental-mineria-y-contratistas-2026-11-29.md)
 - [Decimotercera ronda: tamaño del segmento y competencia documental](docs/decimotercera-ronda-tamano-segmento-y-competencia-documental-2026-11-29.md)
+- [Decimocuarta ronda: dossiers de calidad y cierre documental industrial](docs/decimocuarta-ronda-dossiers-calidad-cierre-documental-industrial-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -73,6 +74,6 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 
 ## Próxima meta
 
-Comparar el dossier de calidad de obra y la preauditoría documental multi-cliente, buscando fricciones que sobrevivan a las herramientas actuales. Antes de autorizar el MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+Investigar fabricantes/talleres y contratistas de piping, montaje y mantenimiento que preparan dossiers repetidamente; cuantificar devoluciones, tiempos de aceptación y alternativas actuales. Antes de autorizar el MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
