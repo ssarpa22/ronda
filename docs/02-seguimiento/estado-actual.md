@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R51 — laboratorios de calibración metrológica (NO-GO).
+**Último avance:** R52 — laboratorios de análisis clínicos y bioquímicos (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -187,3 +187,20 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r5
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y claims de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R51 — laboratorios de calibración metrológica](../01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md).
+
+
+## Última investigación: R52 — laboratorios de análisis clínicos y bioquímicos
+
+**Compradores y demanda:** laboratorios argentinos independientes y redes pequeñas/medianas que realizan análisis clínicos y bacteriológicos. La FBA informa alrededor de 900 laboratorios acreditados por su PAL en 18 provincias; no es censo completo del sector. Un directorio privado lista 6.255 laboratorios pero advierte que hay registros no verificados/desactualizados. CABA y PBA publican requisitos específicos de habilitación.
+
+**Competencia local:** HÉLIX publica integraciones HL7/ASTM con analizadores, derivación a ManLab/Qualium, facturación FABA/PAMI/IOMA, administración, sedes, portal, migración y operación en servidor local. BioData/LabWin declara desarrollar software de laboratorios desde 1977 e incluye gestión técnica/administrativa, interfaces bidireccionales, control de calidad y productividad. SisLab publica planes anuales de ARS 31.500–37.000/mes, con protocolos, resultados, prácticas precargadas, cálculos, informes y WhatsApp; la ficha externa reporta precios mensuales de ARS 34.000–40.000 al 03/11/2026. Control Salud mantiene una página con precio de licencia ARS 110.000 válido hasta 31/01/2026, ya vencido; no se toma como precio vigente.
+
+**Subsegmento revisado:** anatomía patológica también tiene ofertas específicas: PathoFlow publica ARS 250.000/mes por laboratorio, Pathology Assistant ofrece flujo local con ARCA/WHO/TNM/portales, Juno ofrece protocolos/firma/facturación/portales y Citorush publica planes USD 199–299.
+
+**Brechas examinadas:** integración de analizadores, financiadores, operación offline, migración, seguridad y carga administrativa. Proveedores locales ya cubren las principales; los dolores publicados son principalmente claims comerciales y no se encontró evidencia independiente de fallas repetidas no resueltas.
+
+**Decisión:** NO-GO para un nuevo LIS/SaaS generalista de laboratorios clínicos en Argentina. Hay competencia local especializada, desde productos de bajo costo para laboratorios pequeños hasta suites integradas. No se identificó una brecha demostrada con comprador y compromiso de pago.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. El PAL no es censo completo; el directorio privado no es registro oficial. Los precios y capacidades son declaraciones de proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/40-49/r52-laboratorios-analisis-clinicos.md).
