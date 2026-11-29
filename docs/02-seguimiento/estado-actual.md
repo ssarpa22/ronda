@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R61 — software para operadores de turismo estudiantil (NO-GO).
+**Último avance:** R62 — software de gestión para estacionamientos y cocheras (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
+| R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |\n| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
 | R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
 | R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
 | R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
@@ -327,3 +327,10 @@ Documento: [R60 — gestión de clubes deportivos](../01-rubros/12-deportes-y-cl
 **Decisión:** NO-GO para otro sistema integral. No desarrollar ERP, CRM, portal de pagos ni gestor de pólizas genérico para este segmento. Solo reconsiderar ante evidencia de un flujo estrecho con fallas repetidas, comprador y presupuesto verificables.
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, pilotos, clientes ni pagos. Precios, funcionalidades y métricas de uso son declaraciones comerciales, no ventas auditadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R61 — turismo estudiantil](../01-rubros/13-turismo-y-viajes/r61-software-turismo-estudiantil-argentina.md).
+
+
+## R62 — Software para playas de estacionamiento y cocheras (2026-11-29)
+
+**Veredicto: NO-GO** para otro SaaS generalista. Compradores: dueños y administradores de playas, garages y operadores con varias sedes o abonados. Necesidades: tickets, patentes, tarifas, caja por turno, abonados, ocupación, reservas, ARCA, QR, cámaras y barreras. La oferta argentina incluye Staciona (ARS 9.900–39.900/mes), FAMA (ARS 30.000/mes), ParkOS, ParkGO, AdminParking (USD 99/mes hasta 50 espacios + USD 50 por bloque adicional de 50), FacilParking, ADDPark, E-PARKING, TicketControl, Yrix Park, Parqueadero.app, Sintesys, Grandi y Asociados, JR-Parking, Kaelco, ParkingNube, ZonaPark, uParking, Adiasoft y Partrax. Los precios de proveedores son declaraciones comerciales, no ventas verificadas. Caja, abonados, tickets, tarifas, facturación, ocupación, hardware y reservas están cubiertos por varias propuestas. No se encontró una brecha residual repetida con comprador y presupuesto verificables.
+
+**Límites:** investigación secundaria, sin entrevistas, pruebas, pilotos, clientes ni pagos propios. No se verificaron adopción, retención, ingresos ni calidad de integraciones. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R62 — estacionamientos y cocheras](../01-rubros/14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md).
