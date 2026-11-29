@@ -735,3 +735,27 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a facturas/contratos privados. Cifras de ahorro y clientes de proveedores son claims propios; los datos UBA-CONICET son históricos; la nota de IPA reproduce declaraciones de la entidad; la existencia de Kit 4.0 no prueba adjudicaciones ni compras efectivas. No se estimó TAM, MRR, ROI ni ahorro.
 
 **Documento:** [Trigésima quinta ronda: control de costos eléctricos y eficiencia energética industrial](trigesimoquinta-ronda-control-costos-electricos-eficiencia-energetica-industrial-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima sexta ronda: adicionales, certificados y claims en construcción
+
+**Trabajo realizado:** revisión de auditorías AGN sobre certificados y documentación de obra; encuesta INDEC de junio de 2026; Ley 13.064 y reglas de pliegos; trámite TAD; CONTRAT.AR y sistemas provinciales; oferta de Lummo y servicios jurídicos de Conti Abogados y Nicholson y Cano.
+
+**Hallazgos principales:**
+- AGN encontró incumplimiento de plazo de pago en 23 de 27 expedientes de certificados analizados (85,18%); una demora llegó a 143 días. Es una muestra auditada, no tasa nacional.
+- INDEC junio 2026 reportó atrasos de la cadena de pagos como causa de posible caída de actividad para 18,7% de empresas orientadas a obra pública y 11,8% de obra privada.
+- Ley 13.064 art. 48 contempla intereses por mora; pliegos y Disposición ONC 97/2019 fijan formalidades y plazos para notas de pedido y observaciones de órdenes de servicio.
+- AGN observó en una obra que el contratista no llevaba correctamente el libro de notas de pedido y enviaba comunicaciones por canales inadecuados. Es un caso, no una tasa.
+- Lummo ofrece contratos, certificados, subcontratos, adendas, adicionales, ajustes por índices, retenciones, caja y seguimiento de cobros.
+- CONTRAT.AR cubre ejecución, medición, certificaciones, solicitudes de pago, órdenes de servicio y notas de pedido en obra pública nacional. Córdoba tiene POP y Buenos Aires publicó un manual SAP-ERP para certificaciones.
+- Conti Abogados ofrece reclamos por certificados impagos, intereses, mayores costos, gastos improductivos, ampliaciones y paralizaciones; Nicholson y Cano publica gestión de claims y riesgos contractuales.
+
+**Decisión:** NO-GO para ERP de obras, certificados, mediciones, adicionales, libro de obra digital universal, seguimiento de certificados impagos, recupero automático de intereses y SaaS genérico de claims. El dolor financiero y documental existe, pero el flujo operativo está cubierto por sistemas de gestión y plataformas públicas; la interpretación y recuperación de reclamos está cubierta por profesionales especializados. No se demostró una brecha con compradores dispuestos a pagar.
+
+**Hipótesis residual no aprobada:** capa de evidencia contractual y control de vencimientos para subcontratistas medianos con varios comitentes y sistemas. No se halló evidencia de pérdidas por falta de herramienta, compradores insatisfechos ni disposición a pagar.
+
+**Próximo paso:** cambiar de sector en R37. Buscar pérdidas repetidas verificadas por fuentes independientes, comprador privado claro, evidencia de gasto y brecha no cubierta por ERP, consultoría o servicios profesionales. No seguir en construcción solo porque el problema sea importante.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a contratos, certificados o expedientes privados. La auditoría AGN cubre una muestra concreta; los porcentajes INDEC reflejan expectativas de caída de actividad, no mora específica de certificados. Las descripciones de Lummo y estudios jurídicos son ofertas publicadas por proveedores, no resultados independientes. No se estimó TAM, MRR, ROI, ahorro ni recupero.
+
+**Documento:** [Trigésima sexta ronda: adicionales, certificados y claims en construcción](trigesimo%20sexta-ronda-adicionales-certificados-claims-construccion-argentina-2026-11-29.md).
