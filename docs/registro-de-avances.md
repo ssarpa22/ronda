@@ -512,3 +512,26 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Guías y normas prueban relevancia de controles, no frecuencia estadística de errores. Webs comerciales prueban oferta publicada, no resultados independientes. No se estimó TAM, MRR ni montos recuperables.
 
 **Documento:** [Vigésima cuarta ronda: control de liquidaciones, pesajes y mermas de granos](vigesimocuarta-ronda-control-liquidaciones-pesajes-mermas-granos-argentina-2026-11-29.md).
+
+## 2026-11-29 — Vigésima quinta ronda: auditoría independiente de liquidaciones de granos, competencia y validación
+
+**Trabajo realizado:** revisión de la oferta pública de SRI, servicios profesionales de AZ Group y Globaltecnos, capacitación de Lazos Comerciales/Agroeducación, herramientas técnicas de cámaras arbitrales, fuentes sectoriales sobre controles del productor y documentación oficial de ARCA.
+
+**Hallazgos principales:**
+- SRI publica auditoría de LPG/1116A, cartas de porte, contratos, certificados de calidad y depósito; declara un modelo success-fee sobre recuperos y ofrece auditar gratis cinco liquidaciones.
+- La web principal de SRI anuncia más de 10.000 camiones auditados y USD 5,40 de recupero por tonelada. Son afirmaciones propias: no se encontraron casos independientes, clientes identificables, período/metodología de cálculo, tasa de éxito ni resultados verificables. Tampoco se pudo verificar equipo, CUIT, referencias o disponibilidad real de la app anunciada.
+- AZ Group lista expresamente auditoría de liquidaciones de granos dentro de Administración y Finanzas y dicta talleres de control.
+- Globaltecnos ofrece auditoría de liquidaciones de granos y carne, además de auditorías de cultivos, compras/ventas y procesos administrativos.
+- Lazos Comerciales y Agroeducación comercializan capacitación sobre liquidaciones parciales/finales, deducciones, retenciones, cobranzas y cierres de campaña. No se confirmó que vendan auditorías individuales.
+- BCR/Cámara Arbitral y Bolsa de Cereales de Córdoba ofrecen calculadoras de liquidación y mermas. Las normas oficiales definen tolerancias por cultivo. Una calculadora aislada no sería una diferenciación defendible.
+- La Sociedad Rural de Rosario y publicaciones sectoriales describen controles necesarios sobre kilos, calidad, mermas, fletes, comisiones y cobros. Esto respalda relevancia del control, pero no demuestra frecuencia estadística de errores ni compra de auditorías.
+- Una primera parte del flujo puede estructurarse mediante conciliación documental y reglas; las excepciones contractuales, calidad controvertida y reclamos requieren interpretación experta. No se probó homogeneidad documental suficiente para automatizar el circuito.
+- ARCA permite al productor visualizar certificaciones primarias mediante el servicio fiscal; los web services exigen autenticación y CUIT habilitados. No debe asumirse acceso automático de terceros a documentos de un productor. Una prueba manual necesitaría archivos entregados voluntariamente y autorización.
+
+**Decisión:** NO-GO para desarrollar un SaaS de auditoría de liquidaciones ahora. Mantener en observación una prestación profesional asistida por herramientas, pero tampoco considerarla negocio validado. La competencia de SRI, AZ Group y Globaltecnos muestra que el control ya se ofrece como servicio; no se probó una brecha comercial, recurrencia ni voluntad de pago por software adicional.
+
+**Próximo paso:** cambiar de familia de problemas y buscar oportunidades con señales más directas de compradores, pérdidas económicas observables y menor cobertura competitiva. No programar, automatizar ni contactar empresas sin autorización explícita.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Las cifras de SRI son claims propios; las páginas de proveedores prueban oferta publicada, no desempeño. Cursos prueban que el conocimiento se comercializa, no que exista demanda por auditoría externa. No se estimó TAM, MRR, ahorro ni recuperos.
+
+**Documento:** [Vigésima quinta ronda: auditoría independiente de liquidaciones, competencia y validación](vigesimoquinta-ronda-auditoria-liquidaciones-granos-competencia-validacion-2026-11-29.md).
