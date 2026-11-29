@@ -1041,3 +1041,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Logos, adopción y testimonios son claims comerciales. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R44 — autoescuelas y academias de conducción](../01-rondas/40-49/r44-autoescuelas-y-academias-conduccion.md).
+
+
+## 2026-11-29 — R45: empresas de control de plagas y fumigación
+
+**Pregunta:** ¿las empresas de control de plagas, fumigación y desinfección tienen una brecha operativa/documental no cubierta?
+
+**Contexto normativo:** ANMAT indica que productos domisanitarios de desinfestación/control de plagas están sujetos a registro según clasificación. Cuando se importan o comercializan/distribuyen con tránsito interjurisdiccional, deben registrarse los establecimientos y productos alcanzados. Esto se refiere a productos/establecimientos de fabricación, importación y comercialización, no a una habilitación universal de aplicadores. Fuentes: ANMAT FAQ y Resolución MERCOSUR 36/2022.
+
+**Evidencia de proceso:** Auvo describe contratos recurrentes, rutas, registro de producto/dosis/lote/puntos tratados, fotos, firma y certificado. Sus ejemplos de problemas (certificados tardíos, papel, rutas WhatsApp, contratos vencidos) son claims comerciales, no mediciones independientes.
+
+**Auditoría competitiva:** PlagasApp publica clientes, agenda, recurrencias, certificados PDF, informes técnicos, productos, vencimientos, remitos y QR de cebaderos. Emplag publica ERP vertical con visitas recurrentes, rutas, certificados bromatológicos, factura, QR, stock, CRM y técnicos móviles. Auvo cubre checklist, producto/dosis/lote, evidencia, firma, certificados, contratos y portal. AteneaSoft publica agenda, órdenes recurrentes, vencimientos, certificados y reportes; BCentral.tech, FumControl, Central MIP y FumiSYS amplían la oferta. BCentral publica plan Plus ARS 191.000/mes; no se verificó volumen de ventas del módulo.
+
+**Brechas examinadas:** certificados, registro de productos/lotes/dosis, contratos recurrentes, rutas y ejecución, portal corporativo, conciliación de monitoreo/consumo/reincidencias. Los primeros cinco están cubiertos por proveedores. La conciliación avanzada queda como hipótesis, pero no hay casos independientes ni compradores identificados.
+
+**Decisión:** NO-GO para SaaS genérico de control de plagas/fumigación, certificados, agenda, rutas, app de técnicos, trazabilidad de dosis o portal de clientes. Hay competencia vertical profunda y no se encontró una brecha actual, repetida e independiente.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims de proveedores no auditados. La normativa de productos no se confunde con requisitos locales de prestación del servicio. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R45 — control de plagas y fumigación](../01-rondas/40-49/r45-control-plagas-y-fumigacion.md).
