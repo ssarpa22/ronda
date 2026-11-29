@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R59 — software para catering, viandas y comedores corporativos (NO-GO).
+**Último avance:** R60 — software de gestión para clubes deportivos (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
+| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |\n| R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
 | R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
 | R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
 | R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
@@ -296,3 +296,19 @@ R59 investigó software para empresas argentinas de catering, viandas recurrente
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos propios. Precios, métricas y testimonios comerciales se atribuyen a los proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
 
 Documento: [R59 — software para catering, viandas y comedores corporativos](../01-rubros/11-alimentos-gastronomia-y-catering/r59-software-catering-viandas-comedores-argentina.md).
+
+
+## Última investigación: R60
+R60 estudió software de gestión para clubes de barrio, asociaciones deportivas amateur, academias y complejos deportivos argentinos.
+
+**Compradores:** comisiones directivas, tesorerías, secretarías, administradores de socios/cobranzas y coordinadores deportivos.
+
+**Dolor:** morosidad de cuotas, conciliación de pagos, padrón, becas, comunicación, acceso, aptos médicos, reservas, torneos, contabilidad y rendiciones. Infobae (19/09/2026) publicó datos de CuotaQ sobre 400 clubes usuarios: morosidad media del 48% en 2025 y 52% en agosto de 2026. No es estadística oficial ni muestra nacional representativa. CuotaQ cita además una encuesta de Táctica de 325 respuestas autoseleccionadas.
+
+**Competencia:** al menos diez plataformas argentinas. Ejemplos: Clubin (gratis hasta 50 socios; ARS 69.000–189.000/mes en planes de 51–800), Clubbi (gratis hasta 60; ARS 25.000–120.000/mes), GestiónClub (gratis hasta 65), Klub (ARS 14.990–54.990/mes), CuotaQ (desde ARS 50.000 + IVA) y Clubify (USD 20–100/mes), además de Lila, GoClub, SIGCLU, BRIO y otros.
+
+**Decisión:** NO-GO para otro SaaS generalista. Los dolores son reales, pero ya hay oferta local con planes gratuitos, precios públicos y cobertura amplia. No se probó una brecha residual repetida con comprador y presupuesto verificables.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos ni pagos propios. Las métricas de uso y mora de proveedores se atribuyen a ellos. Encuesta autoseleccionada y muestra de clientes no representativas. No se estimaron TAM, MRR ni ROI.
+
+Documento: [R60 — gestión de clubes deportivos](../01-rubros/12-deportes-y-clubes/r60-software-gestion-clubes-deportivos-argentina.md).

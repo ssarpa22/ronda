@@ -109,3 +109,9 @@ Inmobiliarias y operadores que administran contratos de alquiler, cobranzas, liq
 Empresas de viandas, catering recurrente y comedores corporativos/institucionales.
 
 - [R59 — software para catering, viandas y comedores corporativos en Argentina](11-alimentos-gastronomia-y-catering/r59-software-catering-viandas-comedores-argentina.md)
+
+
+## Deportes y clubes
+Clubes de barrio, asociaciones deportivas amateur, academias y complejos deportivos.
+
+- [R60 — software de gestión para clubes deportivos en Argentina](12-deportes-y-clubes/r60-software-gestion-clubes-deportivos-argentina.md)
