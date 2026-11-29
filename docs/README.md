@@ -29,6 +29,7 @@ Línea de análisis para detectar procesos cotidianos que microoperadores resuel
 
 ## 4. Rondas completas
 
+- [R56 — software para clínicas y consultorios veterinarios](01-rondas/40-49/r56-software-veterinarias.md)
 - [R55 — mandatarios y gestorías del automotor](01-rondas/40-49/r55-mandatarios-gestorias-automotor.md)
 
 ### Rondas 1–9 — hipótesis inicial y comparación
