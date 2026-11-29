@@ -15,6 +15,15 @@ No busca reemplazar SInIDE, sistemas provinciales, plataformas escolares integra
 - [Normativa, calendario y datos](03-normativa-y-datos.md)
 - [Hipótesis, riesgos y validación](04-hipotesis-y-validacion.md)
 - [Fuentes](05-fuentes.md)
+- [Auditoría funcional de competencia y brecha de descubrimiento](06-auditoria-competencia-y-descubrimiento.md)
+
+## Actualización competitiva — 2026-11-29
+
+La revisión funcional confirma que ProfePanel es la competencia directa que más merece una prueba real: publica capturas, tutoriales, prueba gratuita de 30 días y precio mensual. BRB Educa declara once plataformas, pero su cantidad no demuestra integración ni calidad unificada. Aulix es principalmente gestión institucional; SInIDE es sistema público; REDES es fuente de calendarios/documentos.
+
+Se abrió además una hipótesis independiente: **brecha de descubrimiento**. La docente originadora trabaja en gestión estatal y no conocía estas soluciones. Es una señal anecdótica para investigar conocimiento y canales de adopción, no una prueba de demanda ni de mercado.
+
+Detalle: [auditoría funcional de competencia y descubrimiento](06-auditoria-competencia-y-descubrimiento.md).
 
 ## Veredicto preliminar
 
