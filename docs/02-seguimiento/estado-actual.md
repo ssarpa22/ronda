@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R52 — laboratorios de análisis clínicos y bioquímicos (NO-GO).
+**Último avance:** R53 — profesionales y consultoras de Higiene y Seguridad laboral (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -204,3 +204,15 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r5
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. El PAL no es censo completo; el directorio privado no es registro oficial. Los precios y capacidades son declaraciones de proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/40-49/r52-laboratorios-analisis-clinicos.md).
+
+
+## Última investigación: R53
+R53 investigó software para profesionales independientes y consultoras argentinas de Higiene y Seguridad laboral. La Resolución SRT 905/2015 documenta obligaciones de relevamiento, evaluación de riesgos, capacitación, informes y mantenimiento de registros, pero no demuestra por sí misma demanda de un nuevo SaaS.
+
+**Competencia:** Favax (ARS 100.000–130.000/mes en su página de precios; otra sección mostró ARS 99.000 promocional), SIGMETRÍA (planes publicados desde ARS 30.000), Inditia Safe (ARS 34.900–79.900), Gister (ARS 15.900–29.900), Safety Panel (USD 120–750), INTELI Gestión (desde ARS 129.900) y SystemIdea SeH. Los proveedores publican funciones de cartera multiempresa, visitas, informes, riesgos, mediciones, capacitaciones, EPP, vencimientos, contratos, facturación y portales. Precios y capacidades son declaraciones comerciales, no ventas verificadas.
+
+**Decisión:** NO-GO para un nuevo SaaS generalista de gestión de profesionales y consultoras de Higiene y Seguridad. La categoría ya está competida y los flujos centrales están cubiertos. No se encontró una brecha residual con evidencia independiente de repetición, impacto y disposición a pagar.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No hay censo fiable actual de consultoras/profesionales compradores. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R53 — software para profesionales y consultoras de Higiene y Seguridad](../01-rondas/40-49/r53-consultoras-higiene-seguridad.md).
