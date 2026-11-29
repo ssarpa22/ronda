@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
-> **Estado:** investigación comparativa de cinco verticales · selección de nicho pendiente · validación comercial pendiente  
-> **Decisión actual:** no elegir todavía el vertical; comparar control de plagas, limpieza comercial y HVAC antes de validar un nicho.  
+> **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
+> **Decisión actual:** investigar control de plagas B2B con contratos multi-sede y exigencia documental; comparar con limpieza comercial y HVAC. ServiCentral es un competidor argentino directo con oferta amplia y precios publicados.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,37 +14,33 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 Ampliada con testimonios, prospectos y competencia | Profundizar en compradores y alternativas |
-| Selección de segmento | 🟡 Hipótesis elegida | Priorizar refrigeración comercial con abonos preventivos |
-| Validación de problema | ⚪ Pendiente | 15 entrevistas; aún no realizadas |
-| Validación de pago | ⚪ Pendiente | 2 compromisos de piloto pago |
-| Diseño UX | ⚪ Pendiente | Prototipo navegable después de validar |
+| Investigación de mercado | 🟡 Amplia; 11 rondas documentadas | Investigar stack real y fricciones no resueltas en empresas argentinas |
+| Selección de segmento | 🟡 Hipótesis: control de plagas B2B multi-sede | Comparar con limpieza comercial y HVAC |
+| Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
+| Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
+| Diseño UX | ⚪ Pendiente | Prototipo después de validar |
 | Desarrollo | ⛔ Bloqueado intencionalmente | No abrir MVP antes de validar |
 | Primeros clientes | ⚪ Pendiente | Conseguir 2–3 pilotos |
 
-## Decisión de producto (provisional)
+## Hipótesis actual (no decisión definitiva)
 
-**Ronda:** software simple para que empresas de refrigeración comercial administren:
+La investigación reciente sugiere estudiar una posible capa de **control de evidencia y excepciones para empresas de control de plagas con contratos multi-sede**:
 
-1. Clientes y ubicaciones.
-2. Equipos instalados en cada cliente.
-3. Historial técnico por equipo.
-4. Planes de mantenimiento preventivo recurrente.
-5. Órdenes y visitas de servicio desde el móvil.
-6. Informes técnicos compartibles.
-7. Próximas visitas y alertas de vencimiento.
+1. Conciliar cronogramas, sedes, contratos y dispositivos.
+2. Detectar visitas vencidas, no ejecutadas o sin evidencia suficiente.
+3. Registrar fecha real, responsable, hallazgo, fotos, firma y documento emitido.
+4. Relacionar reclamos/incidentes con visitas y acciones correctivas.
+5. Señalar reclamos repetidos, vencidos o sin cierre.
+6. Preparar documentación mensual para clientes institucionales y auditorías.
+7. Exportar datos limpios sin obligar a reemplazar el CRM/FSM existente.
 
-No pretende reemplazar un ERP, sistema contable ni software de ingeniería. No diagnostica ni certifica la seguridad de los equipos.
+Esto es una hipótesis de investigación, no un producto aprobado. ServiCentral ya ofrece CRM, contratos, rutas, app técnica, documentación, portal, facturación y cobranzas; Auvo y Emplag también cubren partes importantes del flujo. No alcanza con construir una versión reducida de lo que ya existe.
 
-## Diferencia que debemos demostrar
+## Evidencia y límites
 
-No alcanza con ser una agenda, una lista de clientes o un Excel online. La propuesta debe resolver el ciclo operativo específico:
+Se encontraron requisitos documentales concretos en pliegos del IOSFA y una auditoría de AGCBA que documenta dispersión de archivos, planillas no normalizadas, problemas de trazabilidad y seguimiento de reclamos en la gestión pública del control de plagas. También se identificó un caso comercial publicado por ServiCentral donde un proveedor de control de plagas habría pasado de Excel/WhatsApp/papel a su sistema.
 
-**cliente → ubicación → equipo → plan de mantenimiento → visita/orden de trabajo → informe → próxima visita → historial compartible.**
-
-La ventaja no está en que sea imposible copiarlo. Está en ahorrar trabajo real, evitar visitas olvidadas y facilitar que una empresa mantenga contratos recurrentes. Esto sigue siendo una hipótesis hasta probarlo con compradores.
-
-La investigación secundaria encontró empresas con abonos preventivos y testimonios de propietarios HVAC que describen problemas con Excel, WhatsApp y software generalista. También encontró competidores locales e internacionales. Esto apoya seguir investigando, pero no equivale a clientes validados ni demuestra disposición de pago.
+Estas fuentes prueban que el proceso puede ser complejo y que existe competencia especializada. **No prueban** que las empresas privadas tengan el mismo problema, que estén insatisfechas con su software ni que pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
 
 ## Documentación
 
@@ -58,6 +54,7 @@ La investigación secundaria encontró empresas con abonos preventivos y testimo
 - [Octava ronda: control de acuerdos y excepciones](docs/octava-ronda-control-acuerdos-y-excepciones.md)
 - [Novena ronda: comparación de cinco verticales](docs/novena-ronda-comparacion-verticales-2026-11-29.md)
 - [Décima ronda: compradores argentinos y señales de compra](docs/decima-ronda-compradores-argentinos-y-senales-de-compra.md)
+- [Undécima ronda: evidencia operativa, auditorías y ServiCentral](docs/undecima-ronda-evidencia-operativa-auditorias-y-servicentral-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -74,6 +71,6 @@ La investigación secundaria encontró empresas con abonos preventivos y testimo
 
 ## Próxima meta
 
-Completar 15 entrevistas con empresas del segmento y conseguir al menos 2 compromisos de piloto pago antes de autorizar el desarrollo del MVP.
+Identificar empresas argentinas de control de plagas con contratos multi-sede, averiguar qué sistema usan y detectar una fricción que su sistema actual no resuelva. Antes de autorizar el MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
