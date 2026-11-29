@@ -12,7 +12,8 @@
 3. **[Registro cronológico](docs/02-seguimiento/registro-de-avances.md)** — historial detallado de cada ronda y sus decisiones.
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
 5. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.
-6. **[R39 — conciliación multiempresa y brecha residual](docs/01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)** — última auditoría de la hipótesis logística.\n7. [R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md) — antecedente de la hipótesis.
+6. **[R39 — conciliación multiempresa y brecha residual](docs/01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)** — última auditoría de la hipótesis logística.
+7. [R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md) — antecedente de la hipótesis.
 
 ## Objetivo
 
