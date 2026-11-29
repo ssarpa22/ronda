@@ -2,9 +2,10 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R54 — empresas conservadoras de ascensores (NO-GO).
+**Último avance:** R55 — mandatarios y gestorías del automotor (NO-GO).
 
 ## Decisiones vigentes
+| Mandatarios y gestorías del automotor | NO-GO para SaaS generalista | R55 encontró al menos cuatro productos argentinos con planes/precios y cobertura de trámites, clientes, vehículos, presupuestos, caja, formularios, delegación y portales; SITE/DNRPA ya digitaliza parte del circuito registral. No se probó una brecha residual pagable |
 | Área | Decisión | Motivo |
 |---|---|---|
 | Bolsas de cargas y marketplace genérico de retornos | NO-GO | Problema real, pero abundan operadores y existen barreras de liquidez y confianza |
@@ -23,7 +24,16 @@
 | Alquiler de equipamiento médico domiciliario | NO-GO para SaaS generalista de alquileres | FLAP publica un módulo argentino específico para equipamiento médico que cubre unidades, disponibilidad por período, entregas, devoluciones, pendientes, daños y cobros; suites DME/HME internacionales cubren procesos más profundos. No se demostró una brecha local pagable en mantenimiento/sanitización o conciliación con financiadores |
 | Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
 
-## Última investigación: R46
+## Última investigación: R55
+R55 investigó software para mandatarios y gestorías del automotor. La DNRPA mantiene SITE y un portal específico para mandatarios. Se encontraron Argestor (ARS 24.900–49.900/mes), Gestor AR (ARS 39.900/mes o ARS 379.900/año), Gestoría Automotor (ARS 15.999–49.999/mes) y Autoforms (planes anuales por volumen). Multita ofrece una herramienta complementaria de consulta/cotización de multas desde ARS 49.000/mes. Las funciones cubren trámites, clientes, vehículos, formularios, presupuestos, liquidaciones, caja, delegación, WhatsApp y portal.
+
+**Decisión:** NO-GO para otro SaaS generalista de gestorías automotoras. No se encontró una brecha residual con evidencia independiente de repetición y disposición a pagar. Los precios prueban oferta, no ventas ni retención.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R55 — mandatarios y gestorías del automotor](../01-rondas/40-49/r55-mandatarios-gestorias-automotor.md).
+
+## Última investigación anterior: R46
 R46 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
 
 **Competencia:** ServiceCore, PJR Software, PortaPro, CRO/RapidWorks, MCS Rental Software, Routeware y Tank Track ofrecen suites especializadas para unidades, rutas, entregas/retiros, servicios recurrentes, app de conductores, prueba de servicio y facturación. PJR aparece con precios secundarios publicados de USD 65/admin y USD 45/móvil al mes; confirmar directamente.
