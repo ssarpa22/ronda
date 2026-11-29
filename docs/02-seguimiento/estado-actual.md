@@ -15,8 +15,20 @@
 | Servicios técnicos y talleres de reparación | NO-GO para software genérico | R43 encontró oferta local amplia para órdenes, presupuestos, stock, WhatsApp, facturación, garantías y hasta centros autorizados; no se probó una brecha residual actual |
 | Autoescuelas y academias de conducción | NO-GO para software genérico | R44 identificó al menos nueve ofertas específicas que cubren agenda, packs, instructores, flota, cobros, portales y validación de clases; no se probó una brecha residual |
 | Control de plagas y fumigación | NO-GO para SaaS genérico | R45 identificó PlagasApp, Emplag, Auvo, AteneaSoft y otros productos que cubren certificados, recurrencias, rutas, productos/dosis, evidencia y portales; no se probó una brecha actual |
+| Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
 
-## Última investigación: R45
+## Última investigación: R46
+R46 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
+
+**Competencia:** ServiceCore, PJR Software, PortaPro, CRO/RapidWorks, MCS Rental Software, Routeware y Tank Track ofrecen suites especializadas para unidades, rutas, entregas/retiros, servicios recurrentes, app de conductores, prueba de servicio y facturación. PJR aparece con precios secundarios publicados de USD 65/admin y USD 45/móvil al mes; confirmar directamente.
+
+**Decisión:** NO-GO para SaaS genérico de alquiler de sanitarios, inventario/ubicación, rutas, limpieza, tickets y facturación recurrente. La categoría cuenta con software especializado profundo. La adaptación argentina (ARCA, documentación local, disposición final, soporte y offline) queda como hipótesis, pero no se demostró que los operadores no puedan adoptar los productos ni que estén dispuestos a pagar por una capa local.
+
+**Límites:** investigación secundaria; compras públicas prueban demanda del servicio, no demanda de software. Sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R46 — baños químicos y sanitarios portátiles](../01-rondas/40-49/r46-banos-quimicos-y-sanitarios-portatiles.md).
+
+## Antecedente: R45
 R45 investigó empresas de control de plagas y fumigación. ANMAT regula productos domisanitarios y ciertos establecimientos según tipo de actividad y circulación interjurisdiccional; esto no equivale a una habilitación universal de aplicadores. Se identificaron PlagasApp, Emplag, Auvo, AteneaSoft, BCentral.tech, FumControl, Central MIP y FumiSYS.
 
 **Decisión:** NO-GO para SaaS genérico de control de plagas, agenda/órdenes recurrentes, certificados digitales, rutas, app de técnicos, trazabilidad de productos/dosis o portal de certificados. La oferta cubre estos flujos: PlagasApp, Emplag, Auvo y AteneaSoft tienen productos verticales; Central MIP cubre evidencia/portal de clientes. BCentral publica plan Plus de ARS 191.000/mes, precio que requiere confirmar alcance/ventas.
