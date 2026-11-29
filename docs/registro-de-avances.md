@@ -72,6 +72,23 @@ Los perfiles con mejor señal pública:
 
 Documento: [Prospectos prioritarios](prospectos-prioritarios.md).
 
+
+## 2026-11-29 — Sexta ronda: contratos HVAC, fricciones de compradores y competencia argentina
+
+**Evidencia de problema:** se encontró una publicación en r/ProHVACR de una empresa familiar de cuatro técnicos que usa Service Fusion, pero mantiene en Excel la gestión de acuerdos de mantenimiento porque el módulo no cubre sus tres niveles de contrato, facturación mensual/anual y revisiones. No quieren cambiar su CRM. Es un caso concreto de EE. UU., no evidencia local.
+
+**Evidencia agregada:** Software Advice publica un análisis de 330 conversaciones con compradores HVAC (enero 2025–julio 2026) y reporta quejas sobre planillas paralelas, UX compleja, precios crecientes y brechas en contratos, campo, facturación y presupuestos. La muestra no es representativa de Argentina.
+
+**Competencia argentina ampliada:** se identificaron Vektra, Intway, MTPlanner y TService, además de Ofixio, Auvo y Ordion. Vektra anuncia preventivos, stock por camioneta y avisos; Intway anuncia preventivo/correctivo, offline, stock e historial; TService ofrece licencia permanente para pymes de climatización; MTPlanner cubre CMMS y activos.
+
+**Interpretación:** el nicho genérico de software de gestión HVAC está saturado en funciones. La única hipótesis nueva que merece más estudio es una capa de control de acuerdos que reconcilie equipos cubiertos, visitas prometidas/realizadas, pendientes y renovaciones, sin obligar a cambiar el FSM existente.
+
+**Objeciones:** Ofixio y Auvo ya anuncian contratos y preventivos; una planilla puede bastar; no hay evidencia local de disposición a pagar. Deepsel muestra que hay un microproducto/planilla orientado a acuerdos en EE. UU., pero es una fuente con interés comercial propio.
+
+**Decisión:** ITERAR la hipótesis, MVP bloqueado. Investigar si empresas argentinas sufren esta brecha y si pagarían por un piloto manual de conciliación de contratos antes de construir software.
+
+**Documento:** [Fricciones de contratos y competencia argentina](fricciones-contratos-y-competencia-argentina.md).
+
 ## Registro de decisiones
 
 | Fecha | Decisión | Estado | Evidencia / motivo |
