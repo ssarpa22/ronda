@@ -817,3 +817,24 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Límites:** precios tomados de páginas públicas, sujetos a cambios y sin cotización; claims de proveedores no verificados; Reddit aislado; G2 internacional; IDT de Avancargo con potencial sesgo comercial. No hubo entrevistas, pilotos, clientes ni pagos; no se estimó TAM, MRR, ROI ni ahorro.
 
 **Documento:** [R37 — contraste competitivo, precios y fricciones para flotas pequeñas y medianas](r37-contraste-competitivo-precios-y-fricciones-flotas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — R37 ampliación: compradores, operación real y saturación de bolsas de cargas
+
+**Trabajo realizado:** revisión del informe CFI 2024 sobre transporte automotor de cargas en PBA; estudio BID/UNSAM/GCBA sobre distribución urbana; informe oficial de servicios logísticos digitales 2019; IDT 2025/2026 de Avancargo; términos y ofertas de marketplaces argentinos de cargas.
+
+**Hallazgos principales:**
+- CFI identifica transportistas independientes y familias con 1–5 camiones con dificultades para conseguir cargas de retorno, equilibrar viajes y obtener tarifas que cubran costos. Describe el impacto de la bodega vacía y testimonios sobre pagos por debajo de tarifas acordadas. Es evidencia sectorial cualitativa, no una muestra representativa de todas las pequeñas flotas.
+- El informe oficial de 2019 ya señalaba que la confianza favorece contratar transportistas locales, que la estacionalidad y la compatibilidad entre equipos limitan el retorno, y que las bolsas digitales argentinas tenían entonces una porción muy pequeña de las operaciones. El problema de adopción no es nuevo.
+- El estudio BID/UNSAM/GCBA de 2022 encontró que los transportistas entrevistados usaban aplicaciones móviles para certificar entregas, pero seguían dependiendo de remitos físicos firmados que complicaban la operación y la rendición. También encontró demoras en pequeños supermercados y problemas de responsabilidad documental con flotas tercerizadas. Las entrevistas cualitativas principales fueron a operadores medianos y grandes; no se extrapolan a todas las PyMEs.
+- El IDT 2026 de Avancargo reporta viajes vacíos como dolor principal (49,7%), confiabilidad del dador (34,8%) y cobros/pagos (34,2%). La muestra de 378 respuestas es del propio proveedor y no equivale a un censo.
+- Se identificaron numerosas plataformas que ya ofrecen cargas de retorno, marketplace, validación, reputación, documentación o seguimiento: Avancargo, Ruteo, VUELTA, CargaYa, Cargalo, PasoCarga, MetaCargas, Gazapo, FleteYa, Tracción Argentina, NuncaVacío y CarryWay. Sus páginas prueban oferta declarada, no liquidez ni tracción real.
+- Varias plataformas dejan el pago del flete fuera del sistema; otras promocionan PIN, pago garantizado o servicios de confianza. No se verificaron contratos, condiciones, cumplimiento ni alcance real de estas garantías.
+
+**Decisión:** NO-GO para otra bolsa genérica de cargas o marketplace de retornos. El problema existe, pero la competencia y las barreras de liquidez/confianza son importantes. CONTINUAR INVESTIGANDO dos problemas residuales: (A) confianza, cobro y resolución de disputas; (B) rendición de entregas y documentación en distribuidoras regionales. Cadena de frío sigue abierta, pero con menor evidencia independiente sobre compradores pequeños.
+
+**Próximo paso:** priorizar rendición de entregas/documentación en distribuidores regionales de alimentos; separar flota propia, tercerizada y mixta; investigar remitos, devoluciones, rechazos, faltantes, cobranza contra entrega y cierre de rendiciones. Buscar consecuencias económicas observables y comprobar qué cubren ERP/TMS actuales.
+
+**Límites:** investigación secundaria; no hubo entrevistas propias, contactos, pilotos, clientes, pagos ni acceso a datos privados. CFI y BID/UNSAM/GCBA aportan evidencia documental, pero tienen alcance y antigüedad específicos. IDT es de un actor comercial. Claims de plataformas no verificados. No se estimó TAM, MRR, ROI, ahorro ni disposición a pagar. Desarrollo continúa bloqueado.
+
+**Documento:** [R37 — compradores, operación real y saturación de bolsas de cargas](r37-compradores-operacion-real-y-saturacion-bolsas-cargas-argentina-2026-11-29.md).
