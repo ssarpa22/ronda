@@ -1147,3 +1147,20 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r50-mantenimiento-recarga-extintores.md).
+
+
+## 2026-11-29 — R51: laboratorios de calibración metrológica
+
+**Segmento:** laboratorios argentinos que prestan servicios de calibración o realizan calibraciones bajo ISO/IEC 17025.
+
+**Compradores y actividad:** se identificaron CNEA/LCIM, CIPEM, WIKA Argentina, Testo Argentina y FAdeA. El OAA mantiene registro público de entidades acreditadas, pero el total general de 336 resultados incluye varios esquemas y no debe confundirse con laboratorios de calibración. El Plan Nacional de Calidad contiene una referencia histórica de 25 laboratorios acreditados y 46 de la antigua Red SAC; no es un conteo vigente. En enero de 2026 el Gobierno informó 58 laboratorios incorporados/reconocidos tras la disolución de la Red SAC, cifra que no corresponde exclusivamente a calibración.
+
+**Competencia:** Axiospec publica gestión cloud en español, captura offline, incertidumbre, certificados, trazabilidad y precios de USD 59–399/mes, además de un plan gratuito de 50 instrumentos. Calibra Fácil publica software open source MIT con GUM, flujo ISO/IEC 17025, certificados, firma, portal y desktop offline; su repositorio declara uso previo como SaaS en laboratorios brasileños, sin verificación independiente. Calibix y las suites GAGEtrak, IndySoft, Fluke MET/CAL, Beamex CMX, GageList y Qualer amplían la oferta.
+
+**Brechas examinadas:** adaptación a OAA/trazabilidad local, transición institucional 2026, integración de instrumentos y sistemas heredados. No se halló evidencia independiente de repetición, impacto, falta de cobertura ni disposición a pagar.
+
+**Decisión:** NO-GO para SaaS generalista de gestión de laboratorios de calibración. La oferta existente cubre los flujos técnicos principales y el tamaño actual del segmento comprador argentino no está demostrado. Ninguna brecha residual alcanzó evidencia suficiente para GO.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Los precios y capacidades de proveedores son declaraciones publicadas, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R51 — laboratorios de calibración metrológica](../01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md).
