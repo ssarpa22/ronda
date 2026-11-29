@@ -12,8 +12,20 @@
 | Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |
 | Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
 | Servicios funerarios y gestión de cementerios | NO-GO para SaaS genérico | R42 identificó suites verticales locales y extranjeras que cubren expedientes, servicios, documentación, planes, cobranzas, cementerios y administración municipal; no se probó una brecha desatendida |
+| Servicios técnicos y talleres de reparación | NO-GO para software genérico | R43 encontró oferta local amplia para órdenes, presupuestos, stock, WhatsApp, facturación, garantías y hasta centros autorizados; no se probó una brecha residual actual |
 
-## Última investigación: R42
+## Última investigación: R43
+R43 investigó talleres de reparación, servicios técnicos de electrónica/electrodomésticos y centros autorizados. Se revisaron la Ley 24.240, un directorio de services oficiales y la oferta de SAT Global, Mendly, STApp, SST 2.5, Nixora, Flicty, Fixtrack, Kontto y Líder Gestión.
+
+**Decisión:** NO-GO para SaaS genérico de órdenes de reparación, seguimiento de talleres, presupuestos, stock, caja, garantías o centros autorizados. La oferta local es amplia; SAT Global publica incluso funciones específicas para centros autorizados, garantías de fabricantes, certificados y expedientes. Mendly publica ARS 39.999/mes y STApp ARS 19.999/mes para sus planes consultados.
+
+**Brecha residual:** conciliación de garantías entre fabricantes/importadores y redes de services. No hay evidencia independiente suficiente de rechazos, demoras, volumen económico ni falta de cobertura por sistemas actuales. No se aprueba.
+
+**Límites:** investigación secundaria; sin entrevistas propias, pruebas funcionales, pilotos, clientes ni pagos. Métricas de proveedores no auditadas. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R43 — servicios técnicos y talleres de reparación](../01-rondas/40-49/r43-servicios-tecnicos-y-talleres-reparacion.md).
+
+## Antecedente: R42
 R42 investigó cocherías, empresas funerarias, planes de previsión y administración de cementerios. Se encontraron requisitos operativos y documentales en normativa, beneficios de entidades y pliegos públicos. La competencia incluye JKMATE, GEFU/LogTech, SFUN, FuneDev y Kindred para funerarias; SAIP, CiviTEC y SIGeMi para cementerios, además de opciones internacionales.
 
 **Decisión:** NO-GO para SaaS genérico de gestión funeraria, expediente digital, coordinación de servicios o administración de cementerios. La oferta vertical es profunda y cubre gran parte del circuito. No se halló evidencia independiente de una brecha actual, repetida y con comprador dispuesto a pagar.
