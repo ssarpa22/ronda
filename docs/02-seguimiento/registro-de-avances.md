@@ -1022,3 +1022,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, altas en demos, pilotos, clientes ni pagos. Métricas y beneficios de proveedores son claims comerciales. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables.
 
 **Documento:** [R43 — servicios técnicos y talleres de reparación](../01-rondas/40-49/r43-servicios-tecnicos-y-talleres-reparacion.md).
+
+
+## 2026-11-29 — R44: autoescuelas y academias de conducción
+
+**Pregunta:** ¿las escuelas de manejo tienen un proceso operativo repetido que no esté bien cubierto por software?
+
+**Contexto normativo:** el Código de Tránsito y Transporte de CABA (Ley 2148, Anexo I) incluye requisitos de libros de actas de alumnos/uso de pistas y altas/bajas de vehículos e instructores, seguro y dotación mínima. La fuente consultada contiene modificaciones; no se extrapola a otras jurisdicciones.
+
+**Competencia:** Drivia publica agenda, alumnos, instructores, pagos, web, reservas, CRM de leads, reportes y sucursales; declara 40+ autoescuelas activas. Volante by Kopia ofrece agenda, portales, GPS/foto para validación de clase, rendición de cobros y flota, con ARS 59.000/mes primeros dos meses y luego ARS 80.000. 4driving publica asignación sin choques, packs descontados por minutos reales, instructores habilitados y vencimientos de VTV/seguro. Vialsys ofrece agenda, legajos, flota, cobros, Mercado Pago y bot de WhatsApp. Digital Nexo publica gestión integral desde ARS 69.900/mes. También se identificaron Mi Escuela de Manejo Digital, ManejoTotal, ConduceMax y CEACloud.
+
+**Brechas examinadas:** asignación alumno–instructor–vehículo; packs por minutos dictados; validación de clases; vencimientos de flota; cobros/liquidación de instructores; registros regulatorios. La oferta actual cubre ampliamente los primeros cinco. No se encontró evidencia independiente de una falla repetida en registros regulatorios o de una demanda no cubierta por jurisdicción.
+
+**Decisión:** NO-GO para SaaS generalista de autoescuelas, agenda, packs, cobros, portales, flota, vencimientos, validación GPS o CRM. Al menos nueve proveedores publican soluciones especializadas/adaptadas. No se identificó una brecha actual, independiente y con comprador dispuesto a pagar.
+
+**Hipótesis residual:** formación profesional y flotas especiales (camiones, colectivos, maquinaria agrícola, categorías avanzadas). No se encontraron compradores ni evidencia de que las herramientas existentes fallen en ese segmento; queda sin aprobación.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Logos, adopción y testimonios son claims comerciales. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R44 — autoescuelas y academias de conducción](../01-rondas/40-49/r44-autoescuelas-y-academias-conduccion.md).
