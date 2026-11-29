@@ -916,3 +916,27 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 - [Investigación transversal: brecha digital y distribución](../investigacion-transversal-brecha-digital-y-distribucion.md).
 
 **Reglas:** no construir hasta validar un dolor repetido, uso sostenido y compromisos de pago. No publicar conversaciones, patentes, nombres ni documentación privada de familiares, docentes, estudiantes o empleados.
+
+
+## 2026-11-29 — R39: prueba de la hipótesis residual de conciliación multiempresa
+
+**Pregunta:** ¿la separación entre ERP del distribuidor, sistemas del transportista tercerizado, POD y remitos físicos deja una conciliación manual y costosa que no esté resuelta por la oferta actual?
+
+**Evidencia incorporada:**
+- BID / UNSAM / Gobierno de CABA (2022): entrevistas cualitativas con operadores medianos y grandes; en 14 empresas relevadas se registraron 632 vehículos y la mayoría de los casos tenía flota 100% tercerizada. Los transportistas entrevistados ya usaban aplicaciones móviles para certificar entregas, pero cuestionaban los remitos físicos firmados por las complicaciones y demoras en entrega y rendición. Fuente: https://buenosaires.gob.ar/sites/default/files/2023-03/Distribucion-urbana-de-mercancias-en-la-Ciudad-Autonoma-de-Buenos-Aires-propuestas-para-la-innovacion-en-politicas-publicas-en-infraestructura-marco-regulatorio-y-procesos-logisticos.pdf
+- Trabajo académico IUA (2014) sobre Arcor Arroyito: documenta rechazos comunicados por varios canales, remitos retenidos o extraviados, demoras para tramitar créditos y saldos vencidos. En el caso descrito, localizar documentación podía llevar más de 10 días. Es un caso histórico y empresarial, no una tasa sectorial. Fuente: https://repo.iua.edu.ar/bitstream/123456789/918/1/PG.A%20SALUZZO.pdf
+- Reddit (26/02/2026): caso individual internacional de POD de varios transportistas recibidos como fotos, escaneos, correos y WhatsApp, con conciliación manual y disputas de facturación. Una respuesta describe una adaptación de ERPNext como alternativa. Fuente: https://www.reddit.com/r/SupplyChainLogistics/comments/1rf5dn2/how_do_you_reconcile_delivery_notes_and_pods/
+
+**Auditoría competitiva actual:**
+- Flexxus publica integración de pedidos, remitos, stock, reparto, entregas parciales, devoluciones y cobranza, también con flota tercerizada.
+- Gutrak publica TMS, app de transportista, ePOD y Bridge para probar en paralelo con el sistema actual sin migración inicial; Starter publica USD 23/licencia mensual y USD 3/licencia diaria para hasta 10 vehículos simultáneos.
+- Mithandir Core publica automatización modular sobre el ERP existente, incluyendo pedidos, cobros/conciliación y control documental; declara tres distribuidoras en producción, cifras no auditadas independientemente.
+- Cendis declara flota propia/tercerizada, logística inversa, POD y rendición documental.
+
+**Decisión:** NO-GO para SaaS genérico de conciliación ERP–transportista–POD. Hay evidencia histórica de fricción real, pero no de una brecha actual, repetida e independiente que sobreviva a la oferta existente. No se encontró prueba de disposición a pagar por un producto adicional.
+
+**Siguiente paso:** cerrar esta formulación y cambiar de vertical en R40. Reabrir solo si aparece un comprador concreto con excepción recurrente, impacto económico demostrable y falta de solución en su ERP/TMS actual.
+
+**Límites:** investigación secundaria; sin entrevistas propias, pruebas, pilotos, clientes ni pagos. Los casos históricos no prueban prevalencia actual; Reddit es anecdótico; las capacidades y métricas de proveedores son declaraciones comerciales. No se estimó mercado, ingresos, ROI ni ahorro.
+
+**Documento:** [R39 — conciliación multiempresa y brecha residual](../01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md).
