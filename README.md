@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
- > **Decisión actual:** investigar una última vez el control de conformidad de servicios de limpieza tercerizados. Las hipótesis industriales END, contables y consorcios no se priorizan por falta de brecha defendible o competencia elevada.  
+> **Decisión actual:** las hipótesis industriales END, contables, consorcios, limpieza tercerizada y RMA genérico no mostraron una brecha defendible con evidencia suficiente. Continuar comparando sectores; no desarrollar todavía.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,8 +14,8 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 Amplia; 15 rondas documentadas | Investigar contratistas mineras pequeñas, plataformas actuales y fricciones no resueltas |
-| Selección de segmento | 🟡 Hipótesis: precontrol documental de contratistas mineras/Oil & Gas | Comparar con limpieza comercial y HVAC |
+| Investigación de mercado | 🟡 22 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
 | Diseño UX | ⚪ Pendiente | Prototipo después de validar |
@@ -64,6 +64,7 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 - [Decimoctava ronda: portales END e intercambio de informes](docs/decimoctava-ronda-portales-end-intercambio-informes-cierre-documental-2026-11-29.md)
 - [Decimonovena ronda: evidencia real del flujo multi-proveedor END](docs/decimonovena-ronda-multiproveedor-end-y-validacion-del-dolor-2026-11-29.md)
 - [Vigésima ronda: comparación entre limpieza, estudios contables y consorcios](docs/vigesima-ronda-comparacion-limpieza-contable-consorcios-2026-11-29.md)
+- [Vigésima segunda ronda: RMA, garantías y devoluciones B2B](docs/vigesimosegunda-ronda-rma-garantias-devoluciones-b2b-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -80,6 +81,6 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 
 ## Próxima meta
 
-La hipótesis industrial END no superó la investigación secundaria. La comparación de sectores deja limpieza tercerizada como candidata para una última ronda: auditorías públicas documentan problemas de control y conformidad, pero aún falta evidencia de compradores privados, costos y brecha frente a software existente. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La hipótesis industrial END no superó la investigación secundaria. Limpieza tercerizada y RMA B2B tampoco mostraron una brecha defendible frente a la competencia. La selección de vertical sigue abierta. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
