@@ -1,8 +1,8 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R39 — auditoría de la brecha residual entre distribuidor, ERP y transporte tercerizado.  
-**Decisión vigente:** NO-GO para marketplace genérico de cargas, software genérico de rendición y SaaS genérico de conciliación ERP–transportista–POD. Ninguna vertical aprobada.  
+**Último avance:** R40 — operación de guardias y seguridad privada.  
+**Decisión vigente:** NO-GO para marketplace genérico de cargas, software genérico de rendición, SaaS genérico de conciliación ERP–transportista–POD y software genérico de operación de guardias. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
@@ -13,7 +13,7 @@
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
 5. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.
 6. **[R39 — conciliación multiempresa y brecha residual](docs/01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)** — última auditoría de la hipótesis logística.
-7. [R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md) — antecedente de la hipótesis.
+7. [R40 — operación de guardias y seguridad privada](docs/01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md) — última investigación.\n8. [R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md) — antecedente de la hipótesis.
 
 ## Objetivo
 
