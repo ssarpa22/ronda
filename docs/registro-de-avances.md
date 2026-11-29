@@ -797,3 +797,23 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Interpretación:** la existencia de SaaS especializados no cierra la oportunidad. La pregunta comercial pasa a ser si una solución sencilla, accesible y enfocada puede servir mejor a una empresa que hoy resuelve procesos con chat, planillas y llamadas.
 
 **Documento:** [R37 ampliada: cadena de frío, pérdidas y brecha de adopción](trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — R37 ampliación: contraste competitivo, precios y fricciones de flotas
+
+**Trabajo realizado:** contraste de precios públicos y condiciones de entrada de Bitácora, Flotio, Viaria, ThorusGo, Lomva DataTrack y AUXILI.AR; búsqueda de señales de experiencia de usuarios en Reddit y G2; revisión del IDT 2026 de Avancargo.
+
+**Hallazgos principales:**
+- Hay soluciones con entrada accesible para flotas pequeñas: Viaria publica cinco vehículos gratis; Bitácora publica planes por unidad desde ARS 15.000; Flotio publica planes desde ARS 50.000/mes; ThorusGo ofrece GPS desde USD 10/vehículo/mes con mínimo de cinco; Lomva DataTrack publica monitoreo refrigerado desde USD 25/vehículo/mes. AUXILI.AR publica ARS 180.000 netos/mes para hasta cinco vehículos. Los planes no son comparables directamente y los importes son precios declarados por proveedores.
+- Por tanto, pierde fuerza la hipótesis genérica de que no hay software accesible para flotas chicas. La brecha, si existe, debe ser más específica: adopción, hardware, conectividad, implementación, integración, soporte, disciplina de carga o retorno percibido.
+- El IDT 2026 mantiene una señal de uso extendido de Excel/WhatsApp en asignación y seguimiento de viajes; la muestra es de Avancargo, actor comercial, y no debe considerarse censo.
+- Un hilo aislado de Reddit cuestiona la sustitución de GPS dedicado por ubicación de celular; su baja interacción y el perfil del autor impiden tratarlo como evidencia de comprador.
+- Resúmenes de G2 recogen quejas internacionales sobre lentitud, soporte, interfaz, alertas y precio de plataformas de flotas. No se atribuyen esos defectos a proveedores argentinos sin reseñas específicas.
+
+**Decisión:** CONTINUAR INVESTIGANDO, estrechando la pregunta. No aprobar un gestor genérico de flotas ni asumir que el segmento pequeño está desatendido por precio. Investigar qué proceso concreto sigue mal resuelto y por qué los compradores no adoptan las alternativas disponibles.
+
+**Próximo paso:** investigar tareas y compradores diferenciados: transportistas regionales de 2–20 unidades; distribuidores de alimentos con flota propia; y transportistas refrigerados. Buscar experiencias independientes de uso/abandono, costos totales, calidad de soporte, conectividad, instalación, y flujos que persisten en Excel/WhatsApp. No contactar ni programar.
+
+**Límites:** precios tomados de páginas públicas, sujetos a cambios y sin cotización; claims de proveedores no verificados; Reddit aislado; G2 internacional; IDT de Avancargo con potencial sesgo comercial. No hubo entrevistas, pilotos, clientes ni pagos; no se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [R37 — contraste competitivo, precios y fricciones para flotas pequeñas y medianas](r37-contraste-competitivo-precios-y-fricciones-flotas-argentina-2026-11-29.md).
