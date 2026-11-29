@@ -61,7 +61,7 @@ Prestaciones médicas, alquiler de equipamiento médico, laboratorios clínicos 
 - [R33 — debitos y recupero prestaciones medicas](05-salud-y-ciencias-de-vida/r33-debitos-y-recupero-prestaciones-medicas.md)
 - [R49 — alquiler equipamiento medico domiciliario](05-salud-y-ciencias-de-vida/r49-alquiler-equipamiento-medico-domiciliario.md)
 - [R52 — laboratorios analisis clinicos](05-salud-y-ciencias-de-vida/r52-laboratorios-analisis-clinicos.md)
-- [R56 — software veterinarias](05-salud-y-ciencias-de-vida/r56-software-veterinarias.md)
+- [R56 — software veterinarias](05-salud-y-ciencias-de-vida/r56-software-veterinarias.md)\n- [R58 — software para residencias geriátricas](05-salud-y-ciencias-de-vida/r58-software-residencias-geriatricas-argentina.md)
 
 ## Ambiente, servicios públicos y energía
 Residuos industriales y patogénicos, agua potable y costos energéticos.

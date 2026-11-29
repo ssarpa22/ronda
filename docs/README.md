@@ -19,7 +19,7 @@
 - [Brecha digital, informalidad y distribución](investigacion-transversal-brecha-digital-y-distribucion.md)
 - [Criterio transversal de oportunidades](00-marco/criterio-oportunidades-informalidad-y-distribucion.md)
 
-- [R57 — administración de alquileres para inmobiliarias](01-rubros/10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md) — NO-GO.
+- [R58 — software para residencias geriátricas](01-rubros/05-salud-y-ciencias-de-vida/r58-software-residencias-geriatricas-argentina.md) — NO-GO.\n- [R57 — administración de alquileres para inmobiliarias](01-rubros/10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md) — NO-GO.
 
 ## Archivo histórico
 Los documentos de rondas antiguas que permanecen directamente en `docs/` son versiones ampliadas o materiales originales previos. Se conservan para no perder contenido. Su consolidación con las fichas temáticas queda pendiente de una revisión comparativa.

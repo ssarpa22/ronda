@@ -1,7 +1,7 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso.  
-**Última ronda:** R57 — administración de alquileres para inmobiliarias (**NO-GO**).  
+**Última ronda:** R58 — software para residencias geriátricas (**NO-GO**).  
 **Vertical aprobada:** ninguna.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 

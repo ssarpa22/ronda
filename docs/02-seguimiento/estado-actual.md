@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R57 — administración de alquileres para inmobiliarias (NO-GO).
+**Último avance:** R58 — software para residencias geriátricas (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
+| R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |\n| R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
 | R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
 | R55 — mandatarios y gestorías del automotor | NO-GO | Oferta local y herramientas oficiales cubren los flujos centrales. |
 | R54 — conservadoras de ascensores | NO-GO | Competidores locales cubren mantenimiento, órdenes, remitos, QR y facturación. |
@@ -27,7 +27,22 @@
 | R41 — lavanderías industriales | NO-GO | Existen sistemas especializados y desarrollos internos; no se probó brecha pagable. |
 | R40 — seguridad privada | NO-GO | Suites locales e internacionales cubren guardias, turnos, rondas y novedades. |
 
-## Última investigación: R57
+## Última investigación: R58
+R58 investigó software de gestión para residencias geriátricas y hogares de adultos mayores en Argentina.
+
+**Compradores:** titulares y directores de residencias, administradores de grupos, responsables de enfermería y dirección médica. Un cruce secundario de registros abiertos publicado por BienCuidar informa 3.195 residencias activas al 08/10/2026; el propio informe aclara que es un piso por falta de un registro nacional único. Orbi publica 6.125 establecimientos, pero mezcla residencias con centros de jubilados, hogares y centros de día, por lo que no es comparable ni se adopta como TAM.
+
+**Dolor:** medicación y conciliación, continuidad entre turnos, disponibilidad de camas, dotación, stock, comunicación con familias, facturación y documentación. Las señales de fricción proceden en parte de proveedores que describen los problemas que sus sistemas resuelven; no son mediciones independientes de prevalencia.
+
+**Competencia:** Geriapp (desde ARS 140.000/mes hasta 10 residentes), Gentrix (ARS 120.000/mes), PERTS (ARS 120.000–420.000/mes según plazas), GERIGES (USD 40–120/mes), MedIT Care (Enterprise desde ARS 290.000 + IVA), InReside, Inforint AM, Intway y SGG. Los sistemas cubren residentes, historia clínica, medicación, enfermería, turnos, camas, stock, familias, facturación, financiadores, documentación y multi-sede en distintos alcances.
+
+**Decisión:** NO-GO para otro SaaS generalista geriátrico. El dolor es realista, pero la categoría tiene oferta argentina especializada y no se encontró brecha residual con evidencia independiente de repetición y presupuesto.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Precios y funciones son declaraciones públicas. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R58 — software para residencias geriátricas](../01-rubros/05-salud-y-ciencias-de-vida/r58-software-residencias-geriatricas-argentina.md).
+
+## Investigación anterior: R57
 R57 investigó software para inmobiliarias y administradores profesionales de alquileres en Argentina. Se identificaron compradores concretos (corredores, inmobiliarias y equipos administrativos), pero no un censo fiable de empresas compradoras. CUCICBA mantiene un directorio público con advertencia de datos incompletos; una referencia periodística cita alrededor de 40.000 corredores matriculados agrupados en COFECI, dato que no equivale a empresas ni compradores activos.
 
 **Dolor:** fuentes comerciales y testimonios describen problemas de ajustes, pagos parciales, mora, comprobantes, arreglos y liquidaciones. La evidencia es cualitativa y en parte proviene de proveedores con interés comercial.

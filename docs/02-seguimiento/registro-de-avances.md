@@ -1276,3 +1276,24 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y funcionalidades son declaraciones públicas; no se verificaron ventas, retención ni adopción. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R57 — administración de alquileres para inmobiliarias](../01-rubros/10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md).
+
+
+## 2026-11-29 — R58: software para residencias geriátricas y hogares de adultos mayores
+
+**Pregunta:** ¿existe una brecha operativa repetida, desatendida y con presupuesto para un nuevo software argentino para residencias de larga estadía?
+
+**Compradores:** titulares y directores de residencias, administradores de grupos, responsables de enfermería y dirección médica. Un cruce secundario de BienCuidar sobre padrones de PAMI, REFES, CABA y listados municipales/provinciales informa 3.195 residencias activas al 08/10/2026 y reconoce que no existe un registro único y completo. Orbi publica 6.125 establecimientos, pero incluye categorías diferentes (centros de jubilados, hogares y centros de día), por lo que no se comparan ambas cifras ni se usa la cifra mayor como mercado comprador.
+
+**Dolores reportados:** medicación, conciliación y registro de administración; traspaso entre turnos; ocupación de camas; dotación y turnos; stock de medicamentos/insumos; comunicación familiar; cuotas, financiadores, facturación y documentación de auditoría. Parte de estas descripciones procede de proveedores que comercializan software, por lo que se clasifican como señales cualitativas y no como evidencia independiente de frecuencia.
+
+**Marco:** la Resolución 3315/2023 promueve mejora continua y calidad centrada en la persona, pero el proceso oficial de reconocimiento no fiscaliza ni controla. La Resolución 2724/2023 describe comités de calidad y seguridad en establecimientos sociosanitarios y destaca polimedicación y conciliación; no se interpreta como prueba de demanda pagable de software.
+
+**Competencia:** Geriapp publica desde ARS 140.000/mes para hasta 10 residentes; Gentrix ARS 120.000/mes por residencia; PERTS ARS 120.000–420.000/mes según plazas; GERIGES USD 40–120/mes; MedIT Care Enterprise desde ARS 290.000/mes + IVA. También se identificaron InReside, Inforint AM, Intway y SGG Software. La cobertura anunciada incluye residentes, historia clínica, medicación, enfermería, turnos, camas, stock, familias, facturación ARCA, financiadores, documentación, permisos y multi-sede.
+
+**Brechas examinadas:** medicación, continuidad de turnos, dotación, auditorías, financiadores, familias e interrupciones de conectividad. No se encontró una brecha residual con evidencia independiente de repetición, falta de cobertura, comprador y presupuesto.
+
+**Decisión:** NO-GO para otro SaaS generalista de gestión geriátrica. La oferta especializada local es extensa y algunos proveedores ofrecen precios públicos, prueba, contratación o módulos a medida. No desarrollar esta formulación. Continuar con R59 en otra vertical.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Los precios y funcionalidades son declaraciones públicas. El recuento de BienCuidar es un cruce secundario de registros, no censo oficial nacional; el dato de Orbi incluye categorías distintas. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R58 — software para residencias geriátricas](../01-rubros/05-salud-y-ciencias-de-vida/r58-software-residencias-geriatricas-argentina.md).
