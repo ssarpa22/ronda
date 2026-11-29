@@ -1060,3 +1060,20 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims de proveedores no auditados. La normativa de productos no se confunde con requisitos locales de prestación del servicio. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R45 — control de plagas y fumigación](../01-rondas/40-49/r45-control-plagas-y-fumigacion.md).
+
+
+## 2026-11-29 — R46: alquiler y operación de baños químicos/sanitarios portátiles
+
+**Pregunta:** ¿los operadores argentinos de baños químicos para obras, industrias y eventos tienen una brecha de coordinación, mantenimiento, rutas, unidades, disposición de residuos y facturación?
+
+**Evidencia de compra en Argentina:** la Policía Federal publicó la Licitación Pública 0013/2026 para alquiler de baños químicos con desagote, bombeo de desechos, bactericida, reposición de producto y servicios eventuales (publicación 17/07/2026). La UNLaM publicó en abril de 2026 una contratación directa para dos baños químicos con limpieza semanal. Argentina Portátiles y ECO CANNING publican servicios de alquiler, entrega, mantenimiento, limpieza y retiro. Estas fuentes prueban compra/oferta del servicio, no brecha de software.
+
+**Competencia especializada:** ServiceCore ofrece software para portable restroom rental, septic y grease; programación, despacho, rutas, inventario, facturación y app de conductores. PJR Software es vertical y una comparativa secundaria publica USD 65/admin y USD 45/mobile por mes (verificar). PortaPro ofrece unidades, flota, rutas, app y modo offline. CRO/RapidWorks, MCS Rental Software, Routeware y Tank Track cubren operaciones de alquiler, hauling, rutas, prueba de servicio y facturación.
+
+**Brechas examinadas:** inventario/ubicación de unidades; frecuencias de limpieza y rutas; prueba de servicio y disposición; facturación recurrente; documentación y cumplimiento local; operadores pequeños sin software. Los flujos principales están cubiertos por suites especializadas. La localización argentina (ARCA, documentación de disposición final, contratos, soporte y conectividad) queda como hipótesis, pero no hay evidencia de que sea un bloqueo real de adopción ni de disposición a pagar.
+
+**Decisión:** NO-GO para SaaS genérico de alquiler de baños químicos, inventario, rutas, limpieza, tickets y facturación. Hay software especializado profundo; la demanda del servicio no equivale a demanda de un nuevo sistema.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Licitaciones prueban compras de servicios, no problemas de software. Claims de proveedores no auditados; precios comparativos secundarios. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R46 — baños químicos y sanitarios portátiles](../01-rondas/40-49/r46-banos-quimicos-y-sanitarios-portatiles.md).
