@@ -687,3 +687,27 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a datos privados. El 5–10% de Favaloro es de 2020. Funcionalidades de competidores se tomaron de sus páginas comerciales. No se estimó TAM, MRR, ROI, ahorro ni recupero.
 
 **Documento:** [Trigésima tercera ronda: débitos, rechazos y recupero de prestaciones médicas](trigesimotercera-ronda-debitos-rechazos-recupero-prestaciones-medicas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima cuarta ronda: siniestros y recupero de pérdidas empresariales
+
+**Trabajo realizado:** revisión de la Ley de Seguros, normativa de transporte, instrucciones documentales de aseguradoras, avisos laborales de siniestros y oferta de plataformas/servicios para empresas, brokers y aseguradoras.
+
+**Hallazgos principales:**
+- Los siniestros de transporte requieren acciones documentales urgentes: observaciones al recibir la carga, preservación de evidencia, inspecciones y reclamos a transportistas/aseguradoras dentro de plazos específicos. La Ley 17.418, la Ley 24.653, el Código Civil y Comercial y las instrucciones publicadas por aseguradoras describen el marco. Esto prueba complejidad y plazos, no pérdidas agregadas ni demanda de software.
+- Avisos de National Brokers, Aon y Evolución Seguros describen tareas profesionales de análisis, control documental, reclamos, liquidaciones, pagos y recuperos. Prueban que existe trabajo especializado, no una brecha comercial independiente.
+- InsurHub Empresas ofrece una plataforma argentina que centraliza pólizas, activos, coberturas, vencimientos, documentos, predenuncias y seguimiento de siniestros, incluso con múltiples brokers y aseguradoras. Es un competidor directo para el concepto de software corporativo.
+- ARM ofrece gestión técnica de reclamos y recuperos logísticos para exportadores, importadores, freight forwarders, aseguradoras y brokers. Publica USD 110 millones reclamados y 8.000 casos; son cifras del propio proveedor, no verificadas independientemente.
+- Claims Argentina combina gestión de siniestros, cuantificación de daños, flotas, peritos, repuestos y seguimiento de reparaciones. Grant ofrece plataforma y gestión tercerizada para aseguradoras, con legajos, trazabilidad, auditoría y métricas; sus cifras de volumen también son claims propios.
+- AdminSE, Abs​​anet y SiniestrosPro cubren partes de la gestión de cartera/siniestros para brokers y productores; estudios jurídicos y liquidadores son sustitutos para casos complejos.
+- No se encontró evidencia independiente de pérdidas no recuperadas, frecuencia de fallas documentales, valor recuperable ni disposición a pagar por una alternativa nueva.
+
+**Decisión:** NO-GO para SaaS genérico de gestión de siniestros empresariales, centro de control de pólizas/activos, portal documental de reclamos, CRM de siniestros para brokers o plataforma genérica de recupero de daños de transporte. InsurHub cubre la capa corporativa; ARM, Grant y Claims Argentina cubren gestión especializada/tercerizada. No se identificó una brecha defendible.
+
+**Hipótesis residual:** auditoría técnica independiente de reclamos de carga de alto valor con múltiples responsables. No aprobada: ARM ya es un competidor directo y no hay evidencia independiente de un subsegmento desatendido.
+
+**Próximo paso:** cambiar de familia de problemas. Priorizar pérdidas económicas verificables, comprador privado identificable y menor cobertura de plataformas/servicios especializados. Desarrollo continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a expedientes privados. Los datos de escala de ARM, Grant e InsurHub son declaraciones comerciales de sus propios proveedores. La normativa demuestra obligaciones, no pérdidas agregadas ni disposición a pagar. No se estimó TAM, MRR, ROI, ahorro ni recupero.
+
+**Documento:** [Trigésima cuarta ronda: siniestros y recupero de pérdidas empresariales](trigesimocuarta-ronda-siniestros-y-recupero-perdidas-empresariales-argentina-2026-11-29.md).
