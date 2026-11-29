@@ -1115,3 +1115,18 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria. Las licitaciones prueban compra del servicio, no software; montos no atribuibles a tecnología. Claims privados no auditados; registros GBA no son censo nacional; SIMEL tiene alcance condicionado por Ley 24.051. Sin entrevistas, pruebas, pilotos ni pagos. Sin TAM/MRR/ROI.
 
 **Documento:** [R48 — residuos patogénicos y trazabilidad](../01-rondas/40-49/r48-residuos-patogenicos-trazabilidad.md).
+
+
+## 2026-11-29 — R49: alquiler de equipamiento médico domiciliario
+
+**Segmento:** empresas argentinas que alquilan concentradores de oxígeno, CPAP/BiPAP, ventiladores, aspiradores, camas ortopédicas y equipamiento médico para domicilio/instituciones.
+
+**Demanda del servicio:** se identificaron operadores como Labelec, Soporte Vital, ATEMED, RESPIRAR, Seamed, Casa Libra y Oxy Net. Labelec declara más de 1.000 terapias regionales. Boletines oficiales del GCBA documentan compras de alquiler de concentradores en 2025 y 2026. Esto prueba actividad en el servicio, no compra de software.
+
+**Hallazgo competitivo decisivo:** FLAP Alquileres publica una solución argentina específica para equipamiento médico: disponibilidad por período, unidades identificadas, reservas, entregas, devoluciones efectivas y parciales, daños/faltantes, clientes y cobros. La plataforma declara fuera de alcance el mantenimiento, la trazabilidad sanitaria y las certificaciones. También se identificaron suites internacionales DME/HME como Brightree, NikoHealth, WellSky CareTend, ARM, RUX, TrackDME y Rentablez.
+
+**Decisión:** NO-GO para un SaaS generalista de alquiler médico. Las brechas de mantenimiento/sanitización y conciliación con financiadores quedan como hipótesis no validadas; no justifican desarrollo.
+
+**Límites:** investigación secundaria. Sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Los montos de compras públicas corresponden al alquiler de equipos, no a software.
+
+**Documento:** [R49 — alquiler de equipamiento médico domiciliario](../01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md).
