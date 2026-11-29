@@ -1,8 +1,8 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R44 — autoescuelas y academias de conducción.  
-**Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías y gestión funeraria/cementerios genérica y software genérico de servicios técnicos/reparación y autoescuelas. Ninguna vertical aprobada.  
+**Último avance:** R45 — control de plagas y fumigación.  
+**Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías y gestión funeraria/cementerios genérica y software genérico de servicios técnicos/reparación autoescuelas y control de plagas/fumigación. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
@@ -13,7 +13,8 @@
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
 5. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.
 6. **[R39 — conciliación multiempresa y brecha residual](docs/01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)** — última auditoría de la hipótesis logística.
-7. [R44 — autoescuelas y academias de conducción](docs/01-rondas/40-49/r44-autoescuelas-y-academias-conduccion.md) — última investigación.
+7. [R45 — control de plagas y fumigación](docs/01-rondas/40-49/r45-control-plagas-y-fumigacion.md) — última investigación.
+8. [R44 — autoescuelas y academias de conducción](docs/01-rondas/40-49/r44-autoescuelas-y-academias-conduccion.md).
 8. [R43 — servicios técnicos y talleres de reparación](docs/01-rondas/40-49/r43-servicios-tecnicos-y-talleres-reparacion.md).
 8. [R42 — servicios funerarios y gestión de cementerios](docs/01-rondas/40-49/r42-servicios-funerarios-y-gestion-cementerios.md).
 8. [R41 — lavanderías industriales y trazabilidad textil](docs/01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md).
