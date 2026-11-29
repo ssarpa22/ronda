@@ -144,3 +144,20 @@ Añadir:
 - **Bloqueado:** depende de otra decisión o recurso.
 - **Hecho:** existe evidencia verificable.
 - **Descartado:** decisión explícita de no continuar.
+
+
+## 2026-11-29 — Séptima ronda: adopción real de software en empresas argentinas
+
+**Hallazgo principal:** se encontraron dos empresas argentinas del sector que publican su sistema de gestión:
+- Deuma confirma en su propia web que utiliza Protecnus para planificar trabajos, conservar historial, gestionar comunicación entre clientes/técnicos/supervisores y habilitar solicitudes de visitas e informes.
+- SERMAX declara que Fracttal ya está operativo en sus contratos, con planificación preventiva, trazabilidad, QR e indicadores.
+
+**Caso Deuma:** Protecnus publicó un caso comercial donde describe que Deuma trabajaba con papel, Excel e historiales dispersos antes de adoptar la plataforma. El proveedor afirma 60% menos tareas administrativas y 35% más renovaciones de contrato. Estas métricas son claims comerciales, no resultados auditados independientemente; la adopción de Protecnus sí se confirma en la web de Deuma.
+
+**Escala y referencias:** Grupo Refri publica un contrato de mantenimiento para DIA en más de 700 tiendas, con equipo dedicado de seis técnicos y un ejecutivo de cuentas, pero no revela el software utilizado. Un aviso laboral argentino pide registrar tareas de climatización y mantenimiento en Fracttal One. Se encontraron procesos públicos de contratación estatal para mantenimiento de VRV/VRF y cámaras frigoríficas; esto valida contratación de servicios, no compra de software.
+
+**Interpretación:** ya no es defendible decir que el sector argentino está esperando ser digitalizado. Empresas medianas/grandes ya adoptan Protecnus o Fracttal; las funciones genéricas están cubiertas. La única hipótesis de Ronda que merece continuar es un segmento más pequeño (2–10 técnicos) con abonos recurrentes y una brecha concreta en las alternativas económicas. Todavía no hay evidencia de que esa brecha exista ni de que paguen por resolverla.
+
+**Decisión:** ITERAR; MVP bloqueado. Próximo paso: identificar empresas pequeñas con abonos y documentar su stack real, límites y proceso de conciliación de visitas/renovaciones.
+
+**Documento:** [Séptima ronda: empresas argentinas y adopción de software](empresas-argentinas-y-adopcion-software.md).
