@@ -893,3 +893,26 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Privacidad:** calendario, resoluciones y normas públicas pueden referenciarse; eso no convierte en públicos los legajos, informes identificables ni datos sensibles de menores.
 
 **Documento:** [Auditoría funcional de competencia y brecha de descubrimiento](../oportunidades/agenda-docente-institucional/06-auditoria-competencia-y-descubrimiento.md).
+
+
+## 2026-11-29 — Nuevo criterio transversal: informalidad operativa y brecha de adopción
+
+**Cambio de enfoque:** se incorpora a Ronda la investigación de personas y microoperadores que resuelven procesos recurrentes mediante WhatsApp, llamadas, papel, Excel, carpetas y memoria. La competencia relevante incluye sustitutos informales y no solo SaaS/ERP/TMS. Se evaluará por separado producto real, descubrimiento, confianza, onboarding, adopción y pago.
+
+**Evidencia nueva:**
+- IDT 2026 de Avancargo: 378 respuestas; Excel/WhatsApp domina cuatro procesos analizados. En asignación de viajes, 51,0% declara Excel/WhatsApp y 13,5% TMS/SaaS; en documentación de choferes/flota, 46,5% Excel/WhatsApp; en cobros/pagos, 38,7%. Costos (40,6%) y conocimiento (35,7%) aparecen como barreras. Fuente con interés comercial y muestra no presentada como censo; interpretar con cautela.
+- IDT 2023 difundido por El Cronista: 335 empresas; 54% dependía de teléfono/WhatsApp para ubicación de camiones, 37% usaba documentos físicos y 41% no tenía registración contable adecuada.
+- Estudio de apropiación tecnológica docente en PBA: muestra de 59 docentes; 86,4% tenía grupos de WhatsApp con colegas y 7 de cada 10 organizaba actividades con pares por ese canal. No mide conocimiento de SaaS docentes ni es representativo nacional.
+- UNNE/FAEDPYME 2025 para Chaco y Corrientes: adopción ERP reportada de 44% en microempresas, 62% pequeñas y 88% medianas; el uso de redes sociales comerciales es mucho más extendido. No equivale a medir uso de WhatsApp para gestión interna.
+- Estudio cualitativo de cinco PyMEs comerciales de Posadas documenta casos de gestión manual, cuadernos, planillas y WhatsApp; no permite generalizar.
+- Informe UNC sobre 98 industrias de Córdoba identifica barreras de conocimiento, capacitación, recursos humanos y cultura empresarial.
+
+**Casos del investigador:** una flota familiar de 3–4 camiones coordinada por WhatsApp y una docente estatal que desconocía las soluciones docentes identificadas. Se documentan como observaciones/casos aportados, no como entrevistas, clientes ni pilotos.
+
+**Decisión:** dar más peso a microtransportistas de 1–5 camiones y mantener la agenda docente como línea independiente de investigación. No aprobar ninguna vertical ni producto. Investigar el proceso exacto, sus consecuencias y el canal de confianza; no asumir que WhatsApp implica dolor ni que desconocimiento implica demanda.
+
+**Documentos nuevos:**
+- [Criterio transversal de informalidad y distribución](../00-marco/criterio-oportunidades-informalidad-y-distribucion.md).
+- [Investigación transversal: brecha digital y distribución](../investigacion-transversal-brecha-digital-y-distribucion.md).
+
+**Reglas:** no construir hasta validar un dolor repetido, uso sostenido y compromisos de pago. No publicar conversaciones, patentes, nombres ni documentación privada de familiares, docentes, estudiantes o empleados.
