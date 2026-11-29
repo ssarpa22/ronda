@@ -277,3 +277,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Documento:** [Duodécima ronda: control documental minero y contratistas](duodecima-ronda-control-documental-mineria-y-contratistas-2026-11-29.md).
 
 **Limitaciones:** investigación secundaria; no se contactó a empresas ni se verificaron clientes, ventas o retención de los productos. Los avisos laborales muestran tareas demandadas, no disposición de pago. Los claims de plataformas no son auditorías independientes.
+
+
+## 2026-11-29 — Decimotercera ronda: tamaño del segmento y competencia documental
+
+**Trabajo realizado:** análisis de una encuesta sectorial de proveedores mineros, registros provinciales, empresas certificadas en Neuquén, una oferta laboral reciente de responsable documental en San Juan y las propuestas actuales de AptaDoc y 1registro.
+
+**Hallazgos principales:**
+- La encuesta nacional de proveedores mineros 2024 informa que más del 67% de las empresas encuestadas eran micro y pequeñas; con medianas tramo I, el 92%. El 80% de las empresas interesadas en proveer también eran micro y pequeñas. Servicios representó el 47% de las respuestas.
+- El informe regional del Corredor Bioceánico consigna 545 inscripciones vigentes en Salta (agosto 2026) y unas 188 en Jujuy (septiembre 2026). En Neuquén, una publicación de agosto informa más de 1.000 empresas certificadas como neuquinas.
+- Estos números no equivalen a contratistas activos ni a compradores potenciales; los registros incluyen personas humanas y rubros diversos.
+- Una oferta laboral de una contratista minera en San Juan (10/11/2026) busca responsable de gestión documental para vencimientos, habilitaciones, personal, vehículos, F.931, ART, seguros, portales de clientes y auditorías ISO. Es una señal de trabajo humano dedicado, no de disposición a pagar por software.
+- AptaDoc cubre aptitud por minera/persona/vehículo/fecha, reglas por puesto, excepciones, documentos, QR, flota y modalidad gestionada.
+- 1registro cubre legajos para minería y Oil & Gas, carpetas por cliente, alertas y carga de archivos desde WhatsApp; además amplió su oferta al dossier de calidad de obra con observaciones, versiones y paquetes TOP.
+- La hipótesis de “un legajo único con alertas y carpetas por cliente” ya está atendida por competidores. No se encontró una brecha funcional defendible.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. El próximo estudio debe comparar dos problemas adyacentes: dossier de calidad/cierre de obra y preauditoría documental multi-cliente para consultoras/estudios que administran varias contratistas. Buscar evidencia independiente de tareas manuales y fricciones posteriores a las herramientas actuales.
+
+**Criterios de salida:** sin cambios: 5 empresas confirman el mismo dolor, 3 pilotos con datos autorizados y minimizados, 2 compromisos de pago por un segundo ciclo y revisión de privacidad/seguridad.
+
+**Documento:** [Decimotercera ronda: tamaño del segmento y competencia documental](decimotercera-ronda-tamano-segmento-y-competencia-documental-2026-11-29.md).
+
+**Limitaciones:** investigación secundaria. No hubo contactos, entrevistas, pilotos ni pagos. Los tamaños de registros no deben convertirse en TAM ni en estimaciones de ingresos. Los claims de competidores no se trataron como ventas verificadas.
