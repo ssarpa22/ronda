@@ -323,3 +323,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Los pliegos prueban requisitos contractuales, no demanda de software. Los claims comerciales se trataron como autodeclaraciones.
 
 **Documento:** [Decimocuarta ronda: dossiers de calidad y cierre documental industrial](decimocuarta-ronda-dossiers-calidad-cierre-documental-industrial-2026-11-29.md).
+
+
+## 2026-11-29 — Decimoquinta ronda: fabricantes argentinos y trazabilidad de dossiers
+
+**Trabajo realizado:** identificación de fabricantes argentinos de recipientes, tanques, piping, estructuras, skids y equipos industriales; revisión de sus sistemas de calidad publicados; mapeo de prestadores QA/QC, laboratorios, END y servicios de armado de dossiers; revisión de un aviso reciente de revisor QA/QC.
+
+**Empresas identificadas:** MAZZEO (Olavarría), EMU (Rosario), ITT (Quilmes), TECHNIA (Campana), Servicio Ingeniería de Taller (Victoria), ECDSUR (Cipolletti), Grupo Delta Sur (Campana/Zárate/Cipolletti), Industrias Bender (Neuquén), Metallo (Armstrong), SECIN, Barchetta, TORMEC y otras. Los perfiles se basan en directorios y webs corporativas; no son prospectos contactados ni compradores confirmados.
+
+**Hallazgos principales:**
+- Los fabricantes más visibles publican ISO/ASME, manuales de calidad, trazabilidad, inspecciones y DataBooks; varios parecen tener procesos internos profesionalizados. No son el primer cliente probable de un SaaS nuevo.
+- El ecosistema incluye laboratorios, inspectores, empresas END, QA/QC y consultoras que generan certificados, protocolos e informes que luego deben asociarse a equipos, materiales, juntas y entregables.
+- El aviso reciente de Trace Group para Bahía Blanca pide revisar índices Data Book, ITP, certificados, protocolos, integridad/trazabilidad, dossiers de Mechanical Completion y turnover, y mantener matrices de faltantes/observaciones. Confirma trabajo humano especializado, no intención de comprar software.
+- SER-IND, NoDTesting y NQA ofrecen servicios que cubren parte de la gestión documental, QA/QC y armado/revisión de dossiers. El competidor puede ser un prestador profesional, además de un EDMS o una planilla.
+- La oportunidad más específica para investigar sería el control de evidencias de fabricación de terceros: certificados de materiales, WPS/PQR/WPQ, mapas de juntas, informes END, reparaciones/reensayos y asociación a pieza/lote/tag/ITP.
+
+**Interpretación:** el segmento existe, pero las empresas grandes y certificadas ya tienen estructura y sistemas; las pequeñas podrían tener más fricción, aunque también menor presupuesto y procesos variables. No se encontró evidencia independiente suficiente de devoluciones, retenciones, horas perdidas o disposición a pagar.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Próxima ronda: comparar tres microflujos (certificados y trazabilidad de materiales; soldadura/END; dossier final/turnover) para encontrar uno repetido, costoso y no resuelto por las herramientas actuales.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Los datos de directorios y webs son autodeclarados; no se infiere stack ni dolor interno a partir de certificaciones o tamaño.
+
+**Documento:** [Decimoquinta ronda: fabricantes argentinos y trazabilidad de dossiers](decimoquinta-ronda-fabricantes-argentinos-y-trazabilidad-dossiers-2026-11-29.md).
