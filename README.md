@@ -1,11 +1,13 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R50 — mantenimiento y recarga de extintores.  
+**Último avance:** R51 — laboratorios de calibración metrológica.  
 **Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías, gestión funeraria/cementerios, software genérico de servicios técnicos/reparación, autoescuelas, control de plagas/fumigación, alquiler de sanitarios portátiles gestión generalista de cooperativas de agua potable y trazabilidad generalista de residuos patogénicos/peligrosos y alquiler generalista de equipamiento médico domiciliario y software generalista para talleres de mantenimiento/recarga de extintores. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
+
+- [R51 — laboratorios de calibración metrológica](docs/01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md) — NO-GO para SaaS generalista.
 
 1. **[Índice y mapa de documentación](docs/README.md)** — estructura completa, rondas, temas y rutas de lectura.
 2. **[Estado actual y decisiones abiertas](docs/02-seguimiento/estado-actual.md)** — qué sabemos, qué descartamos y qué falta probar.
