@@ -1,12 +1,13 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R55 — mandatarios y gestorías del automotor.  
-**Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías, gestión funeraria/cementerios, software genérico de servicios técnicos/reparación, autoescuelas, control de plagas/fumigación, alquiler de sanitarios portátiles gestión generalista de cooperativas de agua potable y trazabilidad generalista de residuos patogénicos/peligrosos y alquiler generalista de equipamiento médico domiciliario y software generalista para talleres de mantenimiento/recarga de extintores. software generalista para profesionales y consultoras de Higiene y Seguridad laboral y gestorías del automotor. Ninguna vertical aprobada.  
+**Último avance:** R56 — software para clínicas y consultorios veterinarios.  
+**Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías, gestión funeraria/cementerios, software genérico de servicios técnicos/reparación, autoescuelas, control de plagas/fumigación, alquiler de sanitarios portátiles gestión generalista de cooperativas de agua potable y trazabilidad generalista de residuos patogénicos/peligrosos y alquiler generalista de equipamiento médico domiciliario y software generalista para talleres de mantenimiento/recarga de extintores. software generalista para profesionales y consultoras de Higiene y Seguridad laboral y gestorías del automotor y software generalista para clínicas veterinarias. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
 
+- [R56 — software para clínicas y consultorios veterinarios](docs/01-rondas/40-49/r56-software-veterinarias.md) — NO-GO para un nuevo SaaS generalista.
 - [R55 — mandatarios y gestorías del automotor](docs/01-rondas/40-49/r55-mandatarios-gestorias-automotor.md) — NO-GO para un nuevo SaaS generalista.
 - [R54 — empresas conservadoras de ascensores](docs/01-rondas/40-49/r54-empresas-conservadoras-ascensores.md) — NO-GO para un nuevo SaaS generalista.
 - [R53 — profesionales y consultoras de Higiene y Seguridad laboral](docs/01-rondas/40-49/r53-consultoras-higiene-seguridad.md) — NO-GO para un nuevo SaaS generalista.
