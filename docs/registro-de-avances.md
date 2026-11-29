@@ -175,3 +175,20 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Calidad de señal:** estas webs demuestran oferta de mantenimiento recurrente, pero no revelan software actual, número de contratos activos ni dolor administrativo. Por tanto, no se cuentan como compradores potenciales validados.
 
 **Actualización de shortlist:** P07 RefriFast, P08 Econex y P09 Proclimes se agregaron a [prospectos prioritarios](prospectos-prioritarios.md).
+
+
+## 2026-11-29 — Octava ronda: control de acuerdos y excepciones
+
+**Evidencia de comprador:** se amplió el análisis de testimonios públicos. En r/ProHVACR, una empresa familiar de cuatro técnicos explica que utiliza Service Fusion, pero necesita Excel para controlar niveles de acuerdos, visitas incluidas y renovaciones; no quiere cambiar su CRM ni necesita duplicar facturación. En otra discusión, una empresa que usa Service Fusion describe el problema de contactar manualmente a cada cliente para coordinar preventivos cuando crece la cartera. Un negocio de cuatro personas describe el uso de WhatsApp, calendarios, cuadernos y Excel, con datos dispersos y seguimientos omitidos.
+
+**Competencia nueva:** se encontró UsePact, microproducto para acuerdos HVAC que publica seguimiento de acuerdos, avisos de renovación y detección de clientes sin plan; declara gratis hasta 15 acuerdos y USD 29/mes después. Su autor comentó que todavía no había logrado que la encargada de oficina exportara la lista para probarlo con datos reales. El precio no prueba ventas ni disposición de pago. Deepsel ofrece una planilla gratuita que registra acuerdo, equipos, visitas debidas/agendadas/realizadas, pagos y renovaciones. Esto refuerza que Excel/Sheets es un sustituto serio.
+
+**Nueva hipótesis:** el trabajo más específico podría ser una bandeja de excepciones de acuerdos: clientes sin contactar, sin respuesta, visitas no coordinadas, visitas parciales, renovaciones próximas y acuerdos próximos a renovarse sin cumplir alcance. Sería una capa complementaria al FSM/facturación existente, no otro CRM completo.
+
+**Riesgos:** Ofixio y Auvo ya anuncian contratos y preventivos; una planilla puede ser suficiente; la doble carga puede frenar adopción; no hay prueba local de dolor ni de pago; el creador de un microproducto comparable reporta fricción para conseguir datos de prueba.
+
+**Experimento recomendado sin código:** piloto manual con datos autorizados/anonimizados: normalizar acuerdos y visitas, devolver excepciones y medir visitas recuperadas, horas ahorradas y renovaciones en riesgo. Exigir pago por un segundo ciclo para validar valor recurrente.
+
+**Decisión:** ITERAR; MVP bloqueado. No construir un tracker genérico ni confiar en el precio anunciado de competidores como prueba de mercado.
+
+**Documento:** [Octava ronda: control de acuerdos y excepciones](octava-ronda-control-acuerdos-y-excepciones.md).
