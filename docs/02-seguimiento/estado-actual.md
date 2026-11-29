@@ -5,7 +5,8 @@
 **Último avance:** R56 — software para clínicas y consultorios veterinarios (NO-GO).
 
 ## Decisiones vigentes
-| Clínicas y consultorios veterinarios | NO-GO para SaaS generalista | R56 encontró al menos 11 sistemas especializados argentinos, nueve con precios públicos, que cubren agenda, historia clínica, vacunas, inventario, caja, facturación, recordatorios, portales y funciones IA. Los dolores de inventario, integraciones y documentación aparecen en foros extranjeros, pero no se validaron localmente ni como brecha pagable |\n| Mandatarios y gestorías del automotor | NO-GO para SaaS generalista | R55 encontró al menos cuatro productos argentinos con planes/precios y cobertura de trámites, clientes, vehículos, presupuestos, caja, formularios, delegación y portales; SITE/DNRPA ya digitaliza parte del circuito registral. No se probó una brecha residual pagable |
+| Clínicas y consultorios veterinarios | NO-GO para SaaS generalista | R56 encontró al menos 11 sistemas especializados argentinos, nueve con precios públicos, que cubren agenda, historia clínica, vacunas, inventario, caja, facturación, recordatorios, portales y funciones IA. Los dolores de inventario, integraciones y documentación aparecen en foros extranjeros, pero no se validaron localmente ni como brecha pagable |
+| Mandatarios y gestorías del automotor | NO-GO para SaaS generalista | R55 encontró al menos cuatro productos argentinos con planes/precios y cobertura de trámites, clientes, vehículos, presupuestos, caja, formularios, delegación y portales; SITE/DNRPA ya digitaliza parte del circuito registral. No se probó una brecha residual pagable |
 | Área | Decisión | Motivo |
 |---|---|---|
 | Bolsas de cargas y marketplace genérico de retornos | NO-GO | Problema real, pero abundan operadores y existen barreras de liquidez y confianza |
