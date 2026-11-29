@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** las hipótesis industriales END, contables, consorcios, limpieza tercerizada, RMA genérico y conciliación B2B no mostraron una brecha defendible. La auditoría independiente de liquidaciones de granos también encontró competencia profesional directa; queda como hipótesis no validada, no como producto aprobado. No desarrollar todavía.  
+> **Decisión actual:** las hipótesis industriales END, contables, consorcios, limpieza tercerizada, RMA genérico y conciliación B2B no mostraron una brecha defendible. La auditoría independiente de liquidaciones de granos encontró competencia profesional directa. La gestión genérica de patios/turnos de camiones también tiene proveedores locales consolidados. Ninguna vertical está aprobada. No desarrollar todavía.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 25 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 26 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -58,6 +58,7 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 - [Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B](docs/vigesimotercera-ronda-conciliacion-cuentas-corrientes-cobranzas-b2b-argentina-2026-11-29.md)
 - [Vigésima cuarta ronda: control de liquidaciones, pesajes y mermas de granos](docs/vigesimocuarta-ronda-control-liquidaciones-pesajes-mermas-granos-argentina-2026-11-29.md)
 - [Vigésima quinta ronda: auditoría independiente de liquidaciones, competencia y validación](docs/vigesimoquinta-ronda-auditoria-liquidaciones-granos-competencia-validacion-2026-11-29.md)
+- [Vigésima sexta ronda: gestión de turnos, patios y esperas de camiones](docs/vigesimosexta-ronda-gestion-turnos-patios-espera-camiones-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -74,6 +75,6 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 
 ## Próxima meta
 
-La auditoría independiente de liquidaciones de granos no superó todavía el umbral para seleccionar una vertical. Hay una oferta directa de SRI y servicios profesionales de AZ Group y Globaltecnos, pero no se pudieron verificar resultados independientes ni disposición a pagar por una herramienta adicional. La siguiente ronda debe comparar otras oportunidades con señales más directas de compradores, pérdidas económicas y brechas competitivas. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La auditoría independiente de liquidaciones de granos y la gestión genérica de patios/turnos de camiones no superaron el umbral para seleccionar una vertical. En logística hay proveedores locales con cobertura amplia (EasyDocking, MMCALL y Silcar), además de sistemas propios y STOP. La siguiente ronda debe cambiar de familia de problemas y buscar pérdidas económicas verificables, compradores privados identificables y brechas no cubiertas. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
