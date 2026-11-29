@@ -192,3 +192,23 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Decisión:** ITERAR; MVP bloqueado. No construir un tracker genérico ni confiar en el precio anunciado de competidores como prueba de mercado.
 
 **Documento:** [Octava ronda: control de acuerdos y excepciones](octava-ronda-control-acuerdos-y-excepciones.md).
+
+
+## 2026-11-29 — Novena ronda: comparación de cinco verticales
+
+**Trabajo realizado:** comparación de control de plagas, limpieza comercial/facility services, protección contra incendios/matafuegos, ascensores y jardinería/espacios verdes. Se revisaron productos argentinos, páginas de precios, funcionalidades, fuentes comunitarias y señales de adopción.
+
+**Hallazgos principales:**
+- Control de plagas: Emplag publica planes de ARS 59.000 promocional, ARS 147.500 y ARS 295.000; Auvo publica un flujo vertical de contratos, rutas, productos/dosis, puntos de control y certificados. La evidencia de dolor independiente es limitada; un caso de Reddit describe Excel y tareas administrativas nocturnas, pero el autor del hilo vende software y reconoce casi ningún ingreso de su producto.
+- Limpieza comercial: BUCCDESS publica Clean Spot Check para check-in geolocalizado, checklists, fotos y auditoría; Liberes oClock cubre fichaje/turnos y CleanTime publica GPS, horas y ARCA. La oportunidad podría estar en cumplimiento y margen por sede, pero no se verificó disposición a pagar.
+- Incendios/matafuegos: Vantik, Emplag y GEMA ya cubren historial, vencimientos, QR, inspecciones y órdenes. La competencia especializada es real; no hay espacio demostrado para un clon.
+- Ascensores: Ascento publica ARS 69.000/119.000/169.000 al mes; LiftManager publica ARS 99.000; Elevar App ofrece suite vertical. La competencia funcional es muy alta.
+- Jardinería: la búsqueda no produjo evidencia argentina suficiente; no se interpreta como oportunidad sino como laguna de investigación.
+
+**Interpretación:** la categoría amplia de software de mantenimiento/servicios de campo está competida. Control de plagas tiene flujo vertical claro pero varios competidores; limpieza comercial tiene una posible brecha menos definida en control de cumplimiento/margen por sede; ascensores no debe priorizarse. Ninguna alternativa demuestra por sí misma un mercado rentable para Ronda.
+
+**Decisión:** no elegir todavía un nuevo vertical y mantener MVP bloqueado. Próxima investigación: comparar empresas pequeñas (2–20 técnicos/operarios) de control de plagas, limpieza comercial y HVAC, identificando stack real, problema repetido y señales públicas de compra. Exigir cinco empresas con el mismo dolor, tres pilotos con datos autorizados y dos compromisos de pago antes de programar.
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas, no hay entrevistas, pilotos ni pagos confirmados. Los precios son nominales y pueden cambiar. Los claims de proveedores no se tratan como métricas auditadas.
+
+**Documento:** [Novena ronda: comparación de cinco verticales](novena-ronda-comparacion-verticales-2026-11-29.md).
