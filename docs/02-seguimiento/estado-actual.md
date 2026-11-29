@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R47 — cooperativas de agua potable (NO-GO).
+**Último avance:** R48 — operadores de residuos patogénicos y peligrosos (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -17,7 +17,7 @@
 | Servicios técnicos y talleres de reparación | NO-GO para software genérico | R43 encontró oferta local amplia para órdenes, presupuestos, stock, WhatsApp, facturación, garantías y hasta centros autorizados; no se probó una brecha residual actual |
 | Autoescuelas y academias de conducción | NO-GO para software genérico | R44 identificó al menos nueve ofertas específicas que cubren agenda, packs, instructores, flota, cobros, portales y validación de clases; no se probó una brecha residual |
 | Control de plagas y fumigación | NO-GO para SaaS genérico | R45 identificó PlagasApp, Emplag, Auvo, AteneaSoft y otros productos que cubren certificados, recurrencias, rutas, productos/dosis, evidencia y portales; no se probó una brecha actual |
-| Cooperativas de agua potable | NO-GO para ERP/SaaS generalista, lectura móvil o portal | R47 encontró múltiples proveedores argentinos que cubren socios, medidores, lecturas, facturación, cobranza, contabilidad, reclamos y autogestión; no se demostró una brecha repetida ni disposición a pagar por otra solución |
+| Residuos patogénicos/peligrosos | NO-GO para SaaS generalista de manifiestos, trazabilidad y retiros | GBA ya dispone de manifiestos electrónicos, validación/cierre, certificados y lotes; SIMEL cubre residuos peligrosos bajo Ley 24.051; existen soluciones privadas de operación/portal |\n| Cooperativas de agua potable | NO-GO para ERP/SaaS generalista, lectura móvil o portal | R47 encontró múltiples proveedores argentinos que cubren socios, medidores, lecturas, facturación, cobranza, contabilidad, reclamos y autogestión; no se demostró una brecha repetida ni disposición a pagar por otra solución |
 | Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
 
 ## Última investigación: R46
@@ -93,7 +93,21 @@ La competencia vertical es amplia: Softnik, Guarnic, CGuardPro y Rondas Pro publ
 
 **Pregunta residual:** posible auditoría del lado del cliente contratante que administra varias sedes y proveedores de seguridad. No está validada y debe competir con portales de clientes existentes. Próximo paso: cambiar de vertical en R41.
 
-## Última investigación: R47 — cooperativas de agua potable
+## Última investigación: R48 — operadores de residuos patogénicos y peligrosos
+
+**Decisión:** NO-GO para SaaS generalista de manifiestos, certificados, trazabilidad documental, portal de generadores o coordinación básica de retiros. La Provincia de Buenos Aires ya dispone de una plataforma de Manifiestos Electrónicos que permite generar, validar, rechazar, aprobar y cerrar manifiestos; emitir certificados; buscar documentos y cargar manifiestos patogénicos por lotes. SIMEL ofrece manifiesto electrónico nacional para residuos peligrosos bajo el ámbito de la Ley 24.051. SERPA/Flowcore publica una app para generadores con historial, manifiestos, disposición final, cancelación de visitas y SLA; INERTECH y GESTIONAR ofrecen trazabilidad/gestión del servicio.
+
+**Demanda observada:** licitaciones del Hospital Garrahan, San Isidro, Posadas, SENASA y Azul prueban compras recurrentes del servicio de recolección/tratamiento, no de software. San Isidro publicó ARS 2.953.680.000 de presupuesto oficial para el servicio; Posadas publicó una adjudicación por ARS 366.000.000 para un renglón. Estos montos no se atribuyen a tecnología.
+
+**Brechas examinadas:** interoperabilidad jurisdiccional, diferencias de pesaje/contenedores, certificados y coordinación/SLA. No se encontraron pruebas independientes de fallas repetidas en sistemas existentes, impacto medible o compradores con presupuesto para una capa nueva.
+
+**Condición de reapertura:** evidencia de generadores/transportistas/plantas que ya utilizan sistemas oficiales y privados y aun así sufren un problema concreto y repetido, cuantificable y no resuelto, junto con presupuesto o compromiso de piloto pago.
+
+**Límites:** investigación secundaria; claims privados no auditados; registros GBA no son censo nacional; alcance de SIMEL sujeto a Ley 24.051. Licitaciones son de servicios, no software. Sin entrevistas, pruebas, pilotos ni pagos; sin estimaciones TAM/MRR/ROI.
+
+Documento: [R48 — residuos patogénicos y trazabilidad](../01-rondas/40-49/r48-residuos-patogenicos-trazabilidad.md).
+
+## Investigación anterior: R47 — cooperativas de agua potable
 
 R47 investigó cooperativas argentinas proveedoras de agua potable. Un relevamiento de UNLP (2022) informó 157 cooperativas en la provincia de Buenos Aires y visitas a 50 localidades; la OCDE publicó una referencia nacional histórica de 1.407 cooperativas basada en SIPH 2016. Estos datos prueban la existencia de prestadores, no un mercado actual direccionable de software.
 
