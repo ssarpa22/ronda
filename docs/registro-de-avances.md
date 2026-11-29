@@ -367,3 +367,24 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Requisitos de pliegos no prueban demanda de software; perfiles corporativos son autodeclarados. No se estimó TAM ni facturación potencial.
 
 **Documento:** [Decimosexta ronda: microflujos de trazabilidad, soldadura y END](decimosexta-ronda-microflujos-trazabilidad-soldadura-end-2026-11-29.md).
+
+
+## 2026-11-29 — Decimoséptima ronda: competencia específica en soldadura y END
+
+**Trabajo realizado:** búsqueda de software especializado en trazabilidad de soldaduras, inspección END y dossier; revisión de precios publicados y señales laborales recientes en QA/QC argentino.
+
+**Hallazgos principales:**
+- Weld Intra (Intact Apps) ya describe un registro por soldadura que conecta planos, revisiones, procedimientos, soldadores, materiales, inspecciones, reparaciones/reensayos, mapas, archivos versionados y solicitudes/resultados END. Está en beta privada; precios anunciados para lanzamiento US$29/79/249 por mes según plan.
+- e-NDICC-ERP ofrece órdenes de inspección, reportes, fotografías, trazabilidad, libros de soldadura, dossiers y aplicación móvil offline. Publica precios en pesos colombianos (COP), no argentinos.
+- WeldCard también anuncia mapas, trazabilidad de materiales, informes END, no conformidades y auditoría.
+- Un buyer's guide de noviembre 2026 mapea otros productos NDT internacionales; no encontró una base robusta de reseñas independientes específicas para NDT.
+- Avisos recientes de Trace Group, Oilfield Production Services y Eramet confirman demanda laboral para revisar Data Books, ITP, certificados, informes END, trazabilidad, no conformidades y QA/QC. No prueban disposición a pagar por otro software.
+- El Instituto Argentino de Siderurgia delimita competencias: el dictamen técnico de END corresponde a personal calificado/certificado. Un software de control documental no debe aprobar ensayos ni soldaduras.
+
+**Interpretación:** el concepto amplio de trazabilidad de soldadura/END ya está cubierto por competidores directos. No se debe construir un clon ni iniciar MVP. Podría existir una fricción residual en captura de campo, intercambio proveedor END-contratista, revisión del cliente, cambios de plano o cierre, pero no se encontró evidencia suficiente.
+
+**Decisión:** una ronda adicional para buscar evidencia independiente de fricciones residuales y adopción local. Si no aparece un dolor repetido, costoso y no resuelto, abandonar esta hipótesis.
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas ni proveedores; no hay compradores argentinos confirmados, entrevistas, pilotos ni ventas. Los precios son publicados por vendedores, no prueba de ventas. Los avisos laborales prueban tareas, no presupuesto.
+
+**Documento:** [Decimoséptima ronda: competencia específica en soldadura y END](decimoseptima-ronda-competencia-soldadura-end-2026-11-29.md).
