@@ -106,3 +106,18 @@ No está probado que los competidores no lo resuelvan. ProfePanel o BRB podrían
 - **CONTINUAR INVESTIGANDO:** workflow institucional personal, contextualizado por jurisdicción y normativa, que conecte requerimientos, reuniones, acuerdos, documentos y seguimiento sin duplicar sistemas oficiales.
 
 La principal amenaza directa es ProfePanel; BRB es relevante para dirección/documentos; Aulix y SInIDE para gestión institucional. El espacio residual no está demostrado.
+
+
+## 8. Auditoría funcional y calidad de evidencia (29/11/2026)
+
+La revisión posterior separó la calidad de la página, la existencia de una aplicación, la cobertura funcional y la calidad/adopción real. No se debe inferir que una web floja implica producto malo, ni que una web profesional demuestra producto bueno.
+
+- **ProfePanel** es el competidor directo que merece prueba funcional: publica capturas, videos/tutoriales, prueba gratuita de 30 días, acceso de clientes y un precio mensual visible de ARS 9.499 en la fecha consultada. Sus módulos ya cubren agenda/eventos, documentos, actas e informes, además de funciones áulicas. Es una declaración de proveedor; no se probó el sistema autenticado.
+- **BRB Educa** declara 11 plataformas (10 en producción), manuales, tutoriales, versiones y apps enlazadas. La amplitud no demuestra integración: no se verificó identidad compartida, historial, datos conectados ni calidad de cada aplicación. No contar el número de plataformas como ventaja en sí misma.
+- **Aulix** apunta a gestión institucional integral y declara una app móvil y convenios para escuelas públicas. No se verificó experiencia interna, reseñas fiables ni adopción independiente.
+- **SInIDE** es un sustituto público para registros y procesos escolares oficiales; no debe duplicarse.
+- **REDES** es principalmente fuente/repositorio de calendario y agenda, no un workflow personal completo.
+
+Se abrió una hipótesis separada de **brecha de descubrimiento**: una docente de gestión estatal no conocía estas soluciones. Es una observación anecdótica que justifica investigar conocimiento, canales de descubrimiento, confianza y barreras de adopción; no demuestra tamaño de mercado ni disposición a pagar.
+
+**Nuevo documento:** [Auditoría de competencia y brecha de descubrimiento](06-auditoria-competencia-y-descubrimiento.md).
