@@ -620,3 +620,23 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a facturas privadas. Los porcentajes de ahorro, cantidad de clientes, años de operación y montos recuperados son claims comerciales. Los avisos laborales prueban tareas, no pérdidas o intención de compra. No se estimó TAM, MRR, ROI ni ahorro.
 
 **Documento:** [Vigésima novena ronda: auditoría de gasto en telecomunicaciones, cloud y SaaS](vigesimonovena-ronda-auditoria-gasto-telecom-cloud-saas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico
+
+**Trabajo realizado:** comparación de ascensores/elevadores, extintores e instalaciones fijas contra incendio, y calderas/aparatos sometidos a presión. Revisión de normativa oficial, sistemas digitales públicos, licitaciones y oferta privada de software/servicios.
+
+**Hallazgos principales:**
+- CABA integra elevadores, instalaciones fijas contra incendio y artefactos térmicos en un sistema oficial de conservación edilicia. Los libros digitales, informes de profesionales, asignación de empresas y registros de visitas ya forman parte del circuito oficial.
+- Ascensores: las conservadoras tienen permiso anual y deben mantener los libros digitales al día. Elevar App y Ascento ofrecen software vertical con agenda, equipos, técnicos, remitos, QR, informes y facturación. Ascento publica planes desde ARS 69.000/mes en la consulta realizada; precio comercial sujeto a cambios.
+- Extintores: CABA fija vigencia anual de recarga y control conjunto. Se encontraron licitaciones públicas concretas de 2025/2026. SIGEX y GEMA ofrecen software especializado; Isomat y otros prestadores declaran sistemas propios para vencimientos y trazabilidad.
+- Calderas/ASP: INTI reconoce la necesidad de inspección y certificación, pero el marco es provincial. PBA tiene Resolución 231/96 y sistema digital de declaraciones juradas. IAS y prestadores privados publican inspección, ensayos y renovación de habilitación.
+- La evidencia demuestra obligaciones, oferta de servicios y competencia. No demuestra pérdidas independientes por vencimientos omitidos, errores administrativos, retrasos ni insatisfacción con los sistemas actuales.
+
+**Decisión:** NO-GO para un SaaS horizontal de inspecciones periódicas y NO-GO para un producto genérico en cada una de las tres familias. CABA ya tiene sistema oficial; ascensores y extintores tienen software privado vertical; ASP tiene sistemas provinciales y prestadores especializados. No se identificó brecha defendible ni disposición a pagar no cubierta.
+
+**Próximo paso:** ronda 31 debe cambiar de dominio. Buscar pérdidas económicas observables en fuentes independientes, comprador privado identificable y menor cobertura competitiva. No reabrir inspección/mantenimiento genérico sin evidencia nueva.
+
+**Limitaciones:** investigación secundaria. No hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Licitaciones prueban contratación pública, no demanda privada general. Precios, clientes y beneficios publicados por proveedores son claims comerciales. No se estimó TAM, MRR, ahorro ni ROI.
+
+**Documento:** [Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico](trigesima-ronda-inspecciones-certificaciones-mantenimiento-periodico-argentina-2026-11-29.md).
