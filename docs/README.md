@@ -19,7 +19,7 @@
 - [Brecha digital, informalidad y distribución](investigacion-transversal-brecha-digital-y-distribucion.md)
 - [Criterio transversal de oportunidades](00-marco/criterio-oportunidades-informalidad-y-distribucion.md)
 
-- [R58 — software para residencias geriátricas](01-rubros/05-salud-y-ciencias-de-vida/r58-software-residencias-geriatricas-argentina.md) — NO-GO.
+- [R59 — catering, viandas y comedores corporativos](01-rubros/11-alimentos-gastronomia-y-catering/r59-software-catering-viandas-comedores-argentina.md) — NO-GO.\n- [R58 — software para residencias geriátricas](01-rubros/05-salud-y-ciencias-de-vida/r58-software-residencias-geriatricas-argentina.md) — NO-GO.
 - [R57 — administración de alquileres para inmobiliarias](01-rubros/10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md) — NO-GO.
 
 ## Archivo histórico

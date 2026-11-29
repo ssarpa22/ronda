@@ -1,7 +1,7 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso.  
-**Última ronda:** R58 — software para residencias geriátricas (**NO-GO**).  
+**Última ronda:** R59 — software para catering, viandas y comedores corporativos (**NO-GO**).  
 **Vertical aprobada:** ninguna.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 

@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R58 — software para residencias geriátricas (NO-GO).
+**Último avance:** R59 — software para catering, viandas y comedores corporativos (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
+| R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |\n| R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
 | R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
 | R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
 | R55 — mandatarios y gestorías del automotor | NO-GO | Oferta local y herramientas oficiales cubren los flujos centrales. |
@@ -279,3 +279,19 @@ R54 investigó software para empresas conservadoras y mantenedoras argentinas de
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Precios/capacidades son declaraciones comerciales. El listado CAA no es censo; la normativa CABA no se extrapola a todo el país. No se estimaron TAM, MRR, ROI ni ahorros.
 
 Documento: [R54 — empresas conservadoras de ascensores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r54-empresas-conservadoras-ascensores.md).
+
+
+## Última investigación: R59
+R59 investigó software para empresas argentinas de catering, viandas recurrentes y comedores corporativos/institucionales.
+
+**Compradores:** dueños de empresas de viandas/catering, responsables de operaciones, producción, despacho y administración; del lado cliente, RR. HH., compras y administración de empresas con comedor o beneficio alimentario.
+
+**Dolor:** pedidos multicanal, consolidación por cliente/sede/turno, errores y diferencias entre pedido-entrega-factura, cálculo de producción/insumos, etiquetas, despacho, copagos, alergias y reportes. La evidencia demuestra flujos reales, pero buena parte procede de proveedores y casos propios; no permite estimar prevalencia independiente.
+
+**Competencia:** Cookep (desde USD 100/mes), Punto Viandas (desde ARS 46.900/mes hasta 2.000 viandas), SPA Lunch, HiFood, Nexo Impulsa (ARS 39.990–79.990/mes), Meal Track Hub (ARS 30.000–69.000/mes), además de herramientas de catering de eventos como gesti.ar y Brinden. Cookep publica +145.000 comidas en tres meses y +80 empresas en una plataforma; Punto Viandas publica +60 empresas y más de 2,1 millones de pedidos a marzo de 2026. Son métricas propias de proveedores, no auditorías independientes.
+
+**Decisión:** NO-GO para otro SaaS generalista de catering/viandas/comedor. Los flujos centrales ya están cubiertos por varios productos especializados con precios y/o casos públicos. No se encontró brecha residual repetida con comprador y presupuesto verificables. La normativa de trazabilidad alimentaria no prueba por sí sola una oportunidad de software.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos propios. Precios, métricas y testimonios comerciales se atribuyen a los proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R59 — software para catering, viandas y comedores corporativos](../01-rubros/11-alimentos-gastronomia-y-catering/r59-software-catering-viandas-comedores-argentina.md).

@@ -103,3 +103,9 @@ Calidad de datos maestros, catálogos y gobierno de información.
 Inmobiliarias y operadores que administran contratos de alquiler, cobranzas, liquidaciones y mantenimiento de propiedades.
 
 - [R57 — administración de alquileres para inmobiliarias en Argentina](10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md)
+
+
+## Alimentos, gastronomía y catering
+Empresas de viandas, catering recurrente y comedores corporativos/institucionales.
+
+- [R59 — software para catering, viandas y comedores corporativos en Argentina](11-alimentos-gastronomia-y-catering/r59-software-catering-viandas-comedores-argentina.md)
