@@ -1096,3 +1096,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; UNLP 2022 y OCDE/SIPH 2016 son referencias históricas. Claims de proveedores no auditados; precio de Todosoft publicado pero sin ventas verificadas. Sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R47 — cooperativas de agua potable](../01-rondas/40-49/r47-cooperativas-agua-potable.md).
+
+
+## 2026-11-29 — R48: operadores de residuos patogénicos y peligrosos
+
+**Pregunta:** ¿generadores, transportistas y plantas de tratamiento tienen una brecha digital recurrente en manifiestos, cadena de custodia, logística, certificados y documentación?
+
+**Demanda de servicio:** Hospital Garrahan LP 93/2026, San Isidro LP 34/2026, Hospital Posadas LP 85/2025, SENASA LP 0010/2026 y Municipalidad de Azul LP 6/2026 compraron/convocaron servicios de recolección, transporte, tratamiento y disposición final. San Isidro publicó presupuesto oficial de ARS 2.953.680.000; Posadas publicó adjudicación por ARS 366.000.000 para un renglón. Son importes de servicios, no software.
+
+**Sistemas públicos:** Ley 24.051 arts. 12-13 exige manifiesto dentro de su ámbito. SIMEL permite manifiesto electrónico nacional. En Provincia de Buenos Aires, el catálogo oficial de Software Público describe Manifiestos Electrónicos con generación, validación/rechazo/aprobación/cierre, certificados, búsquedas y manifiestos patogénicos por lotes; el instructivo 2026 detalla intercambio batch por archivos. Resolución 85/2012 establece uso obligatorio de manifiestos patogénicos y Resolución 553/2019 conservación documental por diez años.
+
+**Competencia privada:** SERPA/Flowcore publica app web para generadores con historial, manifiestos de recolección y disposición final, cancelación de visitas, perfiles y SLA. INERTECH publica recolección, trazabilidad y tratamiento certificado. GESTIONAR ofrece coordinación de retiros, selección/verificación de operadores, manifiestos y archivo de certificados.
+
+**Brechas examinadas:** emisión/cadena de custodia, coordinación/SLA, interoperabilidad jurisdiccional, diferencias de pesaje/contenedores y certificados tardíos. El flujo documental central ya está cubierto por sistemas públicos en GBA y SIMEL en el ámbito nacional; existen soluciones privadas para operación y generadores. No se encontraron pruebas independientes de fallas repetidas, impacto medible ni compradores dispuestos a pagar por una capa adicional.
+
+**Decisión:** NO-GO para SaaS generalista de manifiestos, certificados, trazabilidad documental, portal de generadores o coordinación básica de retiros. No se descarta todo el sector: reabrir solo ante evidencia concreta de un problema residual repetido, cuantificable, no resuelto por sistemas oficiales/privados y con presupuesto o piloto pago.
+
+**Límites:** investigación secundaria. Las licitaciones prueban compra del servicio, no software; montos no atribuibles a tecnología. Claims privados no auditados; registros GBA no son censo nacional; SIMEL tiene alcance condicionado por Ley 24.051. Sin entrevistas, pruebas, pilotos ni pagos. Sin TAM/MRR/ROI.
+
+**Documento:** [R48 — residuos patogénicos y trazabilidad](../01-rondas/40-49/r48-residuos-patogenicos-trazabilidad.md).
