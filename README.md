@@ -1,6 +1,6 @@
 # Ronda — centro de proyecto
 
-> **Estado:** investigación secundaria ampliada · validación comercial pendiente  
+> **Estado:** investigación secundaria ampliada · competencia directa identificada · validación comercial pendiente  
 > **Decisión actual:** continuar evaluando un SaaS vertical para empresas pequeñas de refrigeración comercial y climatización.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
@@ -50,6 +50,7 @@ La investigación secundaria encontró empresas con abonos preventivos y testimo
 
 - [Investigación y decisión de mercado](docs/investigacion-mercado.md)
 - [Investigación de compradores, testimonios y prospectos](docs/investigacion-compradores.md)
+- [Análisis de competencia directa: Ofixio y Auvo](docs/competencia-directa.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
