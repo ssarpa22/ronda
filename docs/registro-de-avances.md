@@ -640,3 +640,27 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria. No hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Licitaciones prueban contratación pública, no demanda privada general. Precios, clientes y beneficios publicados por proveedores son claims comerciales. No se estimó TAM, MRR, ahorro ni ROI.
 
 **Documento:** [Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico](trigesima-ronda-inspecciones-certificaciones-mantenimiento-periodico-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima segunda ronda: calidad de datos maestros y catálogos
+
+**Trabajo realizado:** revisión de DATA.COD/GDSN de GS1 Argentina, documentación de E-Way, preguntas frecuentes GS1/ARCA, avisos laborales argentinos de administración de maestros SAP, requisitos de facturación de Mercado Libre, documentación de errores de catálogo y estudio FMG 2026.
+
+**Hallazgos principales:**
+- GS1 DATA.COD informa más de 700 empresas y 150.000 productos, con publicación centralizada, privacidad, datos logísticos/comerciales y sincronización entre suscriptores. Es competencia directa para un catálogo B2B genérico.
+- GS1 documenta tareas de actualización masiva de productos y validación de atributos como descripción, marca, contenido neto y unidad de medida.
+- Material histórico de GS1 reportó desalineaciones importantes entre bases de cadenas y catálogo, pero es antiguo y no debe tratarse como tasa vigente.
+- Avisos de Biogénesis Bagó, MSP Consultora y Yuhmak describen roles reales de datos maestros, limpieza de duplicados, GTIN, unidades, fichas técnicas, completitud y validación para ERP/WMS/TMS. Prueban trabajo especializado, no disposición a pagar por software adicional.
+- Mercado Libre exige coincidencia entre factura, orden y oferta, con GTIN y unidades/precios consistentes; las diferencias pueden demorar pagos. Esto es evidencia de reglas de un canal, no de una brecha de mercado independiente.
+- El estudio FMG 2026 midió 355.403 observaciones y registró 7,22% de faltantes. No atribuye ese resultado a errores de catálogo; no debe usarse como TAM ni como prueba de pérdidas por datos maestros.
+- ERP/WMS, PIM/MDM, portales de marketplaces y procedimientos Excel constituyen sustitutos adicionales.
+
+**Decisión:** NO-GO para SaaS genérico de calidad de datos maestros, catálogo B2B, sincronización SKU/GTIN o PIM liviano. GS1 DATA.COD/GDSN ya cubre el intercambio central de datos de productos en retail; ERP/WMS y PIM/MDM cubren gobierno y gestión interna. No se encontró un segmento desatendido, pérdidas atribuibles con precisión ni disposición a pagar.
+
+**Hipótesis residual:** saneamiento de catálogos para un distribuidor multicanal concreto que no pueda resolver el problema con su ERP/PIM ni DATA.COD. No aprobada; reabrir solo con casos verificables de errores recurrentes, impacto económico y herramientas insuficientes.
+
+**Próximo paso:** cambiar de familia de problemas y sector. Priorizar evidencia independiente de pérdidas económicas, comprador privado identificable y menor cobertura competitiva. Desarrollo continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Claims de GS1 son del proveedor; avisos prueban tareas, no intención de compra; datos FMG miden faltantes, no errores de catálogo. No se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [Trigésima segunda ronda: calidad de datos maestros y catálogos](trigesimosegunda-ronda-calidad-datos-maestros-catalogos-argentina-2026-11-29.md).
