@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R48 — operadores de residuos patogénicos y peligrosos (NO-GO).
+**Último avance:** R49 — alquiler de equipamiento médico domiciliario (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -19,7 +19,7 @@
 | Control de plagas y fumigación | NO-GO para SaaS genérico | R45 identificó PlagasApp, Emplag, Auvo, AteneaSoft y otros productos que cubren certificados, recurrencias, rutas, productos/dosis, evidencia y portales; no se probó una brecha actual |
 | Residuos patogénicos/peligrosos | NO-GO para SaaS generalista de manifiestos, trazabilidad y retiros | GBA ya dispone de manifiestos electrónicos, validación/cierre, certificados y lotes; SIMEL cubre residuos peligrosos bajo Ley 24.051; existen soluciones privadas de operación/portal |
 | Cooperativas de agua potable | NO-GO para ERP/SaaS generalista, lectura móvil o portal | R47 encontró múltiples proveedores argentinos que cubren socios, medidores, lecturas, facturación, cobranza, contabilidad, reclamos y autogestión; no se demostró una brecha repetida ni disposición a pagar por otra solución |
-| Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
+| Alquiler de equipamiento médico domiciliario | NO-GO para SaaS generalista de alquileres | FLAP publica un módulo argentino específico para equipamiento médico que cubre unidades, disponibilidad por período, entregas, devoluciones, pendientes, daños y cobros; suites DME/HME internacionales cubren procesos más profundos. No se demostró una brecha local pagable en mantenimiento/sanitización o conciliación con financiadores |\n| Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
 
 ## Última investigación: R46
 R46 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
@@ -136,3 +136,18 @@ No hay entrevistas propias, pilotos, clientes, pagos ni contactos comerciales do
 - No extrapolar casos individuales ni encuestas de proveedores.
 - No descartar un mercado solo por competencia; evaluar calidad, adopción y segmentos mal atendidos.
 - Cada hipótesis debe poder recibir NO-GO.
+
+
+## Última investigación: R49
+
+R49 investigó empresas que alquilan equipamiento médico domiciliario e institucional: concentradores de oxígeno, CPAP/BiPAP, ventiladores, aspiradores, camas y equipos relacionados.
+
+**Demanda del servicio:** se identificaron operadores argentinos como Labelec (declara más de 1.000 terapias en la región), Soporte Vital, ATEMED, RESPIRAR, Seamed, Casa Libra y Oxy Net. Compras públicas del GCBA en 2025 y 2026 documentan contrataciones de alquiler de concentradores de oxígeno. Estos importes corresponden al alquiler del equipo, no a software.
+
+**Competencia:** hallazgo decisivo: FLAP Alquileres tiene una página argentina dedicada a equipamiento médico. Publica disponibilidad por período, unidades identificadas, reservas, entregas, devoluciones efectivas, devoluciones parciales, daños/faltantes, clientes y cobros. Aclara que no sustituye mantenimiento, trazabilidad sanitaria ni certificaciones. Internacionalmente existen Brightree, NikoHealth, WellSky CareTend, ARM, RUX, TrackDME y Rentablez para operaciones DME/HME.
+
+**Decisión:** NO-GO para SaaS generalista de alquiler médico. Las brechas de mantenimiento/sanitización entre pacientes y conciliación de alquileres con obras sociales/prepagas podrían investigarse, pero no hay evidencia independiente suficiente de dolor repetido, impacto ni disposición a pagar.
+
+**Límites:** investigación secundaria; no hubo entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. No se propone MVP.
+
+Documento: [R49 — alquiler de equipamiento médico domiciliario](../01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md).
