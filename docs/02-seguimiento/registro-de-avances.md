@@ -967,3 +967,18 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas propias, pruebas de producto, pilotos, clientes, pagos ni acceso a datos privados. La auditoría pública corresponde a CABA y al ejercicio 2024; la cifra sectorial procede de una nota secundaria; los módulos y problemas mencionados por proveedores son claims comerciales. No se estimó TAM, MRR, ROI, ahorro ni pérdidas evitables.
 
 **Documento:** [R40 — operación de guardias y seguridad privada](../01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md).
+
+
+## 2026-11-29 — R41: lavanderías industriales y trazabilidad textil
+
+**Pregunta:** ¿existe una brecha desatendida para lavanderías industriales y hospitales en inventario, movimientos, pérdidas, cargas y conciliación de ropa hospitalaria?
+
+**Evidencia:** un pliego del Hospital del Bicentenario de Esteban Echeverría incluyó inventario por sector, movimientos, vida útil, envíos a lavandería externa, control de cargas y alertas por demoras. Lavadero Berazategui publica trazabilidad RFID prenda por prenda; SMG Laundry describe un sistema RFID propio para inventario, consumos y localización de prendas perdidas. HID Acuity, Asis Idtrak y Tecnoimagen/Ibernex publican soluciones de gestión y trazabilidad.
+
+**Interpretación:** la necesidad operativa existe, pero hay oferta especializada y desarrollos internos. Los pliegos documentan requisitos, no fallas; los proveedores publican claims, no resultados independientes.
+
+**Decisión:** NO-GO para software genérico de lavandería industrial, inventario textil o RFID. La posible conciliación entre hospitales y lavanderías con sistemas incompatibles queda como hipótesis residual, sin evidencia de frecuencia, impacto económico o disposición a pagar.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables. Desarrollo bloqueado.
+
+**Documento:** [R41 — lavanderías industriales y trazabilidad textil](../01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md).
