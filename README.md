@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** las hipótesis industriales END, contables, consorcios, limpieza tercerizada, RMA genérico y conciliación B2B no mostraron una brecha defendible. La auditoría independiente de liquidaciones de granos queda como hipótesis a investigar, no como producto aprobado. No desarrollar todavía.  
+> **Decisión actual:** las hipótesis industriales END, contables, consorcios, limpieza tercerizada, RMA genérico y conciliación B2B no mostraron una brecha defendible. La auditoría independiente de liquidaciones de granos también encontró competencia profesional directa; queda como hipótesis no validada, no como producto aprobado. No desarrollar todavía.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 24 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 25 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -24,13 +24,13 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 ## Hipótesis en observación (no decisión definitiva)
 
-No hay hoy una vertical aprobada. La hipótesis de control de evidencia para empresas de control de plagas y las alternativas evaluadas en rondas posteriores no alcanzaron todavía evidencia suficiente de brecha competitiva y disposición a pagar. Ninguna debe tratarse como producto seleccionado.
+No hay hoy una vertical aprobada. La hipótesis de control de evidencia para empresas de control de plagas y las alternativas evaluadas en rondas posteriores no alcanzaron todavía evidencia suficiente de brecha competitiva y disposición a pagar. La auditoría independiente de liquidaciones de granos tiene un dolor operativo plausible y oferta profesional identificable, pero también competencia (SRI, AZ Group y Globaltecnos) y carece de validación independiente de resultados, recurrencia y pago. Ninguna debe tratarse como producto seleccionado.
 
 ## Evidencia y límites
 
 Se encontraron requisitos documentales concretos en pliegos del IOSFA y una auditoría de AGCBA que documenta dispersión de archivos, planillas no normalizadas, problemas de trazabilidad y seguimiento de reclamos en la gestión pública del control de plagas. También se identificó un caso comercial publicado por ServiCentral donde un proveedor de control de plagas habría pasado de Excel/WhatsApp/papel a su sistema.
 
-Estas fuentes prueban que ciertos procesos pueden ser complejos y que existe competencia especializada. Las rondas posteriores también encontraron procesos reales en RMA, conciliación de cobranzas y otros segmentos, pero con cobertura competitiva relevante. **Nada de esto prueba** que exista una brecha rentable ni que los compradores pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
+Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobranzas, liquidaciones de granos y otros segmentos, pero con cobertura competitiva relevante. En granos, SRI ofrece públicamente auditoría a resultado; AZ Group y Globaltecnos declaran auditar liquidaciones, y hay capacitación especializada. Las cifras de SRI no se verificaron independientemente. **Nada de esto prueba** que exista una brecha rentable ni que los compradores pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
 
 ## Documentación
 
@@ -53,10 +53,11 @@ Estas fuentes prueban que ciertos procesos pueden ser complejos y que existe com
 - [Decimoséptima ronda: competencia específica en soldadura y END](docs/decimoseptima-ronda-competencia-soldadura-end-2026-11-29.md)
 - [Decimoctava ronda: portales END e intercambio de informes](docs/decimoctava-ronda-portales-end-intercambio-informes-cierre-documental-2026-11-29.md)
 - [Decimonovena ronda: evidencia real del flujo multi-proveedor END](docs/decimonovena-ronda-multiproveedor-end-y-validacion-del-dolor-2026-11-29.md)
-- [Vigésima ronda: comparación entre limpieza, estudios contables y consorcios](docs/vigesima-ronda-comparacion-limpieza-contable-consorcios-2026-11-29.md)
+- [Vigésima ronda: comparación entre limpieza, estudios contables y consorcios](docs/vigesima-ronda-limpieza-contable-consorcios-2026-11-29.md)
 - [Vigésima segunda ronda: RMA, garantías y devoluciones B2B](docs/vigesimosegunda-ronda-rma-garantias-devoluciones-b2b-argentina-2026-11-29.md)
 - [Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B](docs/vigesimotercera-ronda-conciliacion-cuentas-corrientes-cobranzas-b2b-argentina-2026-11-29.md)
 - [Vigésima cuarta ronda: control de liquidaciones, pesajes y mermas de granos](docs/vigesimocuarta-ronda-control-liquidaciones-pesajes-mermas-granos-argentina-2026-11-29.md)
+- [Vigésima quinta ronda: auditoría independiente de liquidaciones, competencia y validación](docs/vigesimoquinta-ronda-auditoria-liquidaciones-granos-competencia-validacion-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -73,6 +74,6 @@ Estas fuentes prueban que ciertos procesos pueden ser complejos y que existe com
 
 ## Próxima meta
 
-La hipótesis industrial END, limpieza tercerizada, RMA genérico y conciliación B2B no superaron la investigación secundaria. El control independiente de liquidaciones de granos mostró señales de dolor económico y una oferta de auditoría a resultado, pero también competencia existente y ninguna prueba independiente de adopción o recuperos. Sigue siendo una hipótesis, no una vertical seleccionada. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La auditoría independiente de liquidaciones de granos no superó todavía el umbral para seleccionar una vertical. Hay una oferta directa de SRI y servicios profesionales de AZ Group y Globaltecnos, pero no se pudieron verificar resultados independientes ni disposición a pagar por una herramienta adicional. La siguiente ronda debe comparar otras oportunidades con señales más directas de compradores, pérdidas económicas y brechas competitivas. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
