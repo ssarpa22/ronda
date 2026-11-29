@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** investigar control de plagas B2B con contratos multi-sede y exigencia documental; comparar con limpieza comercial y HVAC. ServiCentral es un competidor argentino directo con oferta amplia y precios publicados.  
+> **Decisión actual:** investigar precontrol documental para pequeñas contratistas de minería/Oil & Gas. Control de plagas generalista quedó muy competido; limpieza comercial sigue como alternativa.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,8 +14,8 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 Amplia; 11 rondas documentadas | Investigar stack real y fricciones no resueltas en empresas argentinas |
-| Selección de segmento | 🟡 Hipótesis: control de plagas B2B multi-sede | Comparar con limpieza comercial y HVAC |
+| Investigación de mercado | 🟡 Amplia; 12 rondas documentadas | Investigar contratistas mineras pequeñas, plataformas actuales y fricciones no resueltas |
+| Selección de segmento | 🟡 Hipótesis: precontrol documental de contratistas mineras/Oil & Gas | Comparar con limpieza comercial y HVAC |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
 | Diseño UX | ⚪ Pendiente | Prototipo después de validar |
@@ -55,6 +55,7 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 - [Novena ronda: comparación de cinco verticales](docs/novena-ronda-comparacion-verticales-2026-11-29.md)
 - [Décima ronda: compradores argentinos y señales de compra](docs/decima-ronda-compradores-argentinos-y-senales-de-compra.md)
 - [Undécima ronda: evidencia operativa, auditorías y ServiCentral](docs/undecima-ronda-evidencia-operativa-auditorias-y-servicentral-2026-11-29.md)
+- [Duodécima ronda: control documental minero y contratistas](docs/duodecima-ronda-control-documental-mineria-y-contratistas-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -71,6 +72,6 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 
 ## Próxima meta
 
-Identificar empresas argentinas de control de plagas con contratos multi-sede, averiguar qué sistema usan y detectar una fricción que su sistema actual no resuelva. Antes de autorizar el MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+Identificar contratistas argentinos de minería/Oil & Gas que trabajen para varias operadoras, conocer qué sistemas usan y detectar una fricción que las soluciones actuales no resuelvan. Antes de autorizar el MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
