@@ -11,7 +11,8 @@
 2. **[Estado actual y decisiones abiertas](docs/02-seguimiento/estado-actual.md)** — qué sabemos, qué descartamos y qué falta probar.
 3. **[Registro cronológico](docs/02-seguimiento/registro-de-avances.md)** — historial detallado de cada ronda y sus decisiones.
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
-5. **[R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)** — investigación más reciente.
+5. **[Oportunidad: agenda docente institucional](docs/oportunidades/agenda-docente-institucional/README.md)** — investigación independiente sobre trabajo institucional no áulico.  
+6. **[R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)** — investigación más reciente.
 
 ## Objetivo
 
