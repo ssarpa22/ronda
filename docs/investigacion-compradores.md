@@ -236,3 +236,33 @@ Fuentes de prospectos:
 - Refrigeración del Sur: https://refrigeraciondelsur.com.ar/
 
 **Limitación:** las páginas comerciales describen lo que cada empresa ofrece; no revelan sus procesos internos, presupuesto, proveedor actual ni intención de compra. Los precios pueden cambiar y deben verificarse antes de cotizar o comparar.
+
+
+## 11. Prospectos adicionales encontrados en la segunda búsqueda
+
+Estos leads adicionales publican explícitamente abonos, mantenimiento preventivo o servicios recurrentes. No fueron contactados.
+
+| Empresa | Zona / datos públicos | Señal de encaje | Fuente |
+|---|---|---|---|
+| Refrigeración de Marco | Lomas del Mirador, Buenos Aires; teléfono y correo comercial en web | Mantenimiento preventivo y abonos mensuales/bimestrales para cámaras frigoríficas | https://www.refrigeraciondemarco.com.ar/servicios.php |
+| Aire Rosario | Rosario; teléfono y correo comercial en web | Abonos preventivos/predictivos para empresas; menciona archivo histórico del comportamiento mecánico | https://www.airerosario.com/ |
+| Quatrini | Rosario | Mantenimiento, reparaciones y abonos mensuales; cámaras, centrales de frío y exhibidores | https://www.quatrini.com.ar/ |
+| Difatec Refrigeración | CABA (dirección publicada) | Mantenimiento preventivo/correctivo y abono mensual; cámaras y equipamiento comercial | https://www.difatecrefrigeracion.com/nuestros-servicios |
+| Intermec Climatización | Florida, Buenos Aires | Programas preventivos a medida; visitas semanales, quincenales o mensuales | https://www.intermec.com.ar/ |
+| SN Refrigeraciones | Argentina; cobertura nacional declarada | Mantenimiento mensual para plantas, supermercados, frigoríficos, mayoristas, laboratorios y sanatorios | https://snrefrigeraciones.com/ |
+| Ozono Climatización | Rosario; teléfono, dirección y correo publicados | Abonos mensuales con visitas semanales/mensuales y rutinas planificadas | https://www.ozonoclimatizacion.com/servicios.html |
+| Frioxa Industrial | Villa Gobernador Gálvez, Santa Fe | Abono mensual de refrigeración, seguimiento periódico, preventivo y correctivo | https://frioxaindustrial.com.ar/ |
+| Aire Acondicionado AS | Buenos Aires; zona norte y CABA | Abonos preventivos mensuales para oficinas, locales gastronómicos, gimnasios y depósitos | https://refrigeracion-as.com.ar/servicios/climatizacion-industrial |
+| Solvertec | Argentina; zona a confirmar | Mantenimiento quincenal o mensual de cámaras frigoríficas y heladeras comerciales | https://solvertec.com.ar/ |
+| Full Air Service | CABA/GBA | Abonos mensuales para empresas y pymes; planes preventivos/correctivos | https://fullairservice.com.ar/ |
+| Instalador Aire | Córdoba | Declara más de 500 comercios atendidos y contratos preventivos de precio fijo mensual | https://instalador-aire.com.ar/blog/refrigeracion-comercial-industrial-cordoba/ |
+
+**Nota de calidad:** algunas páginas tienen información comercial o de precios que podría estar desactualizada. Antes de incorporar un prospecto al pipeline activo, verificar que el sitio siga vigente, que la empresa continúe ofreciendo el servicio y que la zona de atención corresponda. No se infiere que todas sean microempresas ni que todas tengan necesidad de software.
+
+## 12. Nueva evidencia de competencia directa
+
+La búsqueda posterior encontró dos productos muy cercanos al concepto inicial:
+- Ofixio publica una solución específica para técnicos de refrigeración y aire acondicionado, con historial por equipo, contratos de mantenimiento, visitas, órdenes, presupuestos y cobros. Publica ARS 14.990/mes (Estándar) y ARS 29.900/mes (Pro): https://ofixioapp.app/software-para-tecnicos-refrigeracion y https://ofixioapp.app/planes
+- Auvo publica una solución específica para climatización y refrigeración, con planes preventivos por equipo, contratos recurrentes, órdenes automáticas, QR, historial, checklists, fotos, mediciones, firma, offline y SLA: https://www.auvo.com/es-ar/software-climatizacion-refrigeracion
+
+El análisis comparativo completo está en [Competencia directa](competencia-directa.md). Esta evidencia reduce la diferenciación funcional del concepto original y obliga a investigar una brecha más concreta antes de desarrollar.
