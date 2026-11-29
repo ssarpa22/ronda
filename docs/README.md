@@ -71,7 +71,8 @@ R21 no tiene documento individual; su investigación está reflejada en el regis
 - [R37 — competencia y precios de flotas](01-rondas/30-39/r37-ampliacion-competencia-y-precios-flotas.md)
 - [R37 — compradores y bolsas de cargas](01-rondas/30-39/r37-ampliacion-compradores-y-bolsas-de-cargas.md)
 - [R38 — rendición y documentación en distribuidores](01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)
-- [R39 — conciliación multiempresa y brecha residual](01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)\n- [R40 — operación de guardias y seguridad privada](01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md)
+- [R39 — conciliación multiempresa y brecha residual](01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)
+- [R40 — operación de guardias y seguridad privada](01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md)
 
 R31 está pendiente de recuperar/publicar como documento individual; el registro conserva el resultado. R37 tiene ampliaciones separadas para no mezclar preguntas y evidencia.
 
