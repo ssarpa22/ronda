@@ -8,7 +8,8 @@
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |\n| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
+| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
+| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
 | R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
 | R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
 | R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
