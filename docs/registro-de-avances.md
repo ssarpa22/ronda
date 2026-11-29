@@ -599,3 +599,24 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Los avisos laborales prueban tareas, no ineficiencia o presupuesto. Los casos de proveedores son claims comerciales, no auditorías independientes. No se estimó TAM, MRR, ROI, ahorro ni recuperos.
 
 **Documento:** [Vigésima octava ronda: control de compras y discrepancias entre pedido, recepción y factura](vigesimoctava-ronda-control-compras-discrepancias-facturas-proveedores-argentina-2026-11-29.md).
+
+## 2026-11-29 — Vigésima novena ronda: auditoría de gasto en telecomunicaciones, cloud y SaaS
+
+**Trabajo realizado:** revisión de avisos laborales argentinos de telecomunicaciones y FinOps, trámites ENACOM por errores de facturación, proveedores TEM (Nexserver y Aforar), proveedores de SAM/licenciamiento y oferta FinOps/cloud (Cloudbeach).
+
+**Hallazgos principales:**
+- Avisos de Qservices, SONDA y Link Solution describen administración de enlaces, líneas móviles, facturas de más de diez carriers, contratos, inventarios, consumos, facturación y gastos IT. Avisos de Manpower, Prex y Urbetrack describen roles FinOps para AWS/Azure/GCP, presupuestos, forecast, etiquetado, control de consumo y optimización cloud.
+- ENACOM mantiene trámites por cargos mal facturados en telefonía fija y móvil, pero son procedimientos generales y no cuantifican errores o pérdidas en flotas corporativas.
+- Nexserver ofrece auditoría inicial sin costo si no encuentra desvíos y servicio gestionado mensual: recolección de facturas, validación contra contratos/inventario, reclamos a carriers, seguimiento de altas/bajas, inventario, centros de costo y reportes. Publica 25 años de actividad y casos/recuperos, pero son cifras y claims del propio proveedor, no verificados independientemente.
+- Aforar ofrece TEM gestionado regional, con facturas, contratos, inventario, optimización y equipo dedicado; declara más de 60 empresas LATAM y 23 años de operación. También incluye licencias SaaS/Microsoft/cloud. Sus métricas de desperdicio y clientes son claims propios.
+- Cloudbeach ofrece FinOps y Horizon para cloud, SaaS e IA/Shadow AI; declara más de 150 clientes activos y 28% de ahorro promedio cloud, cifras no auditadas independientemente.
+- Consultores en IT publica servicios SAM, auditoría de software legal, inventario, metering y optimización cloud; Software.com.ar ofrece consultoría de licenciamiento.
+- La competencia cubre tanto software como servicio gestionado y ejecución de reclamos. No se encontró evidencia de un segmento argentino desatendido ni de disposición a pagar por una herramienta adicional.
+
+**Decisión:** NO-GO para SaaS genérico TEM, auditoría de facturas, inventario de líneas, gestión de licencias SaaS, dashboard FinOps o control genérico de Shadow AI. Mantener solo como hipótesis no aprobada un nicho vertical concreto si aparece evidencia independiente de que los proveedores existentes no lo atienden.
+
+**Próximo paso:** cambiar nuevamente de familia de problemas en ronda 30. Buscar un servicio profesional recurrente, obligación costosa o pérdida económica verificable con comprador identificable y menor cobertura de proveedores.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a facturas privadas. Los porcentajes de ahorro, cantidad de clientes, años de operación y montos recuperados son claims comerciales. Los avisos laborales prueban tareas, no pérdidas o intención de compra. No se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [Vigésima novena ronda: auditoría de gasto en telecomunicaciones, cloud y SaaS](vigesimonovena-ronda-auditoria-gasto-telecom-cloud-saas-argentina-2026-11-29.md).
