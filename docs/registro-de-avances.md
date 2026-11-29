@@ -345,3 +345,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Los datos de directorios y webs son autodeclarados; no se infiere stack ni dolor interno a partir de certificaciones o tamaño.
 
 **Documento:** [Decimoquinta ronda: fabricantes argentinos y trazabilidad de dossiers](decimoquinta-ronda-fabricantes-argentinos-y-trazabilidad-dossiers-2026-11-29.md).
+
+
+## 2026-11-29 — Decimosexta ronda: microflujos de trazabilidad, soldadura y END
+
+**Trabajo realizado:** comparación de tres microflujos documentales (certificados/trazabilidad de materiales, soldadura/ensayos no destructivos y dossier final/turnover); identificación de fabricantes y prestadores argentinos que publican entregables y requisitos asociados.
+
+**Hallazgos principales:**
+- Pliegos y normativa muestran que documentación conforme a obra, manuales, pruebas y registros pueden condicionar la recepción provisoria en proyectos concretos.
+- Empresas como HIMET, TECHNIA, SOIME, Indemet, Servin Ingeniería, EIT Group y AICO publican DataBooks, certificados de materiales, trazabilidad, registros de soldadura, informes END, calibraciones y/o dossiers.
+- CNEA e INTI documentan servicios y obligaciones de registro/certificación para END; un procedimiento de Camuzzi exige procedimientos de ensayo aprobados y certificados de personal habilitante.
+- El flujo soldadura/END tiene una estructura relacional específica: pieza/junta, material/lote, WPS/PQR, soldador, inspector, informe END, reparación/reensayo y aceptación. Un gestor de archivos genérico no necesariamente controla estas relaciones.
+- No se encontró evidencia independiente suficiente de devoluciones, horas perdidas, retenciones ni disposición a pagar por software. Las webs corporativas describen capacidades, no sus fricciones internas.
+
+**Hipótesis a profundizar:** control de integridad y trazabilidad de registros de soldadura/END para contratistas pequeños y medianos de piping, fabricación y montaje. La herramienta no aprobaría técnicamente soldaduras ni sustituiría al responsable QA/QC, al cliente ni sus portales; solo comprobaría integridad documental conforme a una matriz aprobada.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Próxima ronda: buscar evidencia independiente de errores, duplicación, rechazos, reparaciones y trabajo manual; separar contratistas pequeños/medianos de fabricantes grandes con sistemas propios y verificar si los clientes imponen plataformas.
+
+**Gates:** 5 empresas confirman el mismo problema; 3 pilotos con datos autorizados y minimizados; 2 compromisos de pago por un segundo ciclo; revisión de privacidad, seguridad y responsabilidad técnica.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Requisitos de pliegos no prueban demanda de software; perfiles corporativos son autodeclarados. No se estimó TAM ni facturación potencial.
+
+**Documento:** [Decimosexta ronda: microflujos de trazabilidad, soldadura y END](decimosexta-ronda-microflujos-trazabilidad-soldadura-end-2026-11-29.md).
