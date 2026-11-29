@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R53 — profesionales y consultoras de Higiene y Seguridad laboral (NO-GO).
+**Último avance:** R54 — empresas conservadoras de ascensores (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -216,3 +216,15 @@ R53 investigó software para profesionales independientes y consultoras argentin
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No hay censo fiable actual de consultoras/profesionales compradores. No se estimaron TAM, MRR, ROI ni ahorros.
 
 Documento: [R53 — software para profesionales y consultoras de Higiene y Seguridad](../01-rondas/40-49/r53-consultoras-higiene-seguridad.md).
+
+
+## Última investigación: R54
+R54 investigó software para empresas conservadoras y mantenedoras argentinas de ascensores y otros medios de elevación. La normativa de CABA exige servicio de mantenimiento y asistencia técnica, registro de conservadoras y actualización del estado de conservación en el sistema oficial. La Cámara de Ascensores y Afines publica 44 empresas asociadas de varias categorías, no un censo de conservadoras.
+
+**Competencia directa:** Elevar App publica gestión administrativa/técnica, remitos QR con GPS y firma, facturación masiva ARCA multi-CUIT, stock, gastos y asistente IA (prueba 15 días; precio no publicado). LiftManager publica ARS 99.000/mes con técnicos, órdenes, historial por equipo, QR y portal del consorcio. Ascento publica planes ARS 69.000, 119.000 y 169.000/mes, con límites por máquinas y técnicos y módulos de mantenimiento, órdenes, remitos, QR e informes.
+
+**Decisión:** NO-GO para otro SaaS generalista de gestión de conservadoras. La oferta local ya cubre los flujos centrales. No se halló una brecha independiente, repetida y pagable. La integración multi-jurisdicción o procesos técnicos específicos quedan como hipótesis, no oportunidades aprobadas.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Precios/capacidades son declaraciones comerciales. El listado CAA no es censo; la normativa CABA no se extrapola a todo el país. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R54 — empresas conservadoras de ascensores](../01-rondas/40-49/r54-empresas-conservadoras-ascensores.md).
