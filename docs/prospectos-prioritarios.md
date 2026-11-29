@@ -109,3 +109,42 @@ No completar por inferencia:
 ## Nota sobre datos y privacidad
 
 Solo se incluyen canales empresariales publicados por las propias organizaciones. No se contactó a ninguna empresa. No guardar en este repositorio público respuestas privadas, nombres de empleados no publicados, datos de clientes finales ni información confidencial.
+
+
+## Nuevos candidatos detectados en la séptima ronda
+
+### P07 — RefriFast
+- **Zona:** CABA y GBA (la web no especifica en la página principal una única sede).
+- **Señales públicas:** soluciones para empresas, abonos de mantenimiento, refrigeración comercial (cámaras, heladeras y exhibidoras), más de 100 equipos instalados y mantenidos (declaración propia).
+- **Interés para Ronda:** mezcla de servicio comercial y mantenimiento; consulta online de garantías que podría indicar una operación de posventa digital.
+- **No sabemos:** técnicos, clientes abonados, sistema de gestión, volumen de visitas ni disposición a pagar.
+- **Sitio:** https://www.refrifast.com.ar/
+
+**Prioridad:** alta para investigar; tamaño de cartera de mantenimiento no verificado.
+
+### P08 — Econex SRL
+- **Zona:** Victoria, San Fernando; CABA y GBA.
+- **Señales públicas:** más de 100 equipos instalados y mantenidos; abonos preventivos; posibilidad de asignar un técnico fijo una jornada semanal para cumplir un cronograma de mantenimiento; informes técnicos por visita.
+- **Interés para Ronda:** operación recurrente con cronogramas e informes, aunque también realiza mantenimiento integral y trabaja con instituciones/empresas de mayor complejidad.
+- **No sabemos:** cantidad de contratos, técnicos, sistema actual ni si la gestión de visitas presenta fricciones.
+- **Sitio:** https://econex.com.ar/
+
+**Prioridad:** media-alta; puede exceder el segmento micro previsto.
+
+### P09 — Proclimes 235 SRL
+- **Zona:** Moreno, Buenos Aires.
+- **Señales públicas:** contratos mensuales y abonos preventivos; planes separados para comercios/locales, oficinas/consorcios y mantenimiento integral; clientes objetivo incluyen clínicas, restaurantes, galpones e industrias.
+- **Interés para Ronda:** publica distintos alcances de abono, útil para estudiar cómo administra cobertura y frecuencia.
+- **No sabemos:** volumen, equipo, sistema utilizado, cantidad de activos ni procesos internos.
+- **Sitio:** https://proclimes.com/
+
+**Prioridad:** media-alta para estudiar la gestión de contratos.
+
+### Otros candidatos para revisar
+- Service BGH — https://service-bgh.com.ar/
+- Service Goodman — https://www.service-goodman.com.ar/
+- Service Carrier — https://www.service-carrier.com.ar/
+- Service York — https://servicek.com.ar/quienes.html
+- Climargentina — https://www.climargentina.com.ar/
+
+Se agregan como señales de oferta de abonos, no como prospectos calificados: no se conoce su escala, herramientas ni disposición a comprar.
