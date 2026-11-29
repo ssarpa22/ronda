@@ -1219,3 +1219,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Precios y capacidades son declaraciones comerciales no auditadas. La lista de CAA no es censo; la regulación de CABA no se extrapola automáticamente al país. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R54 — software para empresas conservadoras de ascensores](../01-rondas/40-49/r54-empresas-conservadoras-ascensores.md).
+
+
+## 2026-11-29 — R55: mandatarios y gestorías del automotor
+
+**Pregunta:** ¿existe una brecha operativa repetida, no cubierta y con presupuesto para otro software argentino de gestión de mandatarios y gestorías automotoras?
+
+**Compradores:** mandatarios matriculados independientes, gestorías con varios operadores y agencias que gestionan trámites registrales. No se encontró un censo nacional actualizado y fiable de compradores potenciales.
+
+**Canal oficial:** la DNRPA mantiene un portal para mandatarios y el Sistema Integral de Trámites Electrónicos (SITE), además de Registro de Mandatarios, consulta por CUIT, normativa y notificaciones. Desde el 15/05/2025 las solicitudes de inscripción y renovación/reválida de matrícula se tramitan por TAD.
+
+**Competencia:** Argestor publica planes mensuales de ARS 24.900 (mandatario), ARS 39.900 (gestoría, hasta 10 miembros) y ARS 49.900 (agencia), con presupuestos, vehículos, clientes, liquidaciones, caja, formularios, sellados por jurisdicción y reportes. Gestor AR publica ARS 39.900/mes o ARS 379.900/año, con trámites ilimitados, formularios, cuentas corrientes, caja, delegaciones y recordatorios. Gestoría Automotor publica ARS 15.999, 25.999 y 49.999/mes según plan, con trámites, clientes, cobros, checklist, portal, WhatsApp y auditoría de equipo. Autoforms publica licencias anuales por volumen de trámites. Multita publica desde ARS 49.000/mes para consultas/cotización de multas en 44 jurisdicciones y declara más de 100 gestores/estudios usuarios; este último dato es claim del proveedor no auditado.
+
+**Brechas examinadas:** seguimiento, documentación, formularios, presupuestos, sellados, liquidaciones, caja, delegación, WhatsApp, portal y multijurisdicción. La oferta revisada cubre las funciones centrales. Una posible brecha en integración SITE, observaciones/subsanaciones o sincronización de estados no se pudo demostrar con evidencia independiente.
+
+**Decisión:** NO-GO para otro SaaS generalista de gestión de mandatarios y gestorías del automotor. Los precios publicados muestran monetización intentada, no ventas verificadas, y no apareció un problema residual con evidencia de repetición y disposición a pagar.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios, funciones y claims de uso no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R55 — mandatarios y gestorías del automotor](../01-rondas/40-49/r55-mandatarios-gestorias-automotor.md).
