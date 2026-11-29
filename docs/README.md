@@ -73,6 +73,7 @@ R21 no tiene documento individual; su investigación está reflejada en el regis
 - [R38 — rendición y documentación en distribuidores](01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)
 - [R39 — conciliación multiempresa y brecha residual](01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)
 - [R40 — operación de guardias y seguridad privada](01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md)
+- [R50 — mantenimiento y recarga de extintores](01-rondas/40-49/r50-mantenimiento-recarga-extintores.md)
 - [R49 — alquiler de equipamiento médico domiciliario](01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md)
 - [R48 — residuos patogénicos y trazabilidad](01-rondas/40-49/r48-residuos-patogenicos-trazabilidad.md)
 - [R47 — cooperativas de agua potable](01-rondas/40-49/r47-cooperativas-agua-potable.md)
