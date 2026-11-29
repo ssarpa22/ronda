@@ -1,8 +1,8 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R41 — lavanderías industriales y trazabilidad textil.  
-**Decisión vigente:** NO-GO para marketplace genérico de cargas, software genérico de rendición, SaaS genérico de conciliación ERP–transportista–POD software genérico de operación de guardias y trazabilidad textil/lavanderías. Ninguna vertical aprobada.  
+**Último avance:** R42 — servicios funerarios y gestión de cementerios.  
+**Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías y gestión funeraria/cementerios genérica. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
@@ -13,7 +13,8 @@
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
 5. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.
 6. **[R39 — conciliación multiempresa y brecha residual](docs/01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)** — última auditoría de la hipótesis logística.
-7. [R41 — lavanderías industriales y trazabilidad textil](docs/01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md) — última investigación.
+7. [R42 — servicios funerarios y gestión de cementerios](docs/01-rondas/40-49/r42-servicios-funerarios-y-gestion-cementerios.md) — última investigación.
+8. [R41 — lavanderías industriales y trazabilidad textil](docs/01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md).
 8. [R40 — operación de guardias y seguridad privada](docs/01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md).
 9. [R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md) — antecedente de la hipótesis.
 
