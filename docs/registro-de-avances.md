@@ -535,3 +535,24 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Las cifras de SRI son claims propios; las páginas de proveedores prueban oferta publicada, no desempeño. Cursos prueban que el conocimiento se comercializa, no que exista demanda por auditoría externa. No se estimó TAM, MRR, ahorro ni recuperos.
 
 **Documento:** [Vigésima quinta ronda: auditoría independiente de liquidaciones, competencia y validación](vigesimoquinta-ronda-auditoria-liquidaciones-granos-competencia-validacion-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima sexta ronda: gestión de turnos, patios y esperas de camiones
+
+**Trabajo realizado:** revisión de normativa STOP, fuentes oficiales y sectoriales sobre demoras, casos portuarios y de centros de distribución, soluciones YMS/Dock Scheduling argentinas y testimonios comerciales publicados.
+
+**Hallazgos principales:**
+- La Resolución 25-E/2017 reconoce que la asignación de cupos portuarios era difícil de controlar y generaba conflictos y demoras; considera improductivo el tiempo de espera de los camiones y su impacto en costos y ganancias.
+- Argentina.gob.ar informa que, antes de STOP, entre 15% y 20% de los camiones arribaban sin turno y podían esperar hasta tres días; la implementación redujo tiempos de espera en terminales. Esto confirma el dolor portuario y también que una intervención sistémica ya existe.
+- CFI, CATAC, CDA, CEDOL y un trabajo académico de UTDT aportan evidencia sobre inmovilización, costos de oportunidad, inasistencias, demoras y tiempos de descarga. Los casos no deben extrapolarse a todas las instalaciones ni prueban cuánto pagaría una empresa por software.
+- EasyDocking publica Dock Scheduling, YMS, check-in, QR, asignación de muelles, WhatsApp/SMS, documentación, métricas, multipredio e integraciones; además presenta un caso de Arglog SAS.
+- MMCALL publica gestión de playas con etapas, pagers, reportes de espera y tiempos de operación. Silcar ofrece YMS integrado con WMS y POD. AGD mantiene una aplicación propia para turnos de camiones. STOP cubre parte del ámbito agroportuario.
+- Se exploraron posibles brechas de conciliación de estadías, interoperabilidad, inasistencias, documentación previa y benchmarking. No se encontró evidencia independiente suficiente de que esas brechas sean frecuentes, costosas y no resueltas por los proveedores existentes.
+
+**Decisión:** NO-GO provisional para un SaaS genérico de turnos, dock scheduling o YMS. El problema es real, pero la competencia local cubre el flujo principal y no se identificó una brecha defendible ni disposición a pagar por una capa adicional.
+
+**Próximo paso:** cambiar de familia de problemas. Buscar sectores no explorados con pérdidas económicas verificables, comprador privado identificable y una brecha competitiva concreta. No desarrollar ni contactar empresas.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Los testimonios y claims de proveedores no son auditorías independientes. No se estimó TAM, MRR ni ROI.
+
+**Documento:** [Vigésima sexta ronda: gestión de turnos, patios y esperas de camiones](vigesimosexta-ronda-gestion-turnos-patios-espera-camiones-argentina-2026-11-29.md).
