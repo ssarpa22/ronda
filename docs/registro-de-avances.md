@@ -161,3 +161,17 @@ Añadir:
 **Decisión:** ITERAR; MVP bloqueado. Próximo paso: identificar empresas pequeñas con abonos y documentar su stack real, límites y proceso de conciliación de visitas/renovaciones.
 
 **Documento:** [Séptima ronda: empresas argentinas y adopción de software](empresas-argentinas-y-adopcion-software.md).
+
+
+### Ampliación de búsqueda de prospectos dentro de la séptima ronda
+
+Se identificaron nuevos candidatos con abonos publicados:
+- MG Zero: abonos preventivos de cámaras frigoríficas y refrigeración comercial/industrial; visitas programadas y prioridad ante emergencias.
+- RefriFast: abonos empresariales, refrigeración comercial y más de 100 equipos instalados/mantenidos (dato autodeclarado).
+- Econex: más de 100 equipos instalados/mantenidos y planes preventivos con cronograma e informes.
+- Proclimes: contratos mensuales y distintos niveles de abono para comercios, oficinas, consorcios, clínicas e industrias.
+- Se agregaron como candidatos por oferta pública de abonos: Service BGH, Service Goodman, Service Carrier, Service York y Climargentina.
+
+**Calidad de señal:** estas webs demuestran oferta de mantenimiento recurrente, pero no revelan software actual, número de contratos activos ni dolor administrativo. Por tanto, no se cuentan como compradores potenciales validados.
+
+**Actualización de shortlist:** P07 RefriFast, P08 Econex y P09 Proclimes se agregaron a [prospectos prioritarios](prospectos-prioritarios.md).
