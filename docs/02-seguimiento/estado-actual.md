@@ -12,14 +12,15 @@
 | Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |
 | Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
 
-## Última investigación: R39
-R39 probó la hipótesis residual de conciliación entre distribuidor, ERP, transportista tercerizado y POD. El BID/UNSAM/Gobierno de CABA documentó en 2022 que operadores entrevistados ya usaban apps de entrega pero seguían cuestionando los remitos físicos firmados y sus demoras de rendición. Un trabajo académico de 2014 sobre Arcor Arroyito documentó rechazos por canales informales, remitos extraviados y demoras de más de 10 días en ciertos casos para localizar documentación y tramitar créditos. Reddit aporta una señal internacional individual reciente.
+## Última investigación: R40
+R40 investigó empresas de seguridad privada que coordinan guardias, turnos, reemplazos, asistencia, rondas y novedades. La Auditoría General de la Ciudad de Buenos Aires publicó en marzo de 2026 un informe sobre el ejercicio 2024 que describe control de cobertura, inspecciones físicas, verificación de dotación y actas; informa 30 verificadores y alrededor de 90 inspecciones diarias.
 
-La oferta actual, sin embargo, es amplia: Flexxus integra pedido, remito, stock, reparto y cobranza con flota tercerizada; Gutrak ofrece TMS, ePOD y Bridge para operar en paralelo sin migrar primero; Mithandir Core se conecta al ERP existente y automatiza pedidos, cobros y documentos. Cendis declara POD y rendición documental.
+La competencia vertical es amplia: Softnik, Guarnic, CGuardPro y Rondas Pro publican módulos para turnos, cobertura, fichaje, rondas, novedades, habilitaciones y portales de clientes. Trackforce/TrackTik y QR-Patrol cubren funciones similares. No se verificaron productos funcionalmente ni se encontraron pruebas independientes de una brecha actual que justifique otro sistema.
 
-**Decisión:** NO-GO para SaaS genérico de conciliación ERP–transportista–POD. La fricción histórica está documentada, pero no se encontró una brecha actual, repetida e independiente que quede sin resolver por la oferta existente.
+**Decisión:** NO-GO para software genérico de operación de guardias, turnos, asistencia, rondas o novedades. La necesidad contractual está demostrada, pero la oferta ya cubre los flujos centrales y no hay evidencia de compradores dispuestos a pagar por una alternativa.
 
-**Próximo foco:** cerrar esta formulación y pasar a una vertical distinta. Reabrir solo ante un comprador concreto que demuestre una excepción recurrente, impacto económico y falta de solución en su ERP/TMS actual.
+**Pregunta residual:** posible auditoría del lado del cliente contratante que administra varias sedes y proveedores de seguridad. No está validada y debe competir con portales de clientes existentes. Próximo paso: cambiar de vertical en R41.
+
 ## Gates para autorizar desarrollo
 1. Cinco empresas confirman el mismo dolor concreto.
 2. Tres pilotos con datos reales y autorización.
