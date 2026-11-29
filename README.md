@@ -55,6 +55,7 @@ La investigación secundaria encontró empresas con abonos preventivos y testimo
 - [Prospectos argentinos prioritarios y canales públicos](docs/prospectos-prioritarios.md)
 - [Fricciones de contratos y competencia argentina](docs/fricciones-contratos-y-competencia-argentina.md)
 - [Séptima ronda: compradores argentinos y adopción de software](docs/empresas-argentinas-y-adopcion-software.md)
+- [Octava ronda: control de acuerdos y excepciones](docs/octava-ronda-control-acuerdos-y-excepciones.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
