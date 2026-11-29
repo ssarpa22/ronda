@@ -26,7 +26,9 @@
 
 - [R61 — software para operadores de turismo estudiantil y viajes de egresados](01-rubros/13-turismo-y-viajes/r61-software-turismo-estudiantil-argentina.md) — NO-GO.
 
-- [R62 — software de gestión para playas de estacionamiento y cocheras](01-rubros/14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md) — NO-GO.\n\n## Archivo histórico
+- [R62 — software de gestión para playas de estacionamiento y cocheras](01-rubros/14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md) — NO-GO.
+
+## Archivo histórico
 Los documentos de rondas antiguas que permanecen directamente en `docs/` son versiones ampliadas o materiales originales previos. Se conservan para no perder contenido. Su consolidación con las fichas temáticas queda pendiente de una revisión comparativa.
 
 ## Reglas de evidencia
