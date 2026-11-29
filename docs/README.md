@@ -1,6 +1,6 @@
 # Índice general de Ronda
 
-Este índice organiza la investigación sin resumir ni reemplazar los documentos originales. Cada ronda conserva su desarrollo, fuentes, límites y veredicto.
+Este índice organiza la investigación de oportunidades comerciales sin resumir ni reemplazar los documentos originales. Cada ronda conserva su desarrollo, fuentes, límites y veredicto.
 
 ## 1. Estado y navegación
 - [Estado actual, hipótesis abiertas y decisiones](02-seguimiento/estado-actual.md)
@@ -8,23 +8,12 @@ Este índice organiza la investigación sin resumir ni reemplazar los documentos
 - [Roadmap y criterios de salida](02-seguimiento/roadmap.md)
 - [Validación comercial y gates](03-validacion/validacion-comercial.md)
 
-## 2. Oportunidades independientes
+## 2. Investigación transversal
 
-### Investigación transversal: brecha digital, informalidad y distribución
-Nueva línea de análisis para detectar procesos cotidianos que microoperadores resuelven con WhatsApp, llamadas, papel, Excel y memoria, y evaluar canales de adopción basados en confianza.
+### Brecha digital, informalidad y distribución
+Línea de análisis para detectar procesos cotidianos que microoperadores resuelven con WhatsApp, llamadas, papel, Excel y memoria, y evaluar canales de adopción basados en confianza.
 - [Investigación transversal y evidencia inicial](investigacion-transversal-brecha-digital-y-distribucion.md)
 - [Criterio transversal para futuras rondas](00-marco/criterio-oportunidades-informalidad-y-distribucion.md)
-
-
-### Agenda y gestión institucional del trabajo docente
-Investigación independiente sobre una agenda no áulica para calendario oficial, solicitudes institucionales, reuniones, normativa, actas, informes y seguimiento.
-- [Inicio, resumen y veredicto preliminar](oportunidades/agenda-docente-institucional/README.md)
-- [Investigación de problema y flujo](oportunidades/agenda-docente-institucional/01-investigacion.md)
-- [Competencia y sustitutos](oportunidades/agenda-docente-institucional/02-competencia.md)
-- [Normativa, calendario y protección de datos](oportunidades/agenda-docente-institucional/03-normativa-y-datos.md)
-- [Hipótesis, riesgos y validación](oportunidades/agenda-docente-institucional/04-hipotesis-y-validacion.md)
-- [Fuentes consultadas](oportunidades/agenda-docente-institucional/05-fuentes.md)
-- [Auditoría funcional de competencia y brecha de descubrimiento](oportunidades/agenda-docente-institucional/06-auditoria-competencia-y-descubrimiento.md)
 
 ## 3. Marco de investigación
 | Documento | Para qué sirve |
