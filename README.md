@@ -1,11 +1,13 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R51 — laboratorios de calibración metrológica.  
+**Último avance:** R52 — laboratorios de análisis clínicos y bioquímicos.  
 **Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías, gestión funeraria/cementerios, software genérico de servicios técnicos/reparación, autoescuelas, control de plagas/fumigación, alquiler de sanitarios portátiles gestión generalista de cooperativas de agua potable y trazabilidad generalista de residuos patogénicos/peligrosos y alquiler generalista de equipamiento médico domiciliario y software generalista para talleres de mantenimiento/recarga de extintores. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
+
+- [R52 — laboratorios de análisis clínicos y bioquímicos](docs/01-rondas/40-49/r52-laboratorios-analisis-clinicos.md) — NO-GO para un nuevo LIS generalista.
 
 - [R51 — laboratorios de calibración metrológica](docs/01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md) — NO-GO para SaaS generalista.
 
