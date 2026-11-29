@@ -232,3 +232,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria. Ninguna empresa fue contactada; no se conoce su software actual, volumen de contratos, problemas internos ni disposición de pago. Los datos de sitios corporativos son autodeclarados.
 
 **Documento:** [Décima ronda: compradores argentinos y señales de compra](decima-ronda-compradores-argentinos-y-senales-de-compra.md).
+
+
+## 2026-11-29 — Undécima ronda: evidencia operativa, auditorías y competencia ServiCentral
+
+**Trabajo realizado:** búsqueda de fuentes primarias argentinas sobre operación, documentación y trazabilidad en control de plagas; revisión de un competidor vertical con precios públicos, un caso de implementación publicado por el proveedor, una auditoría oficial de AGCBA y un pliego de IOSFA.
+
+**Hallazgos principales:**
+- ServiCentral publica software para fumigación/control de plagas con CRM, contratos, planificación/rutas, app técnica, órdenes, documentación, portal, facturación y cobranzas. Publica planes de ARS 121.000, 191.000 y 281.000 por mes (2, 5 y 7 usuarios incluidos respectivamente); implementación cotizada aparte.
+- ServiCentral publica el caso de Legion PRECO: afirma que antes utilizaba Excel, WhatsApp y papel, y que tras la implementación redujo 50% las tareas administrativas. Es un claim del proveedor; no se verificó de forma independiente.
+- La auditoría de desempeño de AGCBA sobre Control de Plagas (período 2024, informe aprobado en marzo de 2026) detectó archivos dispersos, registros Excel con campos libres, datos no normalizados, problemas de fiscalización, fechas no verificables en informes de contratistas y falta de trazabilidad de reclamos e inspecciones.
+- El pliego de IOSFA requiere coordinación de visitas multi-sede y entrega de órdenes firmadas, informes técnicos y facturación mensual, además de documentación de personal y seguridad.
+- Una guía técnica de Argentina.gob.ar describe registros MIP de aplicación y verificación con fecha/hora, ubicación, medidas correctivas y responsable.
+
+**Interpretación:** existe complejidad documental y operativa en el sector, pero la auditoría analiza una gestión pública y no demuestra que las empresas privadas quieran comprar software. ServiCentral ya cubre buena parte del circuito funcional, por lo que un nuevo sistema generalista sería difícil de diferenciar.
+
+**Hipótesis a investigar:** capa de control de evidencia/excepciones para empresas con contratos multi-sede: detectar visitas vencidas o sin prueba, incidentes sin cierre, reclamos repetidos y documentación mensual incompleta, sin reemplazar el CRM/FSM existente. La hipótesis sigue débil porque los competidores ya ofrecen documentación y seguimiento.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Investigar el stack real y los procesos manuales que sobreviven en empresas argentinas con contratos multi-sede. Exigir cinco empresas que confirmen el mismo problema, tres pilotos con datos autorizados y dos compromisos de pago.
+
+**Documento:** [Undécima ronda: evidencia operativa, auditorías y ServiCentral](undecima-ronda-evidencia-operativa-auditorias-y-servicentral-2026-11-29.md).
+
+**Limitaciones:** no hubo entrevistas, contacto comercial, pilotos ni pagos. Los precios pueden cambiar. Las cifras de ahorro del caso Legion PRECO son afirmaciones comerciales de ServiCentral.
