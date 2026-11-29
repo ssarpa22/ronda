@@ -11,9 +11,8 @@
 2. **[Estado actual y decisiones abiertas](docs/02-seguimiento/estado-actual.md)** — qué sabemos, qué descartamos y qué falta probar.
 3. **[Registro cronológico](docs/02-seguimiento/registro-de-avances.md)** — historial detallado de cada ronda y sus decisiones.
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
-5. **[Oportunidad: agenda docente institucional](docs/oportunidades/agenda-docente-institucional/README.md)** — investigación independiente sobre trabajo institucional no áulico.  
-6. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.  
-7. **[R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)** — investigación más reciente.
+5. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.
+6. **[R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)** — investigación más reciente.
 
 ## Objetivo
 
@@ -35,6 +34,8 @@ No hubo hasta ahora entrevistas propias, pilotos, clientes, pagos ni contactos c
 - **Seguimiento:** decisiones cronológicas, estado y roadmap.
 - **Validación:** reglas y plan de validación comercial.
 
-Las rutas antiguas dentro de `docs/` se conservan como páginas puente para no romper enlaces históricos. El contenido original está en las nuevas carpetas organizadas.
+La investigación específica sobre la herramienta docente se trasladó a su repositorio independiente: [TeachMe](https://github.com/ssarpa22/teachme). Ronda conserva sus criterios generales de investigación de oportunidades, pero no gestiona el proyecto docente.
+
+Las rutas antiguas dentro de `docs/` se conservan como páginas puente para no romper enlaces históricos.
 
 **Última actualización:** 2026-11-29.
