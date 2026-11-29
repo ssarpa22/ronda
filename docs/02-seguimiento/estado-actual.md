@@ -5,25 +5,26 @@
 **Último avance:** R56 — software para clínicas y consultorios veterinarios (NO-GO).
 
 ## Decisiones vigentes
-| Clínicas y consultorios veterinarios | NO-GO para SaaS generalista | R56 encontró al menos 11 sistemas especializados argentinos, nueve con precios públicos, que cubren agenda, historia clínica, vacunas, inventario, caja, facturación, recordatorios, portales y funciones IA. Los dolores de inventario, integraciones y documentación aparecen en foros extranjeros, pero no se validaron localmente ni como brecha pagable |
-| Mandatarios y gestorías del automotor | NO-GO para SaaS generalista | R55 encontró al menos cuatro productos argentinos con planes/precios y cobertura de trámites, clientes, vehículos, presupuestos, caja, formularios, delegación y portales; SITE/DNRPA ya digitaliza parte del circuito registral. No se probó una brecha residual pagable |
-| Área | Decisión | Motivo |
+
+| Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| Bolsas de cargas y marketplace genérico de retornos | NO-GO | Problema real, pero abundan operadores y existen barreras de liquidez y confianza |
-| Software genérico de rendición de reparto | NO-GO | ERP y apps argentinas cubren remitos, POD, entregas parciales, devoluciones, cobranzas y cierre |
-| Cadena de frío | En observación | Fallas regulatorias documentadas; falta evidencia independiente de brecha en compradores pequeños |
-| Confianza, cobro y disputas entre dadores y transportistas | Hipótesis abierta | Dolor sectorial señalado; falta determinar causa económica y solución no cubierta |
-| Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |
-| Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
-| Servicios funerarios y gestión de cementerios | NO-GO para SaaS genérico | R42 identificó suites verticales locales y extranjeras que cubren expedientes, servicios, documentación, planes, cobranzas, cementerios y administración municipal; no se probó una brecha desatendida |
-| Servicios técnicos y talleres de reparación | NO-GO para software genérico | R43 encontró oferta local amplia para órdenes, presupuestos, stock, WhatsApp, facturación, garantías y hasta centros autorizados; no se probó una brecha residual actual |
-| Autoescuelas y academias de conducción | NO-GO para software genérico | R44 identificó al menos nueve ofertas específicas que cubren agenda, packs, instructores, flota, cobros, portales y validación de clases; no se probó una brecha residual |
-| Control de plagas y fumigación | NO-GO para SaaS genérico | R45 identificó PlagasApp, Emplag, Auvo, AteneaSoft y otros productos que cubren certificados, recurrencias, rutas, productos/dosis, evidencia y portales; no se probó una brecha actual |
-| Residuos patogénicos/peligrosos | NO-GO para SaaS generalista de manifiestos, trazabilidad y retiros | GBA ya dispone de manifiestos electrónicos, validación/cierre, certificados y lotes; SIMEL cubre residuos peligrosos bajo Ley 24.051; existen soluciones privadas de operación/portal |
-| Cooperativas de agua potable | NO-GO para ERP/SaaS generalista, lectura móvil o portal | R47 encontró múltiples proveedores argentinos que cubren socios, medidores, lecturas, facturación, cobranza, contabilidad, reclamos y autogestión; no se demostró una brecha repetida ni disposición a pagar por otra solución |
-| Mantenimiento y recarga de extintores | NO-GO para SaaS generalista de talleres | SIGEX Evolution y SIGEX Web son productos argentinos especializados para empresas pequeñas, medianas y grandes; cubren taller, trazabilidad, PH, repuestos, sustitutos, QR, vencimientos, controles, logística, reportes, certificados y facturación. No se demostró brecha residual pagable |
-| Alquiler de equipamiento médico domiciliario | NO-GO para SaaS generalista de alquileres | FLAP publica un módulo argentino específico para equipamiento médico que cubre unidades, disponibilidad por período, entregas, devoluciones, pendientes, daños y cobros; suites DME/HME internacionales cubren procesos más profundos. No se demostró una brecha local pagable en mantenimiento/sanitización o conciliación con financiadores |
-| Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
+| R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
+| R55 — mandatarios y gestorías del automotor | NO-GO | Oferta local y herramientas oficiales cubren los flujos centrales. |
+| R54 — conservadoras de ascensores | NO-GO | Competidores locales cubren mantenimiento, órdenes, remitos, QR y facturación. |
+| R53 — Higiene y Seguridad laboral | NO-GO | Múltiples productos cubren cartera, visitas, informes, riesgos y vencimientos. |
+| R52 — laboratorios de análisis clínicos | NO-GO | LIS locales cubren gestión, analizadores, financiadores y portales. |
+| R51 — laboratorios de calibración | NO-GO | Suites especializadas cubren trazabilidad, incertidumbre y certificados. |
+| R50 — mantenimiento de extintores | NO-GO | SIGEX cubre los flujos centrales de talleres pequeños y grandes. |
+| R49 — alquiler de equipamiento médico | NO-GO | FLAP y suites DME/HME cubren el núcleo del alquiler. |
+| R48 — residuos patogénicos y peligrosos | NO-GO | Sistemas oficiales y privados cubren manifiestos y trazabilidad básica. |
+| R47 — cooperativas de agua | NO-GO | Proveedores locales cubren socios, lecturas, facturación y cobranza. |
+| R46 — baños químicos | NO-GO | Suites verticales cubren inventario, rutas, servicios y facturación. |
+| R45 — control de plagas | NO-GO | Productos existentes cubren certificados, recurrencias, rutas y evidencia. |
+| R44 — autoescuelas | NO-GO | Oferta especializada cubre agenda, instructores, flota, cobros y portales. |
+| R43 — talleres y servicios técnicos | NO-GO | Oferta local amplia para órdenes, presupuestos, stock y garantías. |
+| R42 — funerarias y cementerios | NO-GO | Suites verticales cubren expedientes, servicios, cobros y administración. |
+| R41 — lavanderías industriales | NO-GO | Existen sistemas especializados y desarrollos internos; no se probó brecha pagable. |
+| R40 — seguridad privada | NO-GO | Suites locales e internacionales cubren guardias, turnos, rondas y novedades. |
 
 ## Última investigación: R56
 R56 investigó software para clínicas y consultorios veterinarios. Un comparador sectorial releva 11 sistemas argentinos, nueve con precios publicados. Entre ellos GVET (ARS 15.000–20.000/mes), Aturna VET (gratis–ARS 120.000/mes), MASCOTia (ARS 20.000–30.000), NALIX (ARS 20.000), Vet 360iA (gratis–ARS 49.000), VetApp (ARS 29.999–119.000) y VetPanel (ARS 50.000–80.000). La oferta cubre agenda, historias, vacunas, stock, caja, ARCA, recordatorios, portal de tutores y asistentes IA.
@@ -32,7 +33,7 @@ R56 investigó software para clínicas y consultorios veterinarios. Un comparado
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R56 — software para clínicas y consultorios veterinarios](../01-rondas/40-49/r56-software-veterinarias.md).
+Documento: [R56 — software para clínicas y consultorios veterinarios](../01-rondas/50-59/r56-software-veterinarias.md).
 
 ## Investigación anterior: R55
 R55 investigó software para mandatarios y gestorías del automotor. La DNRPA mantiene SITE y un portal específico para mandatarios. Se encontraron Argestor (ARS 24.900–49.900/mes), Gestor AR (ARS 39.900/mes o ARS 379.900/año), Gestoría Automotor (ARS 15.999–49.999/mes) y Autoforms (planes anuales por volumen). Multita ofrece una herramienta complementaria de consulta/cotización de multas desde ARS 49.000/mes. Las funciones cubren trámites, clientes, vehículos, formularios, presupuestos, liquidaciones, caja, delegación, WhatsApp y portal.
@@ -41,7 +42,7 @@ R55 investigó software para mandatarios y gestorías del automotor. La DNRPA ma
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R55 — mandatarios y gestorías del automotor](../01-rondas/40-49/r55-mandatarios-gestorias-automotor.md).
+Documento: [R55 — mandatarios y gestorías del automotor](../01-rondas/50-59/r55-mandatarios-gestorias-automotor.md).
 
 ## Última investigación anterior: R46
 R46 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
@@ -189,7 +190,7 @@ R50 investigó empresas argentinas de mantenimiento y recarga de extintores.
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros. Los importes de licitaciones son por servicios, no software.
 
-Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r50-mantenimiento-recarga-extintores.md).
+Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/50-59/r50-mantenimiento-recarga-extintores.md).
 
 
 ## Última investigación: R51 — laboratorios de calibración metrológica
@@ -206,7 +207,7 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r5
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y claims de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R51 — laboratorios de calibración metrológica](../01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md).
+**Documento:** [R51 — laboratorios de calibración metrológica](../01-rondas/50-59/r51-laboratorios-calibracion-metrologica.md).
 
 
 ## Última investigación: R52 — laboratorios de análisis clínicos y bioquímicos
@@ -223,7 +224,7 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r5
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. El PAL no es censo completo; el directorio privado no es registro oficial. Los precios y capacidades son declaraciones de proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/40-49/r52-laboratorios-analisis-clinicos.md).
+**Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/50-59/r52-laboratorios-analisis-clinicos.md).
 
 
 ## Última investigación: R53
@@ -235,7 +236,7 @@ R53 investigó software para profesionales independientes y consultoras argentin
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No hay censo fiable actual de consultoras/profesionales compradores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R53 — software para profesionales y consultoras de Higiene y Seguridad](../01-rondas/40-49/r53-consultoras-higiene-seguridad.md).
+Documento: [R53 — software para profesionales y consultoras de Higiene y Seguridad](../01-rondas/50-59/r53-consultoras-higiene-seguridad.md).
 
 
 ## Última investigación: R54
@@ -247,4 +248,4 @@ R54 investigó software para empresas conservadoras y mantenedoras argentinas de
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Precios/capacidades son declaraciones comerciales. El listado CAA no es censo; la normativa CABA no se extrapola a todo el país. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R54 — empresas conservadoras de ascensores](../01-rondas/40-49/r54-empresas-conservadoras-ascensores.md).
+Documento: [R54 — empresas conservadoras de ascensores](../01-rondas/50-59/r54-empresas-conservadoras-ascensores.md).
