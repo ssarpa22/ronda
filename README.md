@@ -68,6 +68,7 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 - [Trigésima sexta ronda: adicionales, certificados y claims en construcción](docs/trigesimo%20sexta-ronda-adicionales-certificados-claims-construccion-argentina-2026-11-29.md)
 - [Trigésima séptima ronda: cadena de frío, pérdidas operativas y calidad de ejecución](docs/trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md)
 - [R37: contraste competitivo, precios y fricciones para flotas pequeñas y medianas](docs/r37-contraste-competitivo-precios-y-fricciones-flotas-argentina-2026-11-29.md)
+- [R37: compradores, operación real y saturación de bolsas de cargas](docs/r37-compradores-operacion-real-y-saturacion-bolsas-cargas-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -84,6 +85,6 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 
 ## Próxima meta
 
-Las rondas 28–36 descartaron propuestas genéricas en varios sectores, pero no porque la mera existencia de competencia pruebe que no haya oportunidad: el criterio actualizado es encontrar un segmento y una ejecución capaces de superar a las alternativas. R37 investiga cadena de frío, flotas regionales y brechas de adopción. La comparación inicial encontró opciones de entrada para flotas pequeñas; la oportunidad, si existe, debe estar en fricciones concretas de uso y ejecución, no en afirmar que no hay software accesible. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago. La próxima ronda debe cambiar de familia de problemas y priorizar pérdidas económicas independientes, comprador privado identificable y competencia menos directa. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+Las rondas 28–36 descartaron propuestas genéricas en varios sectores, pero no porque la mera existencia de competencia pruebe que no haya oportunidad: el criterio actualizado es encontrar un segmento y una ejecución capaces de superar a las alternativas. R37 investiga cadena de frío, flotas regionales y brechas de adopción. La comparación encontró opciones de entrada y múltiples bolsas argentinas de cargas/retornos; se descarta crear otra bolsa genérica. La investigación sigue con rendición de entregas/documentación en distribuidores regionales y, en paralelo, confianza/cobro y disputas. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago. La próxima ronda debe cambiar de familia de problemas y priorizar pérdidas económicas independientes, comprador privado identificable y competencia menos directa. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
