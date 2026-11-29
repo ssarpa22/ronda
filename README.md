@@ -1,7 +1,7 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso.  
-**Última ronda:** R62 — software para estacionamientos y cocheras (**NO-GO**).  
+**Última ronda:** R64 — software de gestión para ópticas (**NO-GO**).  
 **Vertical aprobada:** ninguna.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
