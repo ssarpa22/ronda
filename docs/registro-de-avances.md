@@ -759,3 +759,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a contratos, certificados o expedientes privados. La auditoría AGN cubre una muestra concreta; los porcentajes INDEC reflejan expectativas de caída de actividad, no mora específica de certificados. Las descripciones de Lummo y estudios jurídicos son ofertas publicadas por proveedores, no resultados independientes. No se estimó TAM, MRR, ROI, ahorro ni recupero.
 
 **Documento:** [Trigésima sexta ronda: adicionales, certificados y claims en construcción](trigesimo%20sexta-ronda-adicionales-certificados-claims-construccion-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima séptima ronda: cadena de frío y calidad de ejecución
+
+**Cambio metodológico:** la competencia no es un motivo automático de NO-GO. Las webs y documentos de proveedores prueban capacidades declaradas, no calidad real, satisfacción ni resultados. Se buscarán fricciones de uso, fallas de soporte, brechas de implementación y segmentos ignorados.
+
+**Trabajo realizado:** revisión de disposiciones e inspecciones ANMAT, auditoría pública de bajas de medicamentos en Tierra del Fuego, tablero oficial de mermas alimentarias y proveedores argentinos de monitoreo.
+
+**Hallazgos principales:**
+- ANMAT suspendió preventivamente en marzo de 2026 el certificado de tránsito interjurisdiccional de Química Córdoba S.A. tras detectar, entre otras fallas, falta de validación de envíos refrigerados. En el acta se describen problemas para acceder al monitoreo, visualizar alarmas e históricos y acreditar calibraciones.
+- Otras inspecciones ANMAT de 2023 y 2024 describieron fallas en registros continuos, alarmas, calibración y calificación de envíos refrigerados; una simulación no mantuvo 2–8 °C.
+- Una auditoría de Tierra del Fuego informó ARS 39,1 millones en bajas de medicamentos por pérdida de cadena de frío en la Farmacia de Río Grande; dato de un caso concreto, no extrapolable.
+- El tablero oficial de mermas de alimentos reportó vencimientos, devoluciones y desperdicios como causas importantes; la merma operativa de refrigerados fue 5,5%, pero no toda esa merma se atribuye a temperatura.
+- Se identificaron ofertas argentinas de HITRO, TECSCI Cloud, Datasense, SIXCAN, MALFF Digital, Energy Vision, USS, Michelin Connected Fleet y Biocorp Inveco. La oferta existente descarta la novedad de un simple sensor + dashboard, pero no prueba satisfacción ni cobertura efectiva.
+
+**Hipótesis abierta:** oportunidad en respuesta operativa y evidencia, no en otro datalogger genérico: alarmas no atendidas, escalamiento entre turnos/sedes/transportistas, registros difíciles de recuperar, calibraciones no trazables, incidentes sin causa ni cierre. Los casos regulatorios justifican investigar, pero no prueban que los competidores fallen sistemáticamente.
+
+**Decisión:** CONTINUAR INVESTIGANDO, sin aprobar producto. Buscar reseñas y quejas independientes, flujos manuales que persisten pese a tener sistemas, gasto real, comprador concreto y segmentos donde la ejecución actual sea insuficiente. La competencia se evaluará por calidad y resultados, no solo por existencia.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a registros privados. Las capacidades de proveedores proceden de sus propias páginas. Los casos de ANMAT y Tierra del Fuego son específicos; no se estimó incidencia nacional, TAM, MRR, ROI ni ahorro. Desarrollo continúa bloqueado.
+
+**Documento:** [Trigésima séptima ronda: cadena de frío, pérdidas operativas y calidad de ejecución](trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md).
