@@ -1200,3 +1200,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Claims de producto, clientes y resultados no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R53 — software para profesionales y consultoras de Higiene y Seguridad laboral](../01-rondas/40-49/r53-consultoras-higiene-seguridad.md).
+
+
+## 2026-11-29 — R54: empresas conservadoras de ascensores
+
+**Pregunta:** ¿existe una brecha operativa repetida, no cubierta y con presupuesto para un nuevo SaaS de mantenimiento y gestión de conservadoras argentinas?
+
+**Demanda y regulación:** el Código de Edificación de CABA exige servicio de mantenimiento y asistencia técnica para medios mecánicos de elevación. El GCBA requiere permiso anual para empresas conservadoras, aceptación/rechazo de equipos asignados y actualización de informes de conservación en el sistema digital. La Cámara de Ascensores y Afines lista 44 empresas asociadas de varias categorías; no es un censo de conservadoras ni del mercado nacional.
+
+**Competencia directa:** Elevar App ofrece ERP cloud para conservadoras con edificios/equipos, rondas, técnicos, remitos QR con geolocalización/firma, facturación masiva ARCA multi-CUIT, stock, compras, gastos y asistente IA; prueba gratuita de 15 días, sin precio público consultado. LiftManager publica ARS 99.000/mes con app de técnicos, panel, historial por edificio/equipo, QR, portal del consorcio, alertas y soporte. Ascento publica ARS 69.000/119.000/169.000 por mes, según cantidad de máquinas y técnicos; cubre edificios, equipos, mantenimientos, órdenes, remitos, QR, presupuestos e informes.
+
+**Sistemas públicos:** CABA ofrece un sistema oficial de conservación edilicia que registra elevadores, empresas, estados y códigos QR. No sustituye la gestión interna completa, pero cubre parte de la documentación jurisdiccional.
+
+**Brechas examinadas:** rondas, técnicos, órdenes, historial, QR, remitos, portales, abonos, facturación y stock. La oferta local cubre los procesos centrales. La interoperabilidad multi-jurisdicción queda como hipótesis sin evidencia independiente de repetición, impacto ni presupuesto.
+
+**Decisión:** NO-GO para otro SaaS generalista de empresas conservadoras de ascensores. Hay al menos tres productos argentinos especializados con precios públicos en dos de ellos. No se probó una brecha residual pagable.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Precios y capacidades son declaraciones comerciales no auditadas. La lista de CAA no es censo; la regulación de CABA no se extrapola automáticamente al país. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R54 — software para empresas conservadoras de ascensores](../01-rondas/40-49/r54-empresas-conservadoras-ascensores.md).
