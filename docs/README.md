@@ -18,6 +18,7 @@ Investigación independiente sobre una agenda no áulica para calendario oficial
 - [Normativa, calendario y protección de datos](oportunidades/agenda-docente-institucional/03-normativa-y-datos.md)
 - [Hipótesis, riesgos y validación](oportunidades/agenda-docente-institucional/04-hipotesis-y-validacion.md)
 - [Fuentes consultadas](oportunidades/agenda-docente-institucional/05-fuentes.md)
+- [Auditoría funcional de competencia y brecha de descubrimiento](oportunidades/agenda-docente-institucional/06-auditoria-competencia-y-descubrimiento.md)
 
 ## 3. Marco de investigación
 | Documento | Para qué sirve |
