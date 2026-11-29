@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
-> **Estado:** investigación inicial completada · validación comercial pendiente  
-> **Decisión actual:** evaluar un SaaS vertical para empresas pequeñas de refrigeración comercial y climatización.  
+> **Estado:** investigación secundaria ampliada · validación comercial pendiente  
+> **Decisión actual:** continuar evaluando un SaaS vertical para empresas pequeñas de refrigeración comercial y climatización.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,25 +14,25 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 Primera ronda realizada | Verificar fuentes, competencia y nicho |
-| Selección de segmento | 🟡 Hipótesis elegida | Entrevistar empresas de refrigeración/HVAC |
-| Validación de problema | ⚪ Pendiente | 15 entrevistas |
+| Investigación de mercado | 🟡 Ampliada con testimonios, prospectos y competencia | Profundizar en compradores y alternativas |
+| Selección de segmento | 🟡 Hipótesis elegida | Priorizar refrigeración comercial con abonos preventivos |
+| Validación de problema | ⚪ Pendiente | 15 entrevistas; aún no realizadas |
 | Validación de pago | ⚪ Pendiente | 2 compromisos de piloto pago |
-| Diseño UX | ⚪ Pendiente | Prototipo navegable después de entrevistas |
+| Diseño UX | ⚪ Pendiente | Prototipo navegable después de validar |
 | Desarrollo | ⛔ Bloqueado intencionalmente | No abrir MVP antes de validar |
 | Primeros clientes | ⚪ Pendiente | Conseguir 2–3 pilotos |
 
 ## Decisión de producto (provisional)
 
-**Ronda:** software simple para que empresas de refrigeración comercial y climatización administren:
+**Ronda:** software simple para que empresas de refrigeración comercial administren:
 
 1. Clientes y ubicaciones.
 2. Equipos instalados en cada cliente.
 3. Historial técnico por equipo.
-4. Órdenes y visitas de servicio.
-5. Mantenimiento preventivo recurrente.
+4. Planes de mantenimiento preventivo recurrente.
+5. Órdenes y visitas de servicio desde el móvil.
 6. Informes técnicos compartibles.
-7. Recordatorios y contratos de mantenimiento.
+7. Próximas visitas y alertas de vencimiento.
 
 No pretende reemplazar un ERP, sistema contable ni software de ingeniería. No diagnostica ni certifica la seguridad de los equipos.
 
@@ -44,9 +44,12 @@ No alcanza con ser una agenda, una lista de clientes o un Excel online. La propu
 
 La ventaja no está en que sea imposible copiarlo. Está en ahorrar trabajo real, evitar visitas olvidadas y facilitar que una empresa mantenga contratos recurrentes. Esto sigue siendo una hipótesis hasta probarlo con compradores.
 
+La investigación secundaria encontró empresas con abonos preventivos y testimonios de propietarios HVAC que describen problemas con Excel, WhatsApp y software generalista. También encontró competidores locales e internacionales. Esto apoya seguir investigando, pero no equivale a clientes validados ni demuestra disposición de pago.
+
 ## Documentación
 
 - [Investigación y decisión de mercado](docs/investigacion-mercado.md)
+- [Investigación de compradores, testimonios y prospectos](docs/investigacion-compradores.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
