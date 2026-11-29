@@ -25,7 +25,7 @@ Se abrió además una hipótesis independiente: **brecha de descubrimiento**. La
 
 Detalle: [auditoría funcional de competencia y descubrimiento](06-auditoria-competencia-y-descubrimiento.md).
 
-## Veredicto preliminar
+## Nueva perspectiva: informalidad y distribución por confianza\n\nLa agenda docente se vuelve a evaluar bajo el criterio transversal de Ronda: no alcanza con comparar aplicaciones; hay que conocer cómo una docente resuelve hoy sus tareas, qué canales usa, qué consecuencias tiene la fragmentación y cómo descubre/confía en una herramienta nueva. La pareja del investigador no conocía las soluciones relevadas, lo que abre una hipótesis de descubrimiento, no una estadística de desconocimiento docente.\n\n- [Investigación transversal sobre informalidad operativa y distribución](../../investigacion-transversal-brecha-digital-y-distribucion.md)\n- [Criterio transversal para futuras investigaciones](../../00-marco/criterio-oportunidades-informalidad-y-distribucion.md)\n\n## Veredicto preliminar
 
 **CONTINUAR INVESTIGANDO — NO-GO para construir ahora.**
 
