@@ -88,7 +88,8 @@ R31 está pendiente de recuperar/publicar como documento individual; el registro
 
 - [R51 — laboratorios de calibración metrológica](01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md)
 
-- [R54 — empresas conservadoras de ascensores](01-rondas/40-49/r54-empresas-conservadoras-ascensores.md)\n- [R53 — profesionales y consultoras de Higiene y Seguridad laboral](01-rondas/40-49/r53-consultoras-higiene-seguridad.md)
+- [R54 — empresas conservadoras de ascensores](01-rondas/40-49/r54-empresas-conservadoras-ascensores.md)
+- [R53 — profesionales y consultoras de Higiene y Seguridad laboral](01-rondas/40-49/r53-consultoras-higiene-seguridad.md)
 - [R52 — laboratorios de análisis clínicos y bioquímicos](01-rondas/40-49/r52-laboratorios-analisis-clinicos.md)
 
 ## 5. Cómo interpretar la evidencia
