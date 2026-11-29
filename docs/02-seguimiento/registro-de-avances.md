@@ -1,0 +1,860 @@
+# Registro de decisiones y avances
+
+Este archivo es la bitácora de referencia. Cada avance debe incluir fecha, evidencia y efecto sobre la decisión.
+
+## 2026-11-29 — Creación del centro de proyecto
+
+**Decisión:** usar el repositorio `ssarpa22/test1` como centro documental de la investigación y validación de Ronda.
+
+**Motivo:** mantener objetivos, investigación, decisiones y progreso en un lugar verificable, sin abrir todavía un repositorio de producto.
+
+**Estado de la oportunidad:** hipótesis seleccionada, no validada comercialmente.
+
+**Próximo paso:** entrevistas con empresas de refrigeración comercial y climatización.
+
+## 2026-11-29 — Segunda ronda de investigación: compradores y demanda pública
+
+**Trabajo realizado:** revisión de testimonios públicos de propietarios HVAC en Reddit, páginas comerciales de empresas argentinas de refrigeración, planes/precios de software local y productos internacionales especializados.
+
+**Hallazgos principales:**
+- Se encontraron testimonios de pequeñas empresas que describen dependencia de WhatsApp, Excel, calendarios y notas dispersas.
+- Un negocio familiar con aproximadamente 600 clientes dijo utilizar Housecall Pro y Excel para seguir mantenimientos preventivos porque el flujo no estaba resuelto de manera satisfactoria.
+- Un dueño HVAC en crecimiento buscaba programación, historial por equipo, presupuestos, recordatorios y uso móvil.
+- Se identificaron prospectos argentinos con oferta pública de abonos preventivos y visitas programadas: AS Clima, MG Zero Ingeniería, ABC Refrigeración, FrigoBaires, SMT Service, ECO COLD, RefriFast, HyAR y Refrigeración del Sur.
+- Se revisaron precios publicados de Ordion y STApp, y productos internacionales especializados como Serfy, FieldEx, Qribo, Commusoft y Appello.
+
+**Interpretación:** hay evidencia pública de problemas y una categoría comercial existente. También hay competencia local e internacional. La función genérica de CRM/agenda/órdenes no basta para diferenciar Ronda.
+
+**Decisión:** continuar la investigación y mantener bloqueado el desarrollo completo. Priorizar empresas pequeñas de refrigeración comercial con abonos preventivos, múltiples equipos por cliente y visitas recurrentes.
+
+**Limitaciones:** ningún prospecto fue contactado; no hay entrevistas propias, pilotos, pagos ni confirmación de disposición a comprar. Los testimonios de foros son casos individuales y las webs empresariales no revelan procesos internos.
+
+**Documento de evidencia:** [Investigación de compradores](investigacion-compradores.md).
+
+
+## 2026-11-29 — Tercera ronda: competidores directos y nuevos prospectos
+
+**Hallazgo crítico:** se identificaron Ofixio y Auvo como competidores directos del concepto original. Ofixio publica funciones para técnicos de refrigeración, historial por equipo, contratos de mantenimiento, visitas, órdenes, presupuestos y cobros, con planes publicados en pesos argentinos. Auvo ofrece una solución más amplia para climatización/refrigeración con planes preventivos por equipo, contratos, órdenes automáticas, QR, informes firmados, modo offline y SLA.
+
+**Consecuencia:** la propuesta inicial de Ronda se superpone con productos existentes. No alcanza con construir CRM + activos + historial + visitas + PDF. La diferenciación debe surgir de una brecha concreta, por ejemplo una operación de menor complejidad/costo o un problema de renovaciones y cumplimiento de acuerdos que las soluciones actuales no resuelvan satisfactoriamente. Ninguna brecha está validada todavía.
+
+**Nuevos prospectos públicos:** Refrigeración de Marco, Aire Rosario, Quatrini, Difatec, Intermec, SN Refrigeraciones, Ozono, Frioxa Industrial, Aire Acondicionado AS, Solvertec, Full Air Service e Instalador Aire. Todos publican servicios recurrentes o preventivos; ninguno fue contactado.
+
+**Decisión actualizada:** mantener bloqueado el desarrollo del MVP. Investigar las brechas reales de Ofixio/Auvo y priorizar empresas pequeñas con contratos preventivos. No asumir que los precios, métricas o claims de los proveedores representan resultados independientes.
+
+**Documentos:** [Investigación de compradores](investigacion-compradores.md) · [Competencia directa](competencia-directa.md).
+
+
+## 2026-11-29 — Cuarta ronda: reseñas externas y fricciones de adopción
+
+**Hallazgo:** Capterra muestra Auvo con 19 reseñas y 4,5/5 en la ficha consultada. Algunas reseñas positivas mencionan adecuación y soporte; otras señalan dificultades de alta masiva de equipos, falta de modalidad para un solo prestador y soporte no disponible 24/7. La muestra es pequeña, internacional y no específica de refrigeración argentina.
+
+**Ofixio:** no se encontraron reseñas independientes suficientes para evaluar satisfacción o retención. Su web declara planes de ARS 14.990 y ARS 29.900 y posicionamiento mobile-first, con plan Business para equipos.
+
+**Interpretación:** la carga inicial de equipos, adopción móvil, contratos y simplicidad son fricciones para investigar. Una reseña aislada no justifica construir una función.
+
+**Decisión:** investigar brechas concretas de onboarding y seguimiento de contratos; mantener bloqueado el MVP. Documento: [Fricciones y reseñas](fricciones-y-resenas.md).
+
+
+## 2026-11-29 — Quinta ronda: shortlist comercial con canales públicos
+
+Se creó una shortlist de seis prospectos prioritarios y nueve prospectos secundarios, con evidencia pública de abonos preventivos, cobertura, equipos o servicios, y canales comerciales publicados cuando estaban disponibles.
+
+Los perfiles con mejor señal pública:
+- AS Clima: declara 10 técnicos y 50 clientes abonados.
+- MG Zero: publica abonos preventivos, visitas programadas y canales de ventas/WhatsApp.
+- ABC Refrigeración: publica frecuencia de visitas semanal, mensual o bimestral y contratos preventivos.
+- Aire Rosario: comunica abonos preventivos/predictivos y archivo histórico del comportamiento mecánico.
+- Refrigeración de Marco: publica abonos mensuales y bimestrales.
+- Quatrini: publica cuadrillas, flota, abonos mensuales y más de 45 años de trayectoria.
+
+**Límite:** son señales públicas de encaje, no compradores confirmados. No hubo contacto, entrevistas ni manifestaciones de interés.
+
+Documento: [Prospectos prioritarios](prospectos-prioritarios.md).
+
+
+## 2026-11-29 — Sexta ronda: contratos HVAC, fricciones de compradores y competencia argentina
+
+**Evidencia de problema:** se encontró una publicación en r/ProHVACR de una empresa familiar de cuatro técnicos que usa Service Fusion, pero mantiene en Excel la gestión de acuerdos de mantenimiento porque el módulo no cubre sus tres niveles de contrato, facturación mensual/anual y revisiones. No quieren cambiar su CRM. Es un caso concreto de EE. UU., no evidencia local.
+
+**Evidencia agregada:** Software Advice publica un análisis de 330 conversaciones con compradores HVAC (enero 2025–julio 2026) y reporta quejas sobre planillas paralelas, UX compleja, precios crecientes y brechas en contratos, campo, facturación y presupuestos. La muestra no es representativa de Argentina.
+
+**Competencia argentina ampliada:** se identificaron Vektra, Intway, MTPlanner y TService, además de Ofixio, Auvo y Ordion. Vektra anuncia preventivos, stock por camioneta y avisos; Intway anuncia preventivo/correctivo, offline, stock e historial; TService ofrece licencia permanente para pymes de climatización; MTPlanner cubre CMMS y activos.
+
+**Interpretación:** el nicho genérico de software de gestión HVAC está saturado en funciones. La única hipótesis nueva que merece más estudio es una capa de control de acuerdos que reconcilie equipos cubiertos, visitas prometidas/realizadas, pendientes y renovaciones, sin obligar a cambiar el FSM existente.
+
+**Objeciones:** Ofixio y Auvo ya anuncian contratos y preventivos; una planilla puede bastar; no hay evidencia local de disposición a pagar. Deepsel muestra que hay un microproducto/planilla orientado a acuerdos en EE. UU., pero es una fuente con interés comercial propio.
+
+**Decisión:** ITERAR la hipótesis, MVP bloqueado. Investigar si empresas argentinas sufren esta brecha y si pagarían por un piloto manual de conciliación de contratos antes de construir software.
+
+**Documento:** [Fricciones de contratos y competencia argentina](fricciones-contratos-y-competencia-argentina.md).
+
+## Registro de decisiones
+
+| Fecha | Decisión | Estado | Evidencia / motivo |
+|---|---|---|---|
+| 2026-11-29 | Evaluar mantenimiento preventivo vertical | Provisional | Investigación exploratoria y análisis competitivo |
+| 2026-11-29 | Empezar por refrigeración comercial/HVAC | Pendiente de validación | Hipótesis de segmento |
+| 2026-11-29 | No iniciar desarrollo todavía | Activa | Falta evidencia de compradores y pagos |
+| 2026-11-29 | Nombre provisional: Ronda | Provisional | No se comprobó marca ni dominio |
+| 2026-11-29 | Priorizar refrigeración comercial con abonos preventivos | Hipótesis reforzada | Testimonios de propietarios y oferta pública de empresas argentinas; falta contacto directo |
+| 2026-11-29 | No competir como clon de gestión HVAC | Activa | Ofixio y Auvo cubren gran parte del flujo funcional inicial |
+
+## Historial de experimentos
+
+| ID | Experimento | Fecha | Resultado | Decisión |
+|---|---|---|---|---|
+| EXP-001 | Investigación secundaria inicial | 2026-11-29 | Hipótesis de oportunidad elegida | Continuar con entrevistas |
+| EXP-002 | Investigación secundaria de compradores | 2026-11-29 | Testimonios de dolor, prospectos y referencias de competencia; sin validación directa | Ampliar prospectos y buscar señales de compra |
+| EXP-003 | Análisis de competencia directa | 2026-11-29 | Ofixio y Auvo se superponen fuertemente con Ronda; se amplió lista de prospectos | Buscar brecha específica antes de desarrollar |
+
+## Registro de decisiones
+
+| Fecha | Decisión | Estado | Evidencia / motivo |
+|---|---|---|---|
+| 2026-11-29 | Evaluar mantenimiento preventivo vertical | Provisional | Investigación exploratoria y análisis competitivo |
+| 2026-11-29 | Empezar por refrigeración comercial/HVAC | Pendiente de validación | Hipótesis de segmento |
+| 2026-11-29 | No iniciar desarrollo todavía | Activa | Falta evidencia de compradores y pagos |
+| 2026-11-29 | Nombre provisional: Ronda | Provisional | No se comprobó marca ni dominio |
+| 2026-11-29 | Priorizar refrigeración comercial con abonos preventivos | Hipótesis reforzada | Testimonios de propietarios y oferta pública de empresas argentinas; falta contacto directo |
+
+## Historial de experimentos
+
+| ID | Experimento | Fecha | Resultado | Decisión |
+|---|---|---|---|---|
+| EXP-001 | Investigación secundaria inicial | 2026-11-29 | Hipótesis de oportunidad elegida | Continuar con entrevistas |
+| EXP-002 | Investigación secundaria de compradores | 2026-11-29 | Testimonios de dolor, prospectos y referencias de competencia; sin validación directa | Ampliar prospectos y buscar señales de compra |
+
+## Próxima actualización
+
+Añadir:
+- Contactos identificados (sin datos sensibles en repositorio público).
+- Entrevistas completadas.
+- Citas textuales anonimizadas.
+- Problemas recurrentes observados.
+- Alternativas utilizadas.
+- Compromisos de piloto y pagos.
+- Cambios de precio, segmento o alcance.
+- Decisiones GO / ITERAR / NO-GO.
+
+## Convención de estados
+
+- **Pendiente:** no iniciado.
+- **En curso:** trabajo iniciado, sin evidencia suficiente para cerrarlo.
+- **Bloqueado:** depende de otra decisión o recurso.
+- **Hecho:** existe evidencia verificable.
+- **Descartado:** decisión explícita de no continuar.
+
+
+## 2026-11-29 — Séptima ronda: adopción real de software en empresas argentinas
+
+**Hallazgo principal:** se encontraron dos empresas argentinas del sector que publican su sistema de gestión:
+- Deuma confirma en su propia web que utiliza Protecnus para planificar trabajos, conservar historial, gestionar comunicación entre clientes/técnicos/supervisores y habilitar solicitudes de visitas e informes.
+- SERMAX declara que Fracttal ya está operativo en sus contratos, con planificación preventiva, trazabilidad, QR e indicadores.
+
+**Caso Deuma:** Protecnus publicó un caso comercial donde describe que Deuma trabajaba con papel, Excel e historiales dispersos antes de adoptar la plataforma. El proveedor afirma 60% menos tareas administrativas y 35% más renovaciones de contrato. Estas métricas son claims comerciales, no resultados auditados independientemente; la adopción de Protecnus sí se confirma en la web de Deuma.
+
+**Escala y referencias:** Grupo Refri publica un contrato de mantenimiento para DIA en más de 700 tiendas, con equipo dedicado de seis técnicos y un ejecutivo de cuentas, pero no revela el software utilizado. Un aviso laboral argentino pide registrar tareas de climatización y mantenimiento en Fracttal One. Se encontraron procesos públicos de contratación estatal para mantenimiento de VRV/VRF y cámaras frigoríficas; esto valida contratación de servicios, no compra de software.
+
+**Interpretación:** ya no es defendible decir que el sector argentino está esperando ser digitalizado. Empresas medianas/grandes ya adoptan Protecnus o Fracttal; las funciones genéricas están cubiertas. La única hipótesis de Ronda que merece continuar es un segmento más pequeño (2–10 técnicos) con abonos recurrentes y una brecha concreta en las alternativas económicas. Todavía no hay evidencia de que esa brecha exista ni de que paguen por resolverla.
+
+**Decisión:** ITERAR; MVP bloqueado. Próximo paso: identificar empresas pequeñas con abonos y documentar su stack real, límites y proceso de conciliación de visitas/renovaciones.
+
+**Documento:** [Séptima ronda: empresas argentinas y adopción de software](empresas-argentinas-y-adopcion-software.md).
+
+
+### Ampliación de búsqueda de prospectos dentro de la séptima ronda
+
+Se identificaron nuevos candidatos con abonos publicados:
+- MG Zero: abonos preventivos de cámaras frigoríficas y refrigeración comercial/industrial; visitas programadas y prioridad ante emergencias.
+- RefriFast: abonos empresariales, refrigeración comercial y más de 100 equipos instalados/mantenidos (dato autodeclarado).
+- Econex: más de 100 equipos instalados/mantenidos y planes preventivos con cronograma e informes.
+- Proclimes: contratos mensuales y distintos niveles de abono para comercios, oficinas, consorcios, clínicas e industrias.
+- Se agregaron como candidatos por oferta pública de abonos: Service BGH, Service Goodman, Service Carrier, Service York y Climargentina.
+
+**Calidad de señal:** estas webs demuestran oferta de mantenimiento recurrente, pero no revelan software actual, número de contratos activos ni dolor administrativo. Por tanto, no se cuentan como compradores potenciales validados.
+
+**Actualización de shortlist:** P07 RefriFast, P08 Econex y P09 Proclimes se agregaron a [prospectos prioritarios](prospectos-prioritarios.md).
+
+
+## 2026-11-29 — Octava ronda: control de acuerdos y excepciones
+
+**Evidencia de comprador:** se amplió el análisis de testimonios públicos. En r/ProHVACR, una empresa familiar de cuatro técnicos explica que utiliza Service Fusion, pero necesita Excel para controlar niveles de acuerdos, visitas incluidas y renovaciones; no quiere cambiar su CRM ni necesita duplicar facturación. En otra discusión, una empresa que usa Service Fusion describe el problema de contactar manualmente a cada cliente para coordinar preventivos cuando crece la cartera. Un negocio de cuatro personas describe el uso de WhatsApp, calendarios, cuadernos y Excel, con datos dispersos y seguimientos omitidos.
+
+**Competencia nueva:** se encontró UsePact, microproducto para acuerdos HVAC que publica seguimiento de acuerdos, avisos de renovación y detección de clientes sin plan; declara gratis hasta 15 acuerdos y USD 29/mes después. Su autor comentó que todavía no había logrado que la encargada de oficina exportara la lista para probarlo con datos reales. El precio no prueba ventas ni disposición de pago. Deepsel ofrece una planilla gratuita que registra acuerdo, equipos, visitas debidas/agendadas/realizadas, pagos y renovaciones. Esto refuerza que Excel/Sheets es un sustituto serio.
+
+**Nueva hipótesis:** el trabajo más específico podría ser una bandeja de excepciones de acuerdos: clientes sin contactar, sin respuesta, visitas no coordinadas, visitas parciales, renovaciones próximas y acuerdos próximos a renovarse sin cumplir alcance. Sería una capa complementaria al FSM/facturación existente, no otro CRM completo.
+
+**Riesgos:** Ofixio y Auvo ya anuncian contratos y preventivos; una planilla puede ser suficiente; la doble carga puede frenar adopción; no hay prueba local de dolor ni de pago; el creador de un microproducto comparable reporta fricción para conseguir datos de prueba.
+
+**Experimento recomendado sin código:** piloto manual con datos autorizados/anonimizados: normalizar acuerdos y visitas, devolver excepciones y medir visitas recuperadas, horas ahorradas y renovaciones en riesgo. Exigir pago por un segundo ciclo para validar valor recurrente.
+
+**Decisión:** ITERAR; MVP bloqueado. No construir un tracker genérico ni confiar en el precio anunciado de competidores como prueba de mercado.
+
+**Documento:** [Octava ronda: control de acuerdos y excepciones](octava-ronda-control-acuerdos-y-excepciones.md).
+
+
+## 2026-11-29 — Novena ronda: comparación de cinco verticales
+
+**Trabajo realizado:** comparación de control de plagas, limpieza comercial/facility services, protección contra incendios/matafuegos, ascensores y jardinería/espacios verdes. Se revisaron productos argentinos, páginas de precios, funcionalidades, fuentes comunitarias y señales de adopción.
+
+**Hallazgos principales:**
+- Control de plagas: Emplag publica planes de ARS 59.000 promocional, ARS 147.500 y ARS 295.000; Auvo publica un flujo vertical de contratos, rutas, productos/dosis, puntos de control y certificados. La evidencia de dolor independiente es limitada; un caso de Reddit describe Excel y tareas administrativas nocturnas, pero el autor del hilo vende software y reconoce casi ningún ingreso de su producto.
+- Limpieza comercial: BUCCDESS publica Clean Spot Check para check-in geolocalizado, checklists, fotos y auditoría; Liberes oClock cubre fichaje/turnos y CleanTime publica GPS, horas y ARCA. La oportunidad podría estar en cumplimiento y margen por sede, pero no se verificó disposición a pagar.
+- Incendios/matafuegos: Vantik, Emplag y GEMA ya cubren historial, vencimientos, QR, inspecciones y órdenes. La competencia especializada es real; no hay espacio demostrado para un clon.
+- Ascensores: Ascento publica ARS 69.000/119.000/169.000 al mes; LiftManager publica ARS 99.000; Elevar App ofrece suite vertical. La competencia funcional es muy alta.
+- Jardinería: la búsqueda no produjo evidencia argentina suficiente; no se interpreta como oportunidad sino como laguna de investigación.
+
+**Interpretación:** la categoría amplia de software de mantenimiento/servicios de campo está competida. Control de plagas tiene flujo vertical claro pero varios competidores; limpieza comercial tiene una posible brecha menos definida en control de cumplimiento/margen por sede; ascensores no debe priorizarse. Ninguna alternativa demuestra por sí misma un mercado rentable para Ronda.
+
+**Decisión:** no elegir todavía un nuevo vertical y mantener MVP bloqueado. Próxima investigación: comparar empresas pequeñas (2–20 técnicos/operarios) de control de plagas, limpieza comercial y HVAC, identificando stack real, problema repetido y señales públicas de compra. Exigir cinco empresas con el mismo dolor, tres pilotos con datos autorizados y dos compromisos de pago antes de programar.
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas, no hay entrevistas, pilotos ni pagos confirmados. Los precios son nominales y pueden cambiar. Los claims de proveedores no se tratan como métricas auditadas.
+
+**Documento:** [Novena ronda: comparación de cinco verticales](novena-ronda-comparacion-verticales-2026-11-29.md).
+
+
+## 2026-11-29 — Décima ronda: compradores argentinos y señales de compra
+
+**Trabajo realizado:** se identificaron canales gremiales y empresas concretas de control de plagas y limpieza comercial, se revisaron procesos públicos de contratación de servicios y se profundizó la hipótesis de cumplimiento documental/MIP.
+
+**Hallazgos:**
+- UCABA publica un directorio de asociados de control de plagas, filtrable por provincia y servicio. Entre los nombres visibles aparecen Tecnisan, BIOSERV, Vectoris, NOVO, TERMITEK, Recoleta, Pest Solutions, Abadía, ECO Fumigaciones y otros. Es una fuente de prospectos, no prueba de tamaño ni disposición a pagar.
+- Tecnisan publica servicios industriales y documentación de Manejo Integrado de Plagas para auditorías; menciona planillas, cronogramas, aprobaciones de productos y hojas de seguridad.
+- PROAM ofrece planes preventivos y un Monitor de Plagas por QR para reportar incidentes; el QR por sí solo no es diferencial.
+- GNT publica planes mensuales/bimestrales, estaciones de cebo numeradas y certificados.
+- Se encontraron licitaciones públicas de servicios de control de plagas del Hospital Cuenca Alta (apertura prevista 09/12/2026), Ministerio de Seguridad, UNM, UNNOBA y Hospital Garrahan. Validan contratación del servicio, no compra de software.
+- CAELMS publica miembros de limpieza/mantenimiento; CAPL declara 30+ personas, 20+ clientes y operación multi-sede. Son señales de empresas reales, no validación de producto.
+- En limpieza, la hipótesis más diferenciada sería margen por sede/contrato (horas previstas vs reales, ausencias, extras no cobrados, materiales, retrabajos), no otro sistema de fichaje o checklist.
+
+**Decisión:** continuar priorizando control de plagas B2B con contratos recurrentes y exigencia documental; limpieza comercial queda como alternativa. MVP sigue bloqueado.
+
+**Limitaciones:** investigación secundaria. Ninguna empresa fue contactada; no se conoce su software actual, volumen de contratos, problemas internos ni disposición de pago. Los datos de sitios corporativos son autodeclarados.
+
+**Documento:** [Décima ronda: compradores argentinos y señales de compra](decima-ronda-compradores-argentinos-y-senales-de-compra.md).
+
+
+## 2026-11-29 — Undécima ronda: evidencia operativa, auditorías y competencia ServiCentral
+
+**Trabajo realizado:** búsqueda de fuentes primarias argentinas sobre operación, documentación y trazabilidad en control de plagas; revisión de un competidor vertical con precios públicos, un caso de implementación publicado por el proveedor, una auditoría oficial de AGCBA y un pliego de IOSFA.
+
+**Hallazgos principales:**
+- ServiCentral publica software para fumigación/control de plagas con CRM, contratos, planificación/rutas, app técnica, órdenes, documentación, portal, facturación y cobranzas. Publica planes de ARS 121.000, 191.000 y 281.000 por mes (2, 5 y 7 usuarios incluidos respectivamente); implementación cotizada aparte.
+- ServiCentral publica el caso de Legion PRECO: afirma que antes utilizaba Excel, WhatsApp y papel, y que tras la implementación redujo 50% las tareas administrativas. Es un claim del proveedor; no se verificó de forma independiente.
+- La auditoría de desempeño de AGCBA sobre Control de Plagas (período 2024, informe aprobado en marzo de 2026) detectó archivos dispersos, registros Excel con campos libres, datos no normalizados, problemas de fiscalización, fechas no verificables en informes de contratistas y falta de trazabilidad de reclamos e inspecciones.
+- El pliego de IOSFA requiere coordinación de visitas multi-sede y entrega de órdenes firmadas, informes técnicos y facturación mensual, además de documentación de personal y seguridad.
+- Una guía técnica de Argentina.gob.ar describe registros MIP de aplicación y verificación con fecha/hora, ubicación, medidas correctivas y responsable.
+
+**Interpretación:** existe complejidad documental y operativa en el sector, pero la auditoría analiza una gestión pública y no demuestra que las empresas privadas quieran comprar software. ServiCentral ya cubre buena parte del circuito funcional, por lo que un nuevo sistema generalista sería difícil de diferenciar.
+
+**Hipótesis a investigar:** capa de control de evidencia/excepciones para empresas con contratos multi-sede: detectar visitas vencidas o sin prueba, incidentes sin cierre, reclamos repetidos y documentación mensual incompleta, sin reemplazar el CRM/FSM existente. La hipótesis sigue débil porque los competidores ya ofrecen documentación y seguimiento.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Investigar el stack real y los procesos manuales que sobreviven en empresas argentinas con contratos multi-sede. Exigir cinco empresas que confirmen el mismo problema, tres pilotos con datos autorizados y dos compromisos de pago.
+
+**Documento:** [Undécima ronda: evidencia operativa, auditorías y ServiCentral](undecima-ronda-evidencia-operativa-auditorias-y-servicentral-2026-11-29.md).
+
+**Limitaciones:** no hubo entrevistas, contacto comercial, pilotos ni pagos. Los precios pueden cambiar. Las cifras de ahorro del caso Legion PRECO son afirmaciones comerciales de ServiCentral.
+
+
+## 2026-11-29 — Duodécima ronda: control documental minero y contratistas
+
+**Trabajo realizado:** investigación de ofertas laborales recientes, plataformas de gestión documental, proveedores de servicios administrativos y software orientado a contratistas de minería/Oil & Gas. También se amplió la comparación de limpieza comercial y se revisó adopción real de software en control de plagas.
+
+**Hallazgos principales:**
+- Dos ofertas laborales recientes para Neuquén (ManpowerGroup, 22/11/2026; Halliburton, 19/11/2026) requieren control documental de personal, terceros y vehículos, carga en plataformas como Exactian, Certronic, Auditium, SICOP y Minexus, y seguimiento de documentación pendiente para habilitar ingresos.
+- Exactian publica un caso de Pluspetrol con alrededor de 40.000 recursos gestionados y una problemática previa de correos/documentación dispersa. Sus métricas son claims del proveedor.
+- Se identificaron competidores enfocados en el lado del contratista: DocuControl (planes publicados de US$149/299 mensuales), AptaDoc (San Juan, prueba de 45 días, precio a medida), 1registro (Oil & Gas/minería, piloto acompañado) y Documenta. Exactian es más fuerte en el lado de las operadoras; XPan, Team South y NeXus ofrecen servicios administrados.
+- La posible brecha es un precontrol de habilitación por persona, vehículo, minera, contrato, puesto y fecha, preparando carpetas para distintos portales sin reemplazarlos. Ya hay competencia; no es un mercado vacío.
+- En limpieza, CleanOps muestra un caso argentino de una empresa con cientos de operarios que necesitaba conocer cobertura real de puestos y reemplazos; existen productos como Liberes oClock, Clean Spot Check, CleanTime, GEO y Pulsar que cubren parte de la operación.
+- En control de plagas, Protegel declara usar Emplag; Control AB declara tener software con portal, mapas e informes; SANAM publica procesos MIP detallados. La hipótesis generalista pierde atractivo por competencia y adopción existente.
+
+**Interpretación:** el precontrol documental para pequeñas contratistas de minería/Oil & Gas es el candidato nuevo más específico. Hay trabajo administrativo recurrente y consecuencias económicas visibles (rechazo de ingreso, turno perdido o demora de cobro), pero la competencia especializada es creciente y los datos implican obligaciones fuertes de privacidad y seguridad.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Investigar tamaño y perfil de contratistas que trabajan para varias operadoras, sistemas actuales y fricciones no resueltas. No programar ni automatizar todavía.
+
+**Criterios de salida:** 5 contratistas confirman independientemente el mismo problema; 3 pilotos con documentación autorizada y minimizada; 2 compromisos de pago para un segundo ciclo; revisión de privacidad, seguridad y límites de responsabilidad.
+
+**Documento:** [Duodécima ronda: control documental minero y contratistas](duodecima-ronda-control-documental-mineria-y-contratistas-2026-11-29.md).
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas ni se verificaron clientes, ventas o retención de los productos. Los avisos laborales muestran tareas demandadas, no disposición de pago. Los claims de plataformas no son auditorías independientes.
+
+
+## 2026-11-29 — Decimotercera ronda: tamaño del segmento y competencia documental
+
+**Trabajo realizado:** análisis de una encuesta sectorial de proveedores mineros, registros provinciales, empresas certificadas en Neuquén, una oferta laboral reciente de responsable documental en San Juan y las propuestas actuales de AptaDoc y 1registro.
+
+**Hallazgos principales:**
+- La encuesta nacional de proveedores mineros 2024 informa que más del 67% de las empresas encuestadas eran micro y pequeñas; con medianas tramo I, el 92%. El 80% de las empresas interesadas en proveer también eran micro y pequeñas. Servicios representó el 47% de las respuestas.
+- El informe regional del Corredor Bioceánico consigna 545 inscripciones vigentes en Salta (agosto 2026) y unas 188 en Jujuy (septiembre 2026). En Neuquén, una publicación de agosto informa más de 1.000 empresas certificadas como neuquinas.
+- Estos números no equivalen a contratistas activos ni a compradores potenciales; los registros incluyen personas humanas y rubros diversos.
+- Una oferta laboral de una contratista minera en San Juan (10/11/2026) busca responsable de gestión documental para vencimientos, habilitaciones, personal, vehículos, F.931, ART, seguros, portales de clientes y auditorías ISO. Es una señal de trabajo humano dedicado, no de disposición a pagar por software.
+- AptaDoc cubre aptitud por minera/persona/vehículo/fecha, reglas por puesto, excepciones, documentos, QR, flota y modalidad gestionada.
+- 1registro cubre legajos para minería y Oil & Gas, carpetas por cliente, alertas y carga de archivos desde WhatsApp; además amplió su oferta al dossier de calidad de obra con observaciones, versiones y paquetes TOP.
+- La hipótesis de “un legajo único con alertas y carpetas por cliente” ya está atendida por competidores. No se encontró una brecha funcional defendible.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. El próximo estudio debe comparar dos problemas adyacentes: dossier de calidad/cierre de obra y preauditoría documental multi-cliente para consultoras/estudios que administran varias contratistas. Buscar evidencia independiente de tareas manuales y fricciones posteriores a las herramientas actuales.
+
+**Criterios de salida:** sin cambios: 5 empresas confirman el mismo dolor, 3 pilotos con datos autorizados y minimizados, 2 compromisos de pago por un segundo ciclo y revisión de privacidad/seguridad.
+
+**Documento:** [Decimotercera ronda: tamaño del segmento y competencia documental](decimotercera-ronda-tamano-segmento-y-competencia-documental-2026-11-29.md).
+
+**Limitaciones:** investigación secundaria. No hubo contactos, entrevistas, pilotos ni pagos. Los tamaños de registros no deben convertirse en TAM ni en estimaciones de ingresos. Los claims de competidores no se trataron como ventas verificadas.
+
+
+## 2026-11-29 — Decimocuarta ronda: dossiers de calidad y cierre documental industrial
+
+**Trabajo realizado:** investigación de requisitos contractuales argentinos, avisos laborales QA/QC/document control, servicios profesionales de armado/revisión de dossiers y plataformas EDMS/gestión de obra.
+
+**Hallazgos principales:**
+- La normativa/pliegos de contratación pública y documentos de proyectos de gasoductos, infraestructura ferroviaria y obra en San Juan muestran que la documentación conforme a obra, manuales, certificados de materiales, ensayos, inspecciones, trazabilidad y dossiers pueden ser requisitos formales de recepción o certificación.
+- Una búsqueda de OCA Global (22/11/2026) asigna a un puesto tareas de registrar/codificar documentos, administrar transmittals, mantener master lists y armar dossiers físicos/digitales.
+- Una búsqueda de Trace Group para Bahía Blanca requiere revisar ITP, matrices, certificados, protocolos, Data Books y dossiers de Mechanical Completion/turnover, además de seguir observaciones.
+- SER-IND en San Juan ofrece armado y revisión de dossier/MDR para terceros por hora o proyecto, junto con servicios QA/QC y gestión con EPCM. Esto demuestra que el servicio profesional existe, pero no que haya demanda por una suscripción.
+- Procore, Oracle Aconex, Calidad Cloud y otras herramientas ya cubren almacenamiento, versiones, transmittals, permisos, documentos y flujos de proyecto. Excel/SharePoint + responsable documental y consultores QA/QC son sustitutos adicionales.
+
+**Hipótesis específica a investigar:** preauditor de integridad de dossier por contrato/proyecto que contraste índice y requisitos, detecte faltantes, versiones, firmas, fechas y referencias inconsistentes, y genere lista de observaciones/paquete ordenado. No certificaría técnicamente materiales, soldaduras, ensayos ni cumplimiento normativo; la aprobación queda en manos de profesionales responsables y del cliente.
+
+**Segmentos a investigar primero:** talleres/fabricantes que entregan equipos a minería/O&G; contratistas de piping, montaje y mantenimiento industrial; consultoras QA/QC que producen dossiers para múltiples clientes.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. La evidencia confirma obligaciones y trabajo especializado, pero no cuantifica el dolor, las demoras, el gasto ni la disposición a pagar por software. La próxima ronda debe buscar empresas que producen dossiers repetidamente y evidencia de devoluciones, aceptación tardía, retenciones o reconstrucción documental.
+
+**Gates:** 5 empresas confirman el mismo problema; 3 pilotos con datos autorizados y minimizados; 2 compromisos de pago por un segundo ciclo; revisión de privacidad, seguridad y responsabilidad técnica.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Los pliegos prueban requisitos contractuales, no demanda de software. Los claims comerciales se trataron como autodeclaraciones.
+
+**Documento:** [Decimocuarta ronda: dossiers de calidad y cierre documental industrial](decimocuarta-ronda-dossiers-calidad-cierre-documental-industrial-2026-11-29.md).
+
+
+## 2026-11-29 — Decimoquinta ronda: fabricantes argentinos y trazabilidad de dossiers
+
+**Trabajo realizado:** identificación de fabricantes argentinos de recipientes, tanques, piping, estructuras, skids y equipos industriales; revisión de sus sistemas de calidad publicados; mapeo de prestadores QA/QC, laboratorios, END y servicios de armado de dossiers; revisión de un aviso reciente de revisor QA/QC.
+
+**Empresas identificadas:** MAZZEO (Olavarría), EMU (Rosario), ITT (Quilmes), TECHNIA (Campana), Servicio Ingeniería de Taller (Victoria), ECDSUR (Cipolletti), Grupo Delta Sur (Campana/Zárate/Cipolletti), Industrias Bender (Neuquén), Metallo (Armstrong), SECIN, Barchetta, TORMEC y otras. Los perfiles se basan en directorios y webs corporativas; no son prospectos contactados ni compradores confirmados.
+
+**Hallazgos principales:**
+- Los fabricantes más visibles publican ISO/ASME, manuales de calidad, trazabilidad, inspecciones y DataBooks; varios parecen tener procesos internos profesionalizados. No son el primer cliente probable de un SaaS nuevo.
+- El ecosistema incluye laboratorios, inspectores, empresas END, QA/QC y consultoras que generan certificados, protocolos e informes que luego deben asociarse a equipos, materiales, juntas y entregables.
+- El aviso reciente de Trace Group para Bahía Blanca pide revisar índices Data Book, ITP, certificados, protocolos, integridad/trazabilidad, dossiers de Mechanical Completion y turnover, y mantener matrices de faltantes/observaciones. Confirma trabajo humano especializado, no intención de comprar software.
+- SER-IND, NoDTesting y NQA ofrecen servicios que cubren parte de la gestión documental, QA/QC y armado/revisión de dossiers. El competidor puede ser un prestador profesional, además de un EDMS o una planilla.
+- La oportunidad más específica para investigar sería el control de evidencias de fabricación de terceros: certificados de materiales, WPS/PQR/WPQ, mapas de juntas, informes END, reparaciones/reensayos y asociación a pieza/lote/tag/ITP.
+
+**Interpretación:** el segmento existe, pero las empresas grandes y certificadas ya tienen estructura y sistemas; las pequeñas podrían tener más fricción, aunque también menor presupuesto y procesos variables. No se encontró evidencia independiente suficiente de devoluciones, retenciones, horas perdidas o disposición a pagar.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Próxima ronda: comparar tres microflujos (certificados y trazabilidad de materiales; soldadura/END; dossier final/turnover) para encontrar uno repetido, costoso y no resuelto por las herramientas actuales.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Los datos de directorios y webs son autodeclarados; no se infiere stack ni dolor interno a partir de certificaciones o tamaño.
+
+**Documento:** [Decimoquinta ronda: fabricantes argentinos y trazabilidad de dossiers](decimoquinta-ronda-fabricantes-argentinos-y-trazabilidad-dossiers-2026-11-29.md).
+
+
+## 2026-11-29 — Decimosexta ronda: microflujos de trazabilidad, soldadura y END
+
+**Trabajo realizado:** comparación de tres microflujos documentales (certificados/trazabilidad de materiales, soldadura/ensayos no destructivos y dossier final/turnover); identificación de fabricantes y prestadores argentinos que publican entregables y requisitos asociados.
+
+**Hallazgos principales:**
+- Pliegos y normativa muestran que documentación conforme a obra, manuales, pruebas y registros pueden condicionar la recepción provisoria en proyectos concretos.
+- Empresas como HIMET, TECHNIA, SOIME, Indemet, Servin Ingeniería, EIT Group y AICO publican DataBooks, certificados de materiales, trazabilidad, registros de soldadura, informes END, calibraciones y/o dossiers.
+- CNEA e INTI documentan servicios y obligaciones de registro/certificación para END; un procedimiento de Camuzzi exige procedimientos de ensayo aprobados y certificados de personal habilitante.
+- El flujo soldadura/END tiene una estructura relacional específica: pieza/junta, material/lote, WPS/PQR, soldador, inspector, informe END, reparación/reensayo y aceptación. Un gestor de archivos genérico no necesariamente controla estas relaciones.
+- No se encontró evidencia independiente suficiente de devoluciones, horas perdidas, retenciones ni disposición a pagar por software. Las webs corporativas describen capacidades, no sus fricciones internas.
+
+**Hipótesis a profundizar:** control de integridad y trazabilidad de registros de soldadura/END para contratistas pequeños y medianos de piping, fabricación y montaje. La herramienta no aprobaría técnicamente soldaduras ni sustituiría al responsable QA/QC, al cliente ni sus portales; solo comprobaría integridad documental conforme a una matriz aprobada.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Próxima ronda: buscar evidencia independiente de errores, duplicación, rechazos, reparaciones y trabajo manual; separar contratistas pequeños/medianos de fabricantes grandes con sistemas propios y verificar si los clientes imponen plataformas.
+
+**Gates:** 5 empresas confirman el mismo problema; 3 pilotos con datos autorizados y minimizados; 2 compromisos de pago por un segundo ciclo; revisión de privacidad, seguridad y responsabilidad técnica.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Requisitos de pliegos no prueban demanda de software; perfiles corporativos son autodeclarados. No se estimó TAM ni facturación potencial.
+
+**Documento:** [Decimosexta ronda: microflujos de trazabilidad, soldadura y END](decimosexta-ronda-microflujos-trazabilidad-soldadura-end-2026-11-29.md).
+
+
+## 2026-11-29 — Decimoséptima ronda: competencia específica en soldadura y END
+
+**Trabajo realizado:** búsqueda de software especializado en trazabilidad de soldaduras, inspección END y dossier; revisión de precios publicados y señales laborales recientes en QA/QC argentino.
+
+**Hallazgos principales:**
+- Weld Intra (Intact Apps) ya describe un registro por soldadura que conecta planos, revisiones, procedimientos, soldadores, materiales, inspecciones, reparaciones/reensayos, mapas, archivos versionados y solicitudes/resultados END. Está en beta privada; precios anunciados para lanzamiento US$29/79/249 por mes según plan.
+- e-NDICC-ERP ofrece órdenes de inspección, reportes, fotografías, trazabilidad, libros de soldadura, dossiers y aplicación móvil offline. Publica precios en pesos colombianos (COP), no argentinos.
+- WeldCard también anuncia mapas, trazabilidad de materiales, informes END, no conformidades y auditoría.
+- Un buyer's guide de noviembre 2026 mapea otros productos NDT internacionales; no encontró una base robusta de reseñas independientes específicas para NDT.
+- Avisos recientes de Trace Group, Oilfield Production Services y Eramet confirman demanda laboral para revisar Data Books, ITP, certificados, informes END, trazabilidad, no conformidades y QA/QC. No prueban disposición a pagar por otro software.
+- El Instituto Argentino de Siderurgia delimita competencias: el dictamen técnico de END corresponde a personal calificado/certificado. Un software de control documental no debe aprobar ensayos ni soldaduras.
+
+**Interpretación:** el concepto amplio de trazabilidad de soldadura/END ya está cubierto por competidores directos. No se debe construir un clon ni iniciar MVP. Podría existir una fricción residual en captura de campo, intercambio proveedor END-contratista, revisión del cliente, cambios de plano o cierre, pero no se encontró evidencia suficiente.
+
+**Decisión:** una ronda adicional para buscar evidencia independiente de fricciones residuales y adopción local. Si no aparece un dolor repetido, costoso y no resuelto, abandonar esta hipótesis.
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas ni proveedores; no hay compradores argentinos confirmados, entrevistas, pilotos ni ventas. Los precios son publicados por vendedores, no prueba de ventas. Los avisos laborales prueban tareas, no presupuesto.
+
+**Documento:** [Decimoséptima ronda: competencia específica en soldadura y END](decimoseptima-ronda-competencia-soldadura-end-2026-11-29.md).
+
+
+## 2026-11-29 — Decimoctava ronda: portales END e intercambio de informes
+
+**Trabajo realizado:** revisión de portales de informes y trazabilidad publicados por laboratorios/proveedores argentinos de END y servicios industriales; análisis de pliego ENERFE y oferta laboral QA/QC para identificar consecuencias contractuales y tareas de consolidación.
+
+**Hallazgos principales:**
+- CAEFE Connect/NDT Suite organiza informes por cliente, proyecto y activo, con búsquedas, versiones, permisos, trazabilidad, vencimientos y métricas.
+- Pro Tools Solutions publica portal de clientes con informes firmados, estados e historial por pozo/yacimiento; también NFC para trazabilidad de herramientas.
+- Gamma END ofrece descarga de informes para clientes; SP Inspecciones ofrece verificación/descarga mediante QR y clave; Erloma publica seguimiento de órdenes y documentación. Waiki Service Ops ofrece trazabilidad, custodia, mediciones, informes, firma y portal de cliente sobre Odoo.
+- Por lo tanto, la idea de que los proveedores END argentinos carecen de portales o trazabilidad no es defendible como generalización.
+- El pliego ENERFE (Plan de Gasoductos para el Desarrollo, Santa Fe, 2024) requiere certificados de materiales, pruebas, inspecciones, END y mapas de soldadura para respaldar certificaciones. No certifica trabajos hasta recibir toda la documentación; prevé pago dentro de 60 días corridos desde la aprobación completa. Es evidencia de consecuencia contractual en ese proyecto, no frecuencia sectorial de demoras.
+- Una oferta reciente de revisión QA/QC para Bahía Blanca requiere consolidar observaciones, respuestas, matrices de faltantes, certificados, protocolos y Data Books, usando Excel/Word/PDF/EDMS.
+- Un trabajo académico INTI/UNSAM de 2019 describe el proceso comercial y documental de una pequeña empresa END, pero es histórico y de un solo caso.
+
+**Hipótesis residual:** preauditoría multi-proveedor de entregables de calidad desde el lado del contratista: consolidar archivos provenientes de varios laboratorios/inspectores, relacionarlos con activos/juntas/lotes/paquetes y cotejarlos contra el índice contractual. La existencia de portales individuales no demuestra que el contratista tenga una vista unificada; tampoco demuestra que la necesite o pague por ella.
+
+**Decisión:** ITERAR una última ronda específica para comprobar frecuencia, costo y limitaciones de las herramientas actuales en el flujo multi-proveedor. Si no aparece evidencia independiente, abandonar la línea industrial documental y reasignar la investigación.
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas ni se verificaron ventas/adopción de los portales. Los claims son autodeclarados. El pliego ENERFE es un caso contractual particular; no se generaliza a toda la industria. Sin entrevistas, pilotos ni pagos.
+
+**Documento:** [Decimoctava ronda: portales END e intercambio de informes](decimoctava-ronda-portales-end-intercambio-informes-cierre-documental-2026-11-29.md).
+
+
+## 2026-11-29 — Decimonovena ronda: comprobar el flujo multi-proveedor END
+
+**Trabajo realizado:** revisión de pliegos de GNEA, ENERFE/Litoral Gas y ECOGAS; casos públicos de END en obras argentinas; capacidades de laboratorios y prestadores.
+
+**Hallazgos principales:**
+- Los pliegos confirman que los contratistas deben entregar informes END, certificados, mapas de soldadura y otros registros, y que la inspección revisa documentación emitida por proveedores.
+- El pliego ENERFE/Litoral Gas 2025 establece que el contratista contrate equipos radiográficos y operadores, y entregue permisos, certificaciones, informes y placas clasificadas.
+- El caso del Gasoducto Néstor Kirchner identifica a ENOD como responsable de END y registra 45.378 soldaduras radiografiadas por sus operarios. Esto muestra que una obra de gran escala puede concentrar el trabajo en un proveedor.
+- Se identificaron capacidades propias en proveedores como INFA y servicios técnicos del INTI; existe un ecosistema de prestadores, pero no prueba que varios intervengan en cada obra.
+- No se encontró evidencia independiente de que contratistas argentinos concilien rutinariamente informes de varios laboratorios/portales, de costos atribuibles a esa tarea, de rechazos por fragmentación ni de disposición a pagar por un agregador.
+
+**Decisión:** NO-GO provisional para construir un agregador/preauditor multi-proveedor END. La línea industrial documental queda en pausa/candidata a descarte. La obligación documental es real, pero la oportunidad de software no está demostrada.
+
+**Próximo paso:** dejar de profundizar esta microhipótesis y volver a comparar sectores con señales más directas de dolor y compradores. No programar, automatizar ni contactar empresas sin autorización explícita.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. La ausencia de testimonios públicos no demuestra inexistencia del problema, pero sí insuficiencia de evidencia para invertir en un MVP.
+
+**Documento:** [Decimonovena ronda: evidencia del flujo multi-proveedor END](decimonovena-ronda-multiproveedor-end-y-validacion-del-dolor-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima ronda: comparación de limpieza, estudios contables y consorcios
+
+**Trabajo realizado:** comparación de señales de dolor, compradores y competencia en tres sectores argentinos; revisión de auditorías públicas de servicios de limpieza, lanzamiento de automatización contable de ONVIO y evidencia de quejas/competencia en consorcios.
+
+**Hallazgos principales:**
+- Auditoría del Instituto Nacional del Agua (INA) 4/2024: no había un sistema estandarizado entre sedes para controlar asistencia, prestación, cumplimiento normativo y registro de operarios; recomendó registro sistematizado y controles diarios homogéneos.
+- Auditoría AFIP CGR 13/2024: encontró criterios disímiles para controlar la ejecución de servicios de limpieza; 27,82% de pagos del ejercicio auditado se efectuó bajo Legítimo Abono; recomendó metodología uniforme para conformidad.
+- Auditoría AFIP CGR 25/2020: documentó deficiencias de asistencia y registros incompletos/inconsistentes; el control de limpieza es crítico por su componente intensivo en recursos humanos.
+- Limpieza presenta una brecha potencial en la conformidad contractual por sede/turno, pero las auditorías son del lado del cliente público. No prueban que prestadores privados pagarían por software. CleanOps, Liberes oClock, CleanTime, GEO y Pulsar ya compiten en operación/supervisión.
+- ONVIO lanzó en febrero de 2026 procesos automáticos multiempresa para estudios contables; Thomson Reuters comunicó cerca de 20.000 usuarios en Argentina. Es señal de demanda por productividad, pero también de un incumbente fuerte y de competidores locales.
+- Consorcios muestra quejas por transparencia/rendición y comunicación, pero hay al menos 13 sistemas argentinos y el usuario afectado no siempre es el comprador.
+
+**Decisión:** limpieza tercerizada queda como candidata para una última ronda de investigación secundaria. Estudios contables y consorcios no se priorizan. La pregunta de salida es si empresas privadas medianas de limpieza sufren costos/penalizaciones/horas administrativas por demostrar cobertura y conformidad frente a clientes corporativos, y si las herramientas actuales dejan una brecha concreta.
+
+**Limitaciones:** investigación secundaria. Las auditorías públicas no se extrapolan automáticamente al sector privado; las afirmaciones de proveedores no son resultados independientes; no hubo entrevistas, pilotos ni pagos. No se estimó TAM ni facturación.
+
+**Documento:** [Vigésima ronda: comparación de limpieza, estudios contables y consorcios](vigesima-ronda-comparacion-limpieza-contable-consorcios-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima segunda ronda: RMA, garantías y devoluciones B2B
+
+**Trabajo realizado:** revisión de procesos RMA publicados por mayoristas/importadores argentinos, ofertas laborales de posventa, normativa de garantía y competencia especializada.
+
+**Hallazgos principales:**
+- Mayoristas como ELIT, Ashir Tech y Solution Box publican circuitos RMA con formularios, datos de cliente/factura/serie, autorización previa, diagnóstico y eventual reemplazo o nota de crédito.
+- New CIC, Integrados Argentinos, VT Argentina y otros publican pasos, plazos y condiciones de recepción/inspección. Esto confirma que el proceso es real y estructurado, no que sea insatisfactorio.
+- Avisos de OMODA & JAECOO, un autopartista de Río Cuarto, una importadora de electrónica y CORESA describen trabajo dedicado a garantías, reclamos, devoluciones, coordinación con fabricantes, indicadores y conciliaciones.
+- La Ley 24.240 establece responsabilidad solidaria de productores, importadores, distribuidores y vendedores respecto de la garantía legal; esto crea obligaciones, pero no valida demanda por software adicional.
+- Competencia directa importante: Ciberbrain (especialista histórico en postventa y red de servicios), RODAS (redes de concesionarios/talleres/importadores), Flexxus (RMA y reparaciones integrados a ERP), DARPA ERP (RMA clientes/proveedores) y SIVEC (concesionarias/garantías).
+- También existen portales propios, ERP, planillas, correo y sistemas de taller como sustitutos.
+- No se encontró evidencia independiente de pérdidas cuantificadas, casos RMA extraviados, rechazos por documentación, capital inmovilizado atribuible a sistemas deficientes, fragmentación multi-marca no resuelta ni intención de compra de una herramienta nueva.
+
+**Decisión:** NO-GO provisional para un SaaS genérico de RMA/garantías/devoluciones B2B. El proceso tiene complejidad y compradores identificables, pero la competencia cubre gran parte del flujo y no apareció una brecha diferenciada con evidencia suficiente.
+
+**Próximo paso:** abandonar por ahora la vertical RMA genérica y comparar otra familia de problemas B2B con evidencia más directa de pérdida económica, recurrencia y comprador con presupuesto. MVP continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Las webs de proveedores prueban oferta publicada, no adopción o satisfacción. Los avisos prueban tareas/puestos, no presupuesto de software. No se estimó TAM ni MRR.
+
+**Documento:** [Vigésima segunda ronda: RMA, garantías y devoluciones B2B](vigesimosegunda-ronda-rma-garantias-devoluciones-b2b-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B
+
+**Trabajo realizado:** revisión de avisos laborales argentinos, un caso académico cualitativo de una distribuidora, instrucciones de imputación de pagos y oferta de ERP para mayoristas/distribuidoras.
+
+**Hallazgos principales:**
+- Avisos de Humanset para una distribuidora, Bunge y ManpowerGroup describen conciliación de cuentas corrientes, aplicación de cobranzas, órdenes de pago, retenciones, descuentos por faltantes/roturas/devoluciones, diferencias de precio y coordinación con ventas/facturación.
+- Un trabajo académico de UFLO incluye una entrevista a una distribuidora que recibe planillas Excel diarias de vendedores junto con efectivo/cheques, verifica los montos y luego imputa pagos en su sistema; menciona pagos parciales. Es un caso puntual, no una muestra representativa.
+- Instrucciones de cuenta corriente publicadas por Iturria piden detallar facturas canceladas, descuentos, devoluciones y pagos a cuenta para que ambas partes concilien con la misma imputación.
+- Sistema VS, Manager2, Jazz Gestión, Paikan, Yavu ERP, ALAMO y CONTABILIS publican funciones de cuentas corrientes, cobranzas, imputación, conciliación y/o circuitos integrados para distribuidoras y mayoristas.
+- El microproblema potencial restante serían las excepciones complejas originadas por la contraparte: retenciones, descuentos, devoluciones, pagos parciales, transferencias de terceros y órdenes de pago incompletas. El aviso de Manpower confirma tareas relacionadas, pero no su coste, volumen ni insatisfacción con el ERP.
+
+**Decisión:** NO-GO provisional para un SaaS genérico de conciliación de cuentas corrientes/cobranzas B2B. El trabajo existe, pero la oferta local cubre el flujo básico y no se demostró una brecha defendible, daño económico cuantificado ni voluntad de pago por una capa adicional.
+
+**Próximo paso:** cambiar de familia de problemas y buscar procesos con consecuencias económicas observables, comprador claro y menor cobertura por incumbentes. No programar ni iniciar MVP.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, acceso a datos privados, clientes ni pagos. Avisos laborales prueban tareas, no presupuesto ni insatisfacción. Páginas comerciales prueban oferta publicada, no adopción o satisfacción. No se estimó TAM ni MRR.
+
+**Documento:** [Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B](vigesimotercera-ronda-conciliacion-cuentas-corrientes-cobranzas-b2b-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima cuarta ronda: control de liquidaciones, pesajes y mermas de granos
+
+**Trabajo realizado:** revisión de guías de control para productores, normativa y estándares de calidad de granos, oferta de auditoría independiente de liquidaciones y competencia de software vertical para acopios.
+
+**Hallazgos principales:**
+- La Sociedad Rural de Rosario recomienda controlar pesajes de destino, calidad por camión, acondicionamiento, mermas, fletes, precio y liquidación final; enumera diferencias entre balanzas y pérdidas de transporte, calidad y acondicionamiento.
+- Una nota de El Economista plantea que las diferencias entre precio vendido, liquidado y cobrado pueden pasar inadvertidas durante la cosecha y recomienda revisar kilos, humedad, mermas, fletes, comisiones, almacenaje y gastos.
+- Las normas de la Cámara Arbitral de Cereales/BCR y la Resolución 1075/1994 establecen tolerancias, bonificaciones, rebajas, fórmulas y métodos de muestreo específicos por cultivo. El control requiere aplicar la norma y el contrato correcto, no una regla universal.
+- SRI ofrece públicamente auditar LPG/1116A, cartas de porte, contratos, certificados de calidad y depósito para detectar mermas, diferencias de peso, fletes y comisiones; cobra un porcentaje sólo sobre dinero recuperado. Es señal de oferta comercial directa, pero no se verificaron clientes, recuperos ni resultados independientes.
+- Agrolify, Mantis, Physis, America GIS/AGIS, X-AGRO, Arballon+ y Nodo Granos publican soluciones verticales que cubren partes amplias o el circuito completo de acopio: balanza, calidad, mermas, contratos, certificaciones, liquidaciones, cuentas corrientes y portales.
+- La normativa de ARCA estructura las certificaciones y liquidaciones oficiales, pero no demuestra demanda por una capa adicional.
+
+**Decisión:** NO-GO para crear otro ERP de acopios o sistema genérico de liquidaciones. Mantener como hipótesis una herramienta independiente de auditoría preventiva para productores, sin autorizar desarrollo. La oportunidad es más concreta que otras investigadas, pero ya existe al menos un servicio especializado (SRI) y no hay evidencia independiente de frecuencia, recuperos, adopción ni disposición a pagar por software.
+
+**Próximo paso:** investigar la oferta de auditoría independiente: SRI y posibles competidores/asesores; buscar casos verificables, metodología, resultados y si la revisión se puede estandarizar con documentos y reglas o requiere criterio experto caso por caso. No contactar a nadie ni iniciar MVP sin autorización.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Guías y normas prueban relevancia de controles, no frecuencia estadística de errores. Webs comerciales prueban oferta publicada, no resultados independientes. No se estimó TAM, MRR ni montos recuperables.
+
+**Documento:** [Vigésima cuarta ronda: control de liquidaciones, pesajes y mermas de granos](vigesimocuarta-ronda-control-liquidaciones-pesajes-mermas-granos-argentina-2026-11-29.md).
+
+## 2026-11-29 — Vigésima quinta ronda: auditoría independiente de liquidaciones de granos, competencia y validación
+
+**Trabajo realizado:** revisión de la oferta pública de SRI, servicios profesionales de AZ Group y Globaltecnos, capacitación de Lazos Comerciales/Agroeducación, herramientas técnicas de cámaras arbitrales, fuentes sectoriales sobre controles del productor y documentación oficial de ARCA.
+
+**Hallazgos principales:**
+- SRI publica auditoría de LPG/1116A, cartas de porte, contratos, certificados de calidad y depósito; declara un modelo success-fee sobre recuperos y ofrece auditar gratis cinco liquidaciones.
+- La web principal de SRI anuncia más de 10.000 camiones auditados y USD 5,40 de recupero por tonelada. Son afirmaciones propias: no se encontraron casos independientes, clientes identificables, período/metodología de cálculo, tasa de éxito ni resultados verificables. Tampoco se pudo verificar equipo, CUIT, referencias o disponibilidad real de la app anunciada.
+- AZ Group lista expresamente auditoría de liquidaciones de granos dentro de Administración y Finanzas y dicta talleres de control.
+- Globaltecnos ofrece auditoría de liquidaciones de granos y carne, además de auditorías de cultivos, compras/ventas y procesos administrativos.
+- Lazos Comerciales y Agroeducación comercializan capacitación sobre liquidaciones parciales/finales, deducciones, retenciones, cobranzas y cierres de campaña. No se confirmó que vendan auditorías individuales.
+- BCR/Cámara Arbitral y Bolsa de Cereales de Córdoba ofrecen calculadoras de liquidación y mermas. Las normas oficiales definen tolerancias por cultivo. Una calculadora aislada no sería una diferenciación defendible.
+- La Sociedad Rural de Rosario y publicaciones sectoriales describen controles necesarios sobre kilos, calidad, mermas, fletes, comisiones y cobros. Esto respalda relevancia del control, pero no demuestra frecuencia estadística de errores ni compra de auditorías.
+- Una primera parte del flujo puede estructurarse mediante conciliación documental y reglas; las excepciones contractuales, calidad controvertida y reclamos requieren interpretación experta. No se probó homogeneidad documental suficiente para automatizar el circuito.
+- ARCA permite al productor visualizar certificaciones primarias mediante el servicio fiscal; los web services exigen autenticación y CUIT habilitados. No debe asumirse acceso automático de terceros a documentos de un productor. Una prueba manual necesitaría archivos entregados voluntariamente y autorización.
+
+**Decisión:** NO-GO para desarrollar un SaaS de auditoría de liquidaciones ahora. Mantener en observación una prestación profesional asistida por herramientas, pero tampoco considerarla negocio validado. La competencia de SRI, AZ Group y Globaltecnos muestra que el control ya se ofrece como servicio; no se probó una brecha comercial, recurrencia ni voluntad de pago por software adicional.
+
+**Próximo paso:** cambiar de familia de problemas y buscar oportunidades con señales más directas de compradores, pérdidas económicas observables y menor cobertura competitiva. No programar, automatizar ni contactar empresas sin autorización explícita.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Las cifras de SRI son claims propios; las páginas de proveedores prueban oferta publicada, no desempeño. Cursos prueban que el conocimiento se comercializa, no que exista demanda por auditoría externa. No se estimó TAM, MRR, ahorro ni recuperos.
+
+**Documento:** [Vigésima quinta ronda: auditoría independiente de liquidaciones, competencia y validación](vigesimoquinta-ronda-auditoria-liquidaciones-granos-competencia-validacion-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima sexta ronda: gestión de turnos, patios y esperas de camiones
+
+**Trabajo realizado:** revisión de normativa STOP, fuentes oficiales y sectoriales sobre demoras, casos portuarios y de centros de distribución, soluciones YMS/Dock Scheduling argentinas y testimonios comerciales publicados.
+
+**Hallazgos principales:**
+- La Resolución 25-E/2017 reconoce que la asignación de cupos portuarios era difícil de controlar y generaba conflictos y demoras; considera improductivo el tiempo de espera de los camiones y su impacto en costos y ganancias.
+- Argentina.gob.ar informa que, antes de STOP, entre 15% y 20% de los camiones arribaban sin turno y podían esperar hasta tres días; la implementación redujo tiempos de espera en terminales. Esto confirma el dolor portuario y también que una intervención sistémica ya existe.
+- CFI, CATAC, CDA, CEDOL y un trabajo académico de UTDT aportan evidencia sobre inmovilización, costos de oportunidad, inasistencias, demoras y tiempos de descarga. Los casos no deben extrapolarse a todas las instalaciones ni prueban cuánto pagaría una empresa por software.
+- EasyDocking publica Dock Scheduling, YMS, check-in, QR, asignación de muelles, WhatsApp/SMS, documentación, métricas, multipredio e integraciones; además presenta un caso de Arglog SAS.
+- MMCALL publica gestión de playas con etapas, pagers, reportes de espera y tiempos de operación. Silcar ofrece YMS integrado con WMS y POD. AGD mantiene una aplicación propia para turnos de camiones. STOP cubre parte del ámbito agroportuario.
+- Se exploraron posibles brechas de conciliación de estadías, interoperabilidad, inasistencias, documentación previa y benchmarking. No se encontró evidencia independiente suficiente de que esas brechas sean frecuentes, costosas y no resueltas por los proveedores existentes.
+
+**Decisión:** NO-GO provisional para un SaaS genérico de turnos, dock scheduling o YMS. El problema es real, pero la competencia local cubre el flujo principal y no se identificó una brecha defendible ni disposición a pagar por una capa adicional.
+
+**Próximo paso:** cambiar de familia de problemas. Buscar sectores no explorados con pérdidas económicas verificables, comprador privado identificable y una brecha competitiva concreta. No desarrollar ni contactar empresas.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Los testimonios y claims de proveedores no son auditorías independientes. No se estimó TAM, MRR ni ROI.
+
+**Documento:** [Vigésima sexta ronda: gestión de turnos, patios y esperas de camiones](vigesimosexta-ronda-gestion-turnos-patios-espera-camiones-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales
+
+**Trabajo realizado:** revisión de la Resolución 60/2026 y 181/2026 de PBA, páginas e instructivos oficiales, sistemas públicos de manifiestos, oferta de consultoras ambientales, plataformas de reciclaje industrial y guía nacional de simbiosis industrial.
+
+**Hallazgos principales:**
+- La Resolución 60/2026 creó el régimen de Residuos Industriales No Especiales (RINE) en PBA, vigente desde el 15/07/2026. Alcanza a establecimientos industriales bonaerenses que generan residuos no incluidos en regímenes especiales, patogénicos o urbanos.
+- El régimen requiere inscripción de generadores, declaraciones juradas y acreditación de gestión mediante certificados de tratamiento, valorización o disposición final. La Resolución 181/2026 complementa el régimen para residuos espejo y uso de RINE como insumo de otro proceso.
+- PBA publica registros, instructivos y sistemas digitales; el régimen articula información con el Legajo Único Electrónico. SIMEL y el catálogo de software público muestran que manifiestos y trazabilidad ya tienen infraestructura estatal en otros regímenes.
+- HIDECA y EQS Solutions comercializan servicios específicos de RINE que incluyen clasificación, inscripción, DDJJ, control de operadores, manifiestos, certificados y seguimiento. Consa ofrece gestión de inscripción/renovación de residuos industriales no especiales; Econsult ofrece asesoramiento ambiental y boletín normativo.
+- La gestión por tonelada, la clasificación incorrecta y la valorización pueden tener impacto económico, pero no se hallaron estudios independientes que cuantifiquen pérdidas, errores, ahorros o disposición a pagar por software.
+- La valorización/simbiosis industrial puede reducir costos cuando hay suficiente volumen y valor y la logística es viable; la guía nacional advierte barreras legales, técnicas, culturales y de confianza.
+- Scrapy Industrial y MetalHub ya ofrecen plataformas de compraventa de materiales reciclables; Reaquila opera en gestión amplia de residuos y economía circular. No se identificó espacio para otro marketplace genérico.
+
+**Decisión:** NO-GO provisional para un SaaS genérico RINE/trazabilidad o marketplace de residuos. La nueva obligación crea trabajo, pero el Estado ofrece sistemas y las consultoras ya comercializan servicios. Mantener como hipótesis no validada un gestor multi-planta o para consultoras, solo si se demuestra que hay fragmentación real que los sistemas oficiales no resuelven.
+
+**Próximo paso:** cambiar de sector en la siguiente ronda, salvo que aparezca evidencia nueva de dolor multi-planta. Buscar pérdidas económicas verificables, comprador privado y brecha competitiva concreta.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. No se estimó TAM, MRR, ahorro ni ROI.
+
+**Documento:** [Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales](vigesimoseptima-ronda-rine-cumplimiento-y-valorizacion-residuos-industriales-argentina-2026-11-29.md).
+
+## 2026-11-29 — Vigésima octava ronda: control de compras y discrepancias entre pedido, recepción y factura
+
+**Trabajo realizado:** revisión de avisos laborales argentinos de Compras y Cuentas a Pagar, normativa ARCA sobre remitos y recepción, casos comerciales de conciliación de facturas y oferta de ERP/AP automation local.
+
+**Hallazgos principales:**
+- Avisos de Grupo Emepa, Farmacias Central Oeste, Sebigus SRL, una empresa industrial de Jáuregui/Luján y Manage Resources describen tareas de órdenes de compra, cotizaciones, control de facturas y remitos, conciliación de proveedores, diferencias y reclamos. Esto confirma trabajo humano en el proceso, no que sea ineficiente ni que exista presupuesto para software adicional.
+- La RG 1415 actualizada de ARCA, modificada por RG 5678/2025, establece documentación del traslado/entrega y contempla la conformidad de recepción para remitos digitales. Es contexto normativo, no prueba de demanda por una solución independiente.
+- FOMO Labs publica un caso de una planta alimenticia con 120 personas y 1.800 facturas mensuales: afirma haber detectado 94 facturas con diferencias por $11,8 millones en un mes, incluyendo diferencias de precio/cantidad y duplicados. Es un caso del propio proveedor, sin verificación independiente del cliente, datos o recuperos; no se extrapola.
+- Flexxus, Tango, Abacus y Corvus publican circuitos de compras, órdenes, recepción, factura y proveedores, incluyendo cotejo de tres vías en varios casos.
+- Opei, FEX/Penta & Uno, SMARTFACTU y Anexa ofrecen automatización documental, lectura de facturas y/o conciliación contra órdenes y remitos. La capa de excepciones también tiene competencia especializada.
+- Mercado Libre publica un flujo propio para comparar oferta, orden y factura y bloquear el pago cuando hay diferencias, señal de que ciertos ecosistemas verticales ya resuelven el problema dentro de su plataforma.
+- No se halló evidencia independiente de una brecha persistente entre ERP y documentos externos, frecuencia de discrepancias en un segmento concreto, pérdidas típicas, recuperación real ni voluntad de pago por una capa adicional.
+
+**Decisión:** NO-GO para un SaaS genérico de compras, órdenes de compra, proveedores o conciliación de tres vías. Mantener sin aprobar la hipótesis de una auditoría transversal de excepciones para empresas medianas con múltiples sistemas/depósitos y alto volumen documental; la competencia existente ya ofrece funciones muy cercanas.
+
+**Próximo paso:** cambiar nuevamente de familia de problemas en la ronda 29. No programar, automatizar ni contactar empresas. Solo reabrir compras si aparece evidencia independiente de una brecha que los ERPs y proveedores de AP automation no cubren.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Los avisos laborales prueban tareas, no ineficiencia o presupuesto. Los casos de proveedores son claims comerciales, no auditorías independientes. No se estimó TAM, MRR, ROI, ahorro ni recuperos.
+
+**Documento:** [Vigésima octava ronda: control de compras y discrepancias entre pedido, recepción y factura](vigesimoctava-ronda-control-compras-discrepancias-facturas-proveedores-argentina-2026-11-29.md).
+
+## 2026-11-29 — Vigésima novena ronda: auditoría de gasto en telecomunicaciones, cloud y SaaS
+
+**Trabajo realizado:** revisión de avisos laborales argentinos de telecomunicaciones y FinOps, trámites ENACOM por errores de facturación, proveedores TEM (Nexserver y Aforar), proveedores de SAM/licenciamiento y oferta FinOps/cloud (Cloudbeach).
+
+**Hallazgos principales:**
+- Avisos de Qservices, SONDA y Link Solution describen administración de enlaces, líneas móviles, facturas de más de diez carriers, contratos, inventarios, consumos, facturación y gastos IT. Avisos de Manpower, Prex y Urbetrack describen roles FinOps para AWS/Azure/GCP, presupuestos, forecast, etiquetado, control de consumo y optimización cloud.
+- ENACOM mantiene trámites por cargos mal facturados en telefonía fija y móvil, pero son procedimientos generales y no cuantifican errores o pérdidas en flotas corporativas.
+- Nexserver ofrece auditoría inicial sin costo si no encuentra desvíos y servicio gestionado mensual: recolección de facturas, validación contra contratos/inventario, reclamos a carriers, seguimiento de altas/bajas, inventario, centros de costo y reportes. Publica 25 años de actividad y casos/recuperos, pero son cifras y claims del propio proveedor, no verificados independientemente.
+- Aforar ofrece TEM gestionado regional, con facturas, contratos, inventario, optimización y equipo dedicado; declara más de 60 empresas LATAM y 23 años de operación. También incluye licencias SaaS/Microsoft/cloud. Sus métricas de desperdicio y clientes son claims propios.
+- Cloudbeach ofrece FinOps y Horizon para cloud, SaaS e IA/Shadow AI; declara más de 150 clientes activos y 28% de ahorro promedio cloud, cifras no auditadas independientemente.
+- Consultores en IT publica servicios SAM, auditoría de software legal, inventario, metering y optimización cloud; Software.com.ar ofrece consultoría de licenciamiento.
+- La competencia cubre tanto software como servicio gestionado y ejecución de reclamos. No se encontró evidencia de un segmento argentino desatendido ni de disposición a pagar por una herramienta adicional.
+
+**Decisión:** NO-GO para SaaS genérico TEM, auditoría de facturas, inventario de líneas, gestión de licencias SaaS, dashboard FinOps o control genérico de Shadow AI. Mantener solo como hipótesis no aprobada un nicho vertical concreto si aparece evidencia independiente de que los proveedores existentes no lo atienden.
+
+**Próximo paso:** cambiar nuevamente de familia de problemas en ronda 30. Buscar un servicio profesional recurrente, obligación costosa o pérdida económica verificable con comprador identificable y menor cobertura de proveedores.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a facturas privadas. Los porcentajes de ahorro, cantidad de clientes, años de operación y montos recuperados son claims comerciales. Los avisos laborales prueban tareas, no pérdidas o intención de compra. No se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [Vigésima novena ronda: auditoría de gasto en telecomunicaciones, cloud y SaaS](vigesimonovena-ronda-auditoria-gasto-telecom-cloud-saas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico
+
+**Trabajo realizado:** comparación de ascensores/elevadores, extintores e instalaciones fijas contra incendio, y calderas/aparatos sometidos a presión. Revisión de normativa oficial, sistemas digitales públicos, licitaciones y oferta privada de software/servicios.
+
+**Hallazgos principales:**
+- CABA integra elevadores, instalaciones fijas contra incendio y artefactos térmicos en un sistema oficial de conservación edilicia. Los libros digitales, informes de profesionales, asignación de empresas y registros de visitas ya forman parte del circuito oficial.
+- Ascensores: las conservadoras tienen permiso anual y deben mantener los libros digitales al día. Elevar App y Ascento ofrecen software vertical con agenda, equipos, técnicos, remitos, QR, informes y facturación. Ascento publica planes desde ARS 69.000/mes en la consulta realizada; precio comercial sujeto a cambios.
+- Extintores: CABA fija vigencia anual de recarga y control conjunto. Se encontraron licitaciones públicas concretas de 2025/2026. SIGEX y GEMA ofrecen software especializado; Isomat y otros prestadores declaran sistemas propios para vencimientos y trazabilidad.
+- Calderas/ASP: INTI reconoce la necesidad de inspección y certificación, pero el marco es provincial. PBA tiene Resolución 231/96 y sistema digital de declaraciones juradas. IAS y prestadores privados publican inspección, ensayos y renovación de habilitación.
+- La evidencia demuestra obligaciones, oferta de servicios y competencia. No demuestra pérdidas independientes por vencimientos omitidos, errores administrativos, retrasos ni insatisfacción con los sistemas actuales.
+
+**Decisión:** NO-GO para un SaaS horizontal de inspecciones periódicas y NO-GO para un producto genérico en cada una de las tres familias. CABA ya tiene sistema oficial; ascensores y extintores tienen software privado vertical; ASP tiene sistemas provinciales y prestadores especializados. No se identificó brecha defendible ni disposición a pagar no cubierta.
+
+**Próximo paso:** ronda 31 debe cambiar de dominio. Buscar pérdidas económicas observables en fuentes independientes, comprador privado identificable y menor cobertura competitiva. No reabrir inspección/mantenimiento genérico sin evidencia nueva.
+
+**Limitaciones:** investigación secundaria. No hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Licitaciones prueban contratación pública, no demanda privada general. Precios, clientes y beneficios publicados por proveedores son claims comerciales. No se estimó TAM, MRR, ahorro ni ROI.
+
+**Documento:** [Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico](trigesima-ronda-inspecciones-certificaciones-mantenimiento-periodico-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima segunda ronda: calidad de datos maestros y catálogos
+
+**Trabajo realizado:** revisión de DATA.COD/GDSN de GS1 Argentina, documentación de E-Way, preguntas frecuentes GS1/ARCA, avisos laborales argentinos de administración de maestros SAP, requisitos de facturación de Mercado Libre, documentación de errores de catálogo y estudio FMG 2026.
+
+**Hallazgos principales:**
+- GS1 DATA.COD informa más de 700 empresas y 150.000 productos, con publicación centralizada, privacidad, datos logísticos/comerciales y sincronización entre suscriptores. Es competencia directa para un catálogo B2B genérico.
+- GS1 documenta tareas de actualización masiva de productos y validación de atributos como descripción, marca, contenido neto y unidad de medida.
+- Material histórico de GS1 reportó desalineaciones importantes entre bases de cadenas y catálogo, pero es antiguo y no debe tratarse como tasa vigente.
+- Avisos de Biogénesis Bagó, MSP Consultora y Yuhmak describen roles reales de datos maestros, limpieza de duplicados, GTIN, unidades, fichas técnicas, completitud y validación para ERP/WMS/TMS. Prueban trabajo especializado, no disposición a pagar por software adicional.
+- Mercado Libre exige coincidencia entre factura, orden y oferta, con GTIN y unidades/precios consistentes; las diferencias pueden demorar pagos. Esto es evidencia de reglas de un canal, no de una brecha de mercado independiente.
+- El estudio FMG 2026 midió 355.403 observaciones y registró 7,22% de faltantes. No atribuye ese resultado a errores de catálogo; no debe usarse como TAM ni como prueba de pérdidas por datos maestros.
+- ERP/WMS, PIM/MDM, portales de marketplaces y procedimientos Excel constituyen sustitutos adicionales.
+
+**Decisión:** NO-GO para SaaS genérico de calidad de datos maestros, catálogo B2B, sincronización SKU/GTIN o PIM liviano. GS1 DATA.COD/GDSN ya cubre el intercambio central de datos de productos en retail; ERP/WMS y PIM/MDM cubren gobierno y gestión interna. No se encontró un segmento desatendido, pérdidas atribuibles con precisión ni disposición a pagar.
+
+**Hipótesis residual:** saneamiento de catálogos para un distribuidor multicanal concreto que no pueda resolver el problema con su ERP/PIM ni DATA.COD. No aprobada; reabrir solo con casos verificables de errores recurrentes, impacto económico y herramientas insuficientes.
+
+**Próximo paso:** cambiar de familia de problemas y sector. Priorizar evidencia independiente de pérdidas económicas, comprador privado identificable y menor cobertura competitiva. Desarrollo continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Claims de GS1 son del proveedor; avisos prueban tareas, no intención de compra; datos FMG miden faltantes, no errores de catálogo. No se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [Trigésima segunda ronda: calidad de datos maestros y catálogos](trigesimosegunda-ronda-calidad-datos-maestros-catalogos-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima tercera ronda: débitos, rechazos y recupero de prestaciones médicas
+
+**Trabajo realizado:** revisión de Fundación Favaloro, AMR Gestión, procedimiento de débitos del Hospital de la Baxada, normativa SSS 1743/2024 y mecanismos de integración; revisión de NexiaSalud, Nexa, Geclisa, RP Sistemas, SIDIS, Data.Salud, Logimed, Medical Care SaaS y comparativas de HIS/ERP.
+
+**Hallazgos principales:**
+- Fundación Favaloro publicó en 2020 que los débitos podían representar entre 5% y 10% de la facturación de un prestador. Dato histórico, no extrapolable a 2026 ni a todos los prestadores.
+- AMR Gestión documenta un circuito de facturación, cobranza, análisis de débitos, reclamos, corrección documental y refacturación.
+- El Hospital de la Baxada tiene un procedimiento formal que involucra auditoría médica, comparación con convenios e historia clínica y reclamo ante la obra social cuando un débito es erróneo.
+- La normativa SSS exige trazabilidad de beneficiario, prestación, facturación y documentación; el importe reconocido descuenta débitos. La SSS informó en noviembre de 2026 un plazo máximo de 20 días corridos para que las obras sociales paguen luego de recibir los fondos del mecanismo de integración.
+- La presión financiera general de clínicas y sanatorios está documentada en prensa, pero no se atribuye automáticamente a débitos ni a fallas de software.
+- Competencia directa: NexiaSalud HisMe/CoreMe conecta prestadores y financiadores y ofrece autorizaciones, facturación auditable, auditoría y liquidación; Nexa incluye cuenta corriente con débitos y refacturación; Geclisa, RP Sistemas, SIDIS, Data.Salud y otros sistemas incluyen funcionalidades cercanas. AMR Gestión también demuestra oferta de servicio administrativo.
+
+**Decisión:** NO-GO para SaaS genérico de gestión de débitos, refacturación, conciliación de prestaciones y recupero de obras sociales/prepagas. El problema es real y potencialmente material, pero ya hay cobertura vertical relevante y no se encontró un hueco concreto ni disposición a pagar demostrada.
+
+**Hipótesis residual:** auditoría independiente de débitos complejos que exigen revisar convenio, autorización, historia clínica y liquidación. No aprobada; no hay casos públicos verificables de recupero, recurrencia o pago por un servicio nuevo.
+
+**Próximo paso:** cambiar de sector y familia de problemas; priorizar pérdidas económicas medidas por fuentes independientes, comprador privado identificable y competencia menos directa. Desarrollo continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a datos privados. El 5–10% de Favaloro es de 2020. Funcionalidades de competidores se tomaron de sus páginas comerciales. No se estimó TAM, MRR, ROI, ahorro ni recupero.
+
+**Documento:** [Trigésima tercera ronda: débitos, rechazos y recupero de prestaciones médicas](trigesimotercera-ronda-debitos-rechazos-recupero-prestaciones-medicas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima cuarta ronda: siniestros y recupero de pérdidas empresariales
+
+**Trabajo realizado:** revisión de la Ley de Seguros, normativa de transporte, instrucciones documentales de aseguradoras, avisos laborales de siniestros y oferta de plataformas/servicios para empresas, brokers y aseguradoras.
+
+**Hallazgos principales:**
+- Los siniestros de transporte requieren acciones documentales urgentes: observaciones al recibir la carga, preservación de evidencia, inspecciones y reclamos a transportistas/aseguradoras dentro de plazos específicos. La Ley 17.418, la Ley 24.653, el Código Civil y Comercial y las instrucciones publicadas por aseguradoras describen el marco. Esto prueba complejidad y plazos, no pérdidas agregadas ni demanda de software.
+- Avisos de National Brokers, Aon y Evolución Seguros describen tareas profesionales de análisis, control documental, reclamos, liquidaciones, pagos y recuperos. Prueban que existe trabajo especializado, no una brecha comercial independiente.
+- InsurHub Empresas ofrece una plataforma argentina que centraliza pólizas, activos, coberturas, vencimientos, documentos, predenuncias y seguimiento de siniestros, incluso con múltiples brokers y aseguradoras. Es un competidor directo para el concepto de software corporativo.
+- ARM ofrece gestión técnica de reclamos y recuperos logísticos para exportadores, importadores, freight forwarders, aseguradoras y brokers. Publica USD 110 millones reclamados y 8.000 casos; son cifras del propio proveedor, no verificadas independientemente.
+- Claims Argentina combina gestión de siniestros, cuantificación de daños, flotas, peritos, repuestos y seguimiento de reparaciones. Grant ofrece plataforma y gestión tercerizada para aseguradoras, con legajos, trazabilidad, auditoría y métricas; sus cifras de volumen también son claims propios.
+- AdminSE, Abs​​anet y SiniestrosPro cubren partes de la gestión de cartera/siniestros para brokers y productores; estudios jurídicos y liquidadores son sustitutos para casos complejos.
+- No se encontró evidencia independiente de pérdidas no recuperadas, frecuencia de fallas documentales, valor recuperable ni disposición a pagar por una alternativa nueva.
+
+**Decisión:** NO-GO para SaaS genérico de gestión de siniestros empresariales, centro de control de pólizas/activos, portal documental de reclamos, CRM de siniestros para brokers o plataforma genérica de recupero de daños de transporte. InsurHub cubre la capa corporativa; ARM, Grant y Claims Argentina cubren gestión especializada/tercerizada. No se identificó una brecha defendible.
+
+**Hipótesis residual:** auditoría técnica independiente de reclamos de carga de alto valor con múltiples responsables. No aprobada: ARM ya es un competidor directo y no hay evidencia independiente de un subsegmento desatendido.
+
+**Próximo paso:** cambiar de familia de problemas. Priorizar pérdidas económicas verificables, comprador privado identificable y menor cobertura de plataformas/servicios especializados. Desarrollo continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a expedientes privados. Los datos de escala de ARM, Grant e InsurHub son declaraciones comerciales de sus propios proveedores. La normativa demuestra obligaciones, no pérdidas agregadas ni disposición a pagar. No se estimó TAM, MRR, ROI, ahorro ni recupero.
+
+**Documento:** [Trigésima cuarta ronda: siniestros y recupero de pérdidas empresariales](trigesimocuarta-ronda-siniestros-y-recupero-perdidas-empresariales-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima quinta ronda: control de costos eléctricos y eficiencia energética industrial
+
+**Trabajo realizado:** revisión de la Guía de Eficiencia Energética para PyMEs, regulación ENRE sobre factor de potencia, información de distribuidoras sobre grandes demandas, estudio UBA-CONICET sobre incidencia del gasto eléctrico, declaraciones de IPA sobre cambios de contratación y oferta de plataformas/consultoras argentinas.
+
+**Hallazgos principales:**
+- La guía oficial explica penalizaciones por exceso de potencia contratada y energía reactiva; EDELAR publica transgresiones de potencia, cargos pico y recomendaciones para evitar simultaneidad de maquinaria. El ENRE regula recargos por factor de potencia en EDENOR/EDESUR.
+- EXER Group publicó un caso de una fábrica de plásticos de Lanús que habría pagado ARS 4.596.520 en penalizaciones por coseno phi durante doce meses. Es un caso del proveedor, no una auditoría independiente.
+- El IIEP UBA-CONICET estimó una incidencia media del gasto eléctrico de 1,59% sobre facturación para GUDIs entre 2018 y primer semestre de 2024, con 3.710 empresas relevadas y consumo medio de 290 MWh en 2023. Para PyMEs no residenciales menores a 300 kW informó 1,92% en el primer semestre de 2024. Son datos históricos agregados, no una estimación actual ni evidencia de que un software adicional ahorre esos montos.
+- Hoy Día Córdoba reprodujo declaraciones de IPA sobre facturas que en algunos casos se habrían cuadruplicado y empresas con costos cercanos al doble de lo pactado tras cambios de contratación. No se obtuvo la base primaria del relevamiento.
+- Kit 4.0 incluye BAS-05 Eficiencia Energética para medir y monitorear 2–3 tableros/equipos y el programa contempla cobertura de hasta 50% del valor neto bajo condiciones. No se encontró número público de kits BAS-05 adjudicados o implementados.
+- Competencia: Suministro y Estrategias ofrece auditoría de facturas, contratos, potencia, factor de potencia, seguimiento mensual y honorarios vinculados al ahorro; Powermeter/Powermate ofrece medidores, SaaS y auditoría; Smartsen ofrece hardware + plataforma desde USD 50–70 por equipo/mes; Grupo Nabla/SIGER, AREC/EFIVO y EXER ofrecen monitoreo, análisis e implementación.
+- Los resultados de Nutralmix publicados por Powermeter y los clientes/casos publicados por otros proveedores son claims comerciales; no se tratan como resultados independientes.
+
+**Decisión:** NO-GO para SaaS genérico de monitoreo energético, auditoría automática de facturas, detector aislado de penalizaciones, plataforma multi-sitio de gestión energética o servicio genérico de optimización tarifaria. El dolor económico existe, pero la categoría ya tiene software, hardware, consultoras e integradores con ofertas próximas. No se demostró una brecha ni disposición a pagar por una alternativa nueva.
+
+**Hipótesis residual:** auditoría independiente de facturas y contratos para grupos industriales multi-planta con varios proveedores y mediciones dispersas. No aprobada; Suministro y Estrategias y SIGER ya cubren parte sustancial del flujo y no se encontró evidencia de compradores insatisfechos.
+
+**Próximo paso:** cambiar otra vez de familia de problemas en la ronda 36. Buscar pérdidas verificables por fuentes independientes, comprador privado identificable, señales de pago y menor cobertura de incumbentes. No programar, automatizar ni contactar empresas.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a facturas/contratos privados. Cifras de ahorro y clientes de proveedores son claims propios; los datos UBA-CONICET son históricos; la nota de IPA reproduce declaraciones de la entidad; la existencia de Kit 4.0 no prueba adjudicaciones ni compras efectivas. No se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [Trigésima quinta ronda: control de costos eléctricos y eficiencia energética industrial](trigesimoquinta-ronda-control-costos-electricos-eficiencia-energetica-industrial-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima sexta ronda: adicionales, certificados y claims en construcción
+
+**Trabajo realizado:** revisión de auditorías AGN sobre certificados y documentación de obra; encuesta INDEC de junio de 2026; Ley 13.064 y reglas de pliegos; trámite TAD; CONTRAT.AR y sistemas provinciales; oferta de Lummo y servicios jurídicos de Conti Abogados y Nicholson y Cano.
+
+**Hallazgos principales:**
+- AGN encontró incumplimiento de plazo de pago en 23 de 27 expedientes de certificados analizados (85,18%); una demora llegó a 143 días. Es una muestra auditada, no tasa nacional.
+- INDEC junio 2026 reportó atrasos de la cadena de pagos como causa de posible caída de actividad para 18,7% de empresas orientadas a obra pública y 11,8% de obra privada.
+- Ley 13.064 art. 48 contempla intereses por mora; pliegos y Disposición ONC 97/2019 fijan formalidades y plazos para notas de pedido y observaciones de órdenes de servicio.
+- AGN observó en una obra que el contratista no llevaba correctamente el libro de notas de pedido y enviaba comunicaciones por canales inadecuados. Es un caso, no una tasa.
+- Lummo ofrece contratos, certificados, subcontratos, adendas, adicionales, ajustes por índices, retenciones, caja y seguimiento de cobros.
+- CONTRAT.AR cubre ejecución, medición, certificaciones, solicitudes de pago, órdenes de servicio y notas de pedido en obra pública nacional. Córdoba tiene POP y Buenos Aires publicó un manual SAP-ERP para certificaciones.
+- Conti Abogados ofrece reclamos por certificados impagos, intereses, mayores costos, gastos improductivos, ampliaciones y paralizaciones; Nicholson y Cano publica gestión de claims y riesgos contractuales.
+
+**Decisión:** NO-GO para ERP de obras, certificados, mediciones, adicionales, libro de obra digital universal, seguimiento de certificados impagos, recupero automático de intereses y SaaS genérico de claims. El dolor financiero y documental existe, pero el flujo operativo está cubierto por sistemas de gestión y plataformas públicas; la interpretación y recuperación de reclamos está cubierta por profesionales especializados. No se demostró una brecha con compradores dispuestos a pagar.
+
+**Hipótesis residual no aprobada:** capa de evidencia contractual y control de vencimientos para subcontratistas medianos con varios comitentes y sistemas. No se halló evidencia de pérdidas por falta de herramienta, compradores insatisfechos ni disposición a pagar.
+
+**Próximo paso:** cambiar de sector en R37. Buscar pérdidas repetidas verificadas por fuentes independientes, comprador privado claro, evidencia de gasto y brecha no cubierta por ERP, consultoría o servicios profesionales. No seguir en construcción solo porque el problema sea importante.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a contratos, certificados o expedientes privados. La auditoría AGN cubre una muestra concreta; los porcentajes INDEC reflejan expectativas de caída de actividad, no mora específica de certificados. Las descripciones de Lummo y estudios jurídicos son ofertas publicadas por proveedores, no resultados independientes. No se estimó TAM, MRR, ROI, ahorro ni recupero.
+
+**Documento:** [Trigésima sexta ronda: adicionales, certificados y claims en construcción](trigesimo%20sexta-ronda-adicionales-certificados-claims-construccion-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima séptima ronda: cadena de frío y calidad de ejecución
+
+**Cambio metodológico:** la competencia no es un motivo automático de NO-GO. Las webs y documentos de proveedores prueban capacidades declaradas, no calidad real, satisfacción ni resultados. Se buscarán fricciones de uso, fallas de soporte, brechas de implementación y segmentos ignorados.
+
+**Trabajo realizado:** revisión de disposiciones e inspecciones ANMAT, auditoría pública de bajas de medicamentos en Tierra del Fuego, tablero oficial de mermas alimentarias y proveedores argentinos de monitoreo.
+
+**Hallazgos principales:**
+- ANMAT suspendió preventivamente en marzo de 2026 el certificado de tránsito interjurisdiccional de Química Córdoba S.A. tras detectar, entre otras fallas, falta de validación de envíos refrigerados. En el acta se describen problemas para acceder al monitoreo, visualizar alarmas e históricos y acreditar calibraciones.
+- Otras inspecciones ANMAT de 2023 y 2024 describieron fallas en registros continuos, alarmas, calibración y calificación de envíos refrigerados; una simulación no mantuvo 2–8 °C.
+- Una auditoría de Tierra del Fuego informó ARS 39,1 millones en bajas de medicamentos por pérdida de cadena de frío en la Farmacia de Río Grande; dato de un caso concreto, no extrapolable.
+- El tablero oficial de mermas de alimentos reportó vencimientos, devoluciones y desperdicios como causas importantes; la merma operativa de refrigerados fue 5,5%, pero no toda esa merma se atribuye a temperatura.
+- Se identificaron ofertas argentinas de HITRO, TECSCI Cloud, Datasense, SIXCAN, MALFF Digital, Energy Vision, USS, Michelin Connected Fleet y Biocorp Inveco. La oferta existente descarta la novedad de un simple sensor + dashboard, pero no prueba satisfacción ni cobertura efectiva.
+
+**Hipótesis abierta:** oportunidad en respuesta operativa y evidencia, no en otro datalogger genérico: alarmas no atendidas, escalamiento entre turnos/sedes/transportistas, registros difíciles de recuperar, calibraciones no trazables, incidentes sin causa ni cierre. Los casos regulatorios justifican investigar, pero no prueban que los competidores fallen sistemáticamente.
+
+**Decisión:** CONTINUAR INVESTIGANDO, sin aprobar producto. Buscar reseñas y quejas independientes, flujos manuales que persisten pese a tener sistemas, gasto real, comprador concreto y segmentos donde la ejecución actual sea insuficiente. La competencia se evaluará por calidad y resultados, no solo por existencia.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a registros privados. Las capacidades de proveedores proceden de sus propias páginas. Los casos de ANMAT y Tierra del Fuego son específicos; no se estimó incidencia nacional, TAM, MRR, ROI ni ahorro. Desarrollo continúa bloqueado.
+
+**Documento:** [Trigésima séptima ronda: cadena de frío, pérdidas operativas y calidad de ejecución](trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — R37 ampliación: brecha de adopción en PyMEs y flotas regionales
+
+**Observación metodológica:** no limitar el análisis a soluciones enterprise ni asumir que la existencia de un proveedor significa que el dueño de una flota pequeña, una distribuidora regional o un frigorífico familiar lo conozca, pueda pagarlo o esté bien atendido.
+
+**Evidencia nueva:**
+- La revista oficial Alimentos Argentinos N.º 85 (diciembre de 2025) afirma que el 99% de la estructura productiva de alimentos y bebidas está compuesta por micro, pequeñas y medianas empresas. Propone para ellas soluciones prácticas como sensores/dataloggers con alertas por email/WhatsApp, termómetros Bluetooth con reportes semanales, Excel/Sheets, calendarios compartidos y Google Maps. Enumera barreras de costo inicial, talento digital, conectividad y cultura organizacional. El dato 99% describe la composición productiva, no adopción tecnológica ni mercado accesible.
+- El IDT 2026 de Avancargo recoge 378 respuestas del transporte de cargas argentino. En asignación de viajes, 31% manual y 51% Excel/WhatsApp; solo 13,5% TMS/SaaS. Reporta barreras de costo (40,6%) y conocimiento (35,7%). Avancargo es proveedor comercial del sector y la muestra no debe tratarse como censo ni como representativa sin reservas.
+- La encuesta de Avancargo no permite inferir que esas empresas transporten productos refrigerados; la brecha de adopción general del transporte debe mantenerse separada de la hipótesis de cadena de frío.
+
+**Decisión:** ampliar la investigación de R37 a transportistas pequeños/medianos, distribuidores regionales, PyMEs alimentarias, frigoríficos y cámaras de frío, además de droguerías. Buscar dolor específico, presupuesto, comprador, accesibilidad y canales de llegada. No suponer que todos necesitan la misma solución.
+
+**Interpretación:** la existencia de SaaS especializados no cierra la oportunidad. La pregunta comercial pasa a ser si una solución sencilla, accesible y enfocada puede servir mejor a una empresa que hoy resuelve procesos con chat, planillas y llamadas.
+
+**Documento:** [R37 ampliada: cadena de frío, pérdidas y brecha de adopción](trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — R37 ampliación: contraste competitivo, precios y fricciones de flotas
+
+**Trabajo realizado:** contraste de precios públicos y condiciones de entrada de Bitácora, Flotio, Viaria, ThorusGo, Lomva DataTrack y AUXILI.AR; búsqueda de señales de experiencia de usuarios en Reddit y G2; revisión del IDT 2026 de Avancargo.
+
+**Hallazgos principales:**
+- Hay soluciones con entrada accesible para flotas pequeñas: Viaria publica cinco vehículos gratis; Bitácora publica planes por unidad desde ARS 15.000; Flotio publica planes desde ARS 50.000/mes; ThorusGo ofrece GPS desde USD 10/vehículo/mes con mínimo de cinco; Lomva DataTrack publica monitoreo refrigerado desde USD 25/vehículo/mes. AUXILI.AR publica ARS 180.000 netos/mes para hasta cinco vehículos. Los planes no son comparables directamente y los importes son precios declarados por proveedores.
+- Por tanto, pierde fuerza la hipótesis genérica de que no hay software accesible para flotas chicas. La brecha, si existe, debe ser más específica: adopción, hardware, conectividad, implementación, integración, soporte, disciplina de carga o retorno percibido.
+- El IDT 2026 mantiene una señal de uso extendido de Excel/WhatsApp en asignación y seguimiento de viajes; la muestra es de Avancargo, actor comercial, y no debe considerarse censo.
+- Un hilo aislado de Reddit cuestiona la sustitución de GPS dedicado por ubicación de celular; su baja interacción y el perfil del autor impiden tratarlo como evidencia de comprador.
+- Resúmenes de G2 recogen quejas internacionales sobre lentitud, soporte, interfaz, alertas y precio de plataformas de flotas. No se atribuyen esos defectos a proveedores argentinos sin reseñas específicas.
+
+**Decisión:** CONTINUAR INVESTIGANDO, estrechando la pregunta. No aprobar un gestor genérico de flotas ni asumir que el segmento pequeño está desatendido por precio. Investigar qué proceso concreto sigue mal resuelto y por qué los compradores no adoptan las alternativas disponibles.
+
+**Próximo paso:** investigar tareas y compradores diferenciados: transportistas regionales de 2–20 unidades; distribuidores de alimentos con flota propia; y transportistas refrigerados. Buscar experiencias independientes de uso/abandono, costos totales, calidad de soporte, conectividad, instalación, y flujos que persisten en Excel/WhatsApp. No contactar ni programar.
+
+**Límites:** precios tomados de páginas públicas, sujetos a cambios y sin cotización; claims de proveedores no verificados; Reddit aislado; G2 internacional; IDT de Avancargo con potencial sesgo comercial. No hubo entrevistas, pilotos, clientes ni pagos; no se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [R37 — contraste competitivo, precios y fricciones para flotas pequeñas y medianas](r37-contraste-competitivo-precios-y-fricciones-flotas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — R37 ampliación: compradores, operación real y saturación de bolsas de cargas
+
+**Trabajo realizado:** revisión del informe CFI 2024 sobre transporte automotor de cargas en PBA; estudio BID/UNSAM/GCBA sobre distribución urbana; informe oficial de servicios logísticos digitales 2019; IDT 2025/2026 de Avancargo; términos y ofertas de marketplaces argentinos de cargas.
+
+**Hallazgos principales:**
+- CFI identifica transportistas independientes y familias con 1–5 camiones con dificultades para conseguir cargas de retorno, equilibrar viajes y obtener tarifas que cubran costos. Describe el impacto de la bodega vacía y testimonios sobre pagos por debajo de tarifas acordadas. Es evidencia sectorial cualitativa, no una muestra representativa de todas las pequeñas flotas.
+- El informe oficial de 2019 ya señalaba que la confianza favorece contratar transportistas locales, que la estacionalidad y la compatibilidad entre equipos limitan el retorno, y que las bolsas digitales argentinas tenían entonces una porción muy pequeña de las operaciones. El problema de adopción no es nuevo.
+- El estudio BID/UNSAM/GCBA de 2022 encontró que los transportistas entrevistados usaban aplicaciones móviles para certificar entregas, pero seguían dependiendo de remitos físicos firmados que complicaban la operación y la rendición. También encontró demoras en pequeños supermercados y problemas de responsabilidad documental con flotas tercerizadas. Las entrevistas cualitativas principales fueron a operadores medianos y grandes; no se extrapolan a todas las PyMEs.
+- El IDT 2026 de Avancargo reporta viajes vacíos como dolor principal (49,7%), confiabilidad del dador (34,8%) y cobros/pagos (34,2%). La muestra de 378 respuestas es del propio proveedor y no equivale a un censo.
+- Se identificaron numerosas plataformas que ya ofrecen cargas de retorno, marketplace, validación, reputación, documentación o seguimiento: Avancargo, Ruteo, VUELTA, CargaYa, Cargalo, PasoCarga, MetaCargas, Gazapo, FleteYa, Tracción Argentina, NuncaVacío y CarryWay. Sus páginas prueban oferta declarada, no liquidez ni tracción real.
+- Varias plataformas dejan el pago del flete fuera del sistema; otras promocionan PIN, pago garantizado o servicios de confianza. No se verificaron contratos, condiciones, cumplimiento ni alcance real de estas garantías.
+
+**Decisión:** NO-GO para otra bolsa genérica de cargas o marketplace de retornos. El problema existe, pero la competencia y las barreras de liquidez/confianza son importantes. CONTINUAR INVESTIGANDO dos problemas residuales: (A) confianza, cobro y resolución de disputas; (B) rendición de entregas y documentación en distribuidoras regionales. Cadena de frío sigue abierta, pero con menor evidencia independiente sobre compradores pequeños.
+
+**Próximo paso:** priorizar rendición de entregas/documentación en distribuidores regionales de alimentos; separar flota propia, tercerizada y mixta; investigar remitos, devoluciones, rechazos, faltantes, cobranza contra entrega y cierre de rendiciones. Buscar consecuencias económicas observables y comprobar qué cubren ERP/TMS actuales.
+
+**Límites:** investigación secundaria; no hubo entrevistas propias, contactos, pilotos, clientes, pagos ni acceso a datos privados. CFI y BID/UNSAM/GCBA aportan evidencia documental, pero tienen alcance y antigüedad específicos. IDT es de un actor comercial. Claims de plataformas no verificados. No se estimó TAM, MRR, ROI, ahorro ni disposición a pagar. Desarrollo continúa bloqueado.
+
+**Documento:** [R37 — compradores, operación real y saturación de bolsas de cargas](r37-compradores-operacion-real-y-saturacion-bolsas-cargas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — R38: rendición de entregas y documentación en distribuidores regionales
+
+**Trabajo realizado:** revisión de avisos laborales de administración de reparto y cobranzas, estudio académico de una distribuidora regional en Misiones, casos de adopción ERP y oferta de ERP/TMS/apps locales.
+
+**Hallazgos principales:**
+- Avisos de Luvik S.A., Distribuidora Correa, Innova Recursos Humanos, Potenzial y GYS Logística describen control de remitos, facturas, devoluciones, comprobantes de entrega, cobranzas, liquidación de repartos, rendiciones y detección de diferencias. Prueban tareas asignadas, no ineficiencia ni disposición a pagar.
+- Un estudio de la Universidad Nacional de Misiones sobre NEA+ describe 79 trabajadores, 350–450 pedidos diarios, más de diez vehículos y controles cruzados de picking, despacho, entrega y devoluciones. En esa empresa las devoluciones eran inferiores al 1% de pedidos; no es una tasa sectorial.
+- El mismo estudio midió una brecha de 0,39 puntos en el ítem de entrega completa y sin errores. La hipótesis del autor sobre falta de trazabilidad automática no prueba causalidad.
+- Jumbalay declaró combinar logística propia y tercerizada y adoptar TÁCTICA CRM & ERP para pedidos, remitos, facturas, pagos y reportes. Cimar SRL buscó unificar dos sistemas para sucursales, administración y distribución.
+- Flexxus, Softland, Matrix ERP, Abacus, SEN, SUBAN, DistribuApp, RQL, Pracsys, Bluemmerce y Cristal+ publican funciones que cubren partes sustanciales del circuito. Cendis declara flota propia/tercerizada, POD y rendición documental.
+
+**Decisión:** NO-GO para software genérico de rendición de reparto, remitos, prueba de entrega, devoluciones o cobranza contra entrega. Mantener abierta solo la pregunta de conciliación entre ERP del distribuidor, transportista tercerizado y sistemas/documentos separados. No se confirmó que esa fricción exista ni que genere pérdidas.
+
+**Próximo paso:** buscar casos documentados de distribuidores que tercerizan transporte y usan sistemas diferentes; comprobar remitos no conformados, facturas retenidas, cobros sin imputar, diferencias de stock o demoras de cierre. Contrastar con módulos de integración existentes. No contactar, programar ni crear MVP.
+
+**Limitaciones:** investigación secundaria; sin contactos, entrevistas, pilotos, clientes, pagos ni datos privados. Los avisos prueban tareas, no ineficiencia. Los casos comerciales son claims. El estudio NEA+ es una sola empresa. No se estimó TAM, MRR, ROI, ahorro ni pérdidas evitables.
+
+**Documento:** [R38 — rendición y documentación en distribuidores](../01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md).
