@@ -86,6 +86,8 @@ R21 no tiene documento individual; su investigación está reflejada en el regis
 
 R31 está pendiente de recuperar/publicar como documento individual; el registro conserva el resultado. R37 tiene ampliaciones separadas para no mezclar preguntas y evidencia.
 
+- [R51 — laboratorios de calibración metrológica](01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md)
+
 ## 5. Cómo interpretar la evidencia
 - **Hecho documentado:** una fuente identificable respalda directamente el dato.
 - **Declaración comercial:** describe oferta o resultados propios; no equivale a verificación independiente.
