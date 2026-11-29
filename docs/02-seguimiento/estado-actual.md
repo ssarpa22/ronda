@@ -14,8 +14,20 @@
 | Servicios funerarios y gestión de cementerios | NO-GO para SaaS genérico | R42 identificó suites verticales locales y extranjeras que cubren expedientes, servicios, documentación, planes, cobranzas, cementerios y administración municipal; no se probó una brecha desatendida |
 | Servicios técnicos y talleres de reparación | NO-GO para software genérico | R43 encontró oferta local amplia para órdenes, presupuestos, stock, WhatsApp, facturación, garantías y hasta centros autorizados; no se probó una brecha residual actual |
 | Autoescuelas y academias de conducción | NO-GO para software genérico | R44 identificó al menos nueve ofertas específicas que cubren agenda, packs, instructores, flota, cobros, portales y validación de clases; no se probó una brecha residual |
+| Control de plagas y fumigación | NO-GO para SaaS genérico | R45 identificó PlagasApp, Emplag, Auvo, AteneaSoft y otros productos que cubren certificados, recurrencias, rutas, productos/dosis, evidencia y portales; no se probó una brecha actual |
 
-## Última investigación: R44
+## Última investigación: R45
+R45 investigó empresas de control de plagas y fumigación. ANMAT regula productos domisanitarios y ciertos establecimientos según tipo de actividad y circulación interjurisdiccional; esto no equivale a una habilitación universal de aplicadores. Se identificaron PlagasApp, Emplag, Auvo, AteneaSoft, BCentral.tech, FumControl, Central MIP y FumiSYS.
+
+**Decisión:** NO-GO para SaaS genérico de control de plagas, agenda/órdenes recurrentes, certificados digitales, rutas, app de técnicos, trazabilidad de productos/dosis o portal de certificados. La oferta cubre estos flujos: PlagasApp, Emplag, Auvo y AteneaSoft tienen productos verticales; Central MIP cubre evidencia/portal de clientes. BCentral publica plan Plus de ARS 191.000/mes, precio que requiere confirmar alcance/ventas.
+
+**Brecha residual:** conciliación entre monitoreo del cliente corporativo, hallazgos, consumo de productos, reincidencias y acciones correctivas. Central MIP y Auvo ya cubren parte importante; no hay evidencia independiente de una brecha no atendida.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R45 — control de plagas y fumigación](../01-rondas/40-49/r45-control-plagas-y-fumigacion.md).
+
+## Antecedente: R44
 R44 investigó autoescuelas y academias de conducción. La Ley 2148 de CABA incluye registros de alumnos, vehículos e instructores, seguro y requisitos de dotación; no se extrapolan esas reglas a otras jurisdicciones. Se identificaron Drivia, Volante by Kopia, 4driving, Vialsys, Digital Nexo, Mi Escuela de Manejo Digital, ManejoTotal, ConduceMax y CEACloud.
 
 **Decisión:** NO-GO para SaaS generalista de autoescuelas, agenda, packs de horas, cobros, portales, flota, vencimientos, validación GPS de clases o CRM. La competencia ya cubre los flujos que parecían diferenciales. Drivia declara 40+ autoescuelas activas; Volante publica ARS 59.000 inicial y ARS 80.000/mes luego; Digital Nexo publica ARS 69.900/mes; estos datos son claims/precios de proveedores, no ventas verificadas.
