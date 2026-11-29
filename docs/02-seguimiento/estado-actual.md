@@ -9,13 +9,16 @@
 | Software genérico de rendición de reparto | NO-GO | ERP y apps argentinas cubren remitos, POD, entregas parciales, devoluciones, cobranzas y cierre |
 | Cadena de frío | En observación | Fallas regulatorias documentadas; falta evidencia independiente de brecha en compradores pequeños |
 | Confianza, cobro y disputas entre dadores y transportistas | Hipótesis abierta | Dolor sectorial señalado; falta determinar causa económica y solución no cubierta |
-| Conciliación multiempresa/multisistema en distribución | Hipótesis abierta | Falta comprobar si flota tercerizada y sistemas separados dejan excepciones costosas |
+| Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |
 
-## Última investigación: R38
-R38 encontró puestos específicos de administración de reparto y cobranzas, casos académicos de distribuidores regionales y competencia local amplia. La evidencia confirma que el proceso administrativo existe, no que esté roto. Un estudio de una distribuidora en Misiones reportó devoluciones inferiores al 1% de pedidos en ese caso, lo que impide sobredimensionar ese problema.
+## Última investigación: R39
+R39 probó la hipótesis residual de conciliación entre distribuidor, ERP, transportista tercerizado y POD. El BID/UNSAM/Gobierno de CABA documentó en 2022 que operadores entrevistados ya usaban apps de entrega pero seguían cuestionando los remitos físicos firmados y sus demoras de rendición. Un trabajo académico de 2014 sobre Arcor Arroyito documentó rechazos por canales informales, remitos extraviados y demoras de más de 10 días en ciertos casos para localizar documentación y tramitar créditos. Reddit aporta una señal internacional individual reciente.
 
-**Próximo foco:** comprobar si distribuidores con transporte tercerizado o múltiples sistemas sufren conciliación manual y costosa entre ERP, operador logístico, prueba de entrega, devolución y cobranza. Si ERP/TMS ya resuelven el problema, cerrar también esta hipótesis.
+La oferta actual, sin embargo, es amplia: Flexxus integra pedido, remito, stock, reparto y cobranza con flota tercerizada; Gutrak ofrece TMS, ePOD y Bridge para operar en paralelo sin migrar primero; Mithandir Core se conecta al ERP existente y automatiza pedidos, cobros y documentos. Cendis declara POD y rendición documental.
 
+**Decisión:** NO-GO para SaaS genérico de conciliación ERP–transportista–POD. La fricción histórica está documentada, pero no se encontró una brecha actual, repetida e independiente que quede sin resolver por la oferta existente.
+
+**Próximo foco:** cerrar esta formulación y pasar a una vertical distinta. Reabrir solo ante un comprador concreto que demuestre una excepción recurrente, impacto económico y falta de solución en su ERP/TMS actual.
 ## Gates para autorizar desarrollo
 1. Cinco empresas confirman el mismo dolor concreto.
 2. Tres pilotos con datos reales y autorización.
