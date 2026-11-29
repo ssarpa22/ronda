@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R62 — software de gestión para estacionamientos y cocheras (NO-GO).
+**Último avance:** R64 — software de gestión para ópticas (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |
+| R64 — ópticas | NO-GO | Múltiples suites verticales cubren recetas, laboratorio, obras sociales, inventario, caja y ARCA; no se halló brecha residual repetida y pagable. |\n| R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |
 | R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
 | R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
 | R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
@@ -32,7 +32,7 @@
 | R41 — lavanderías industriales | NO-GO | Existen sistemas especializados y desarrollos internos; no se probó brecha pagable. |
 | R40 — seguridad privada | NO-GO | Suites locales e internacionales cubren guardias, turnos, rondas y novedades. |
 
-## Última investigación: R58
+## Última investigación: R64\nR64 evaluó software de gestión para ópticas argentinas. Compradores: titulares y administradores de ópticas y cadenas pequeñas/medianas. La operación incluye recetas, órdenes y seguimiento de laboratorio, stock, señas/saldos, obras sociales, caja, ARCA y sucursales. Se identificaron OptiGest, Optix, Medical Care Ópticas, Óptica Simple, OptiABI, Visionsoft, SIVO, Optia, Softic, Optodata/Moebius/Optolab, NexHub y Vektra ERP. Varios publican precios y planes; funciones y uso son claims no auditados. La cobertura de laboratorio y liquidaciones de obras sociales aparece en productos existentes. No se encontró una brecha residual independiente con comprador y presupuesto verificables.\n\n**Decisión:** NO-GO para otro SaaS generalista de ópticas. Investigación secundaria sin entrevistas, demos, pruebas, pilotos ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R64](../01-rubros/15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md).\n\n## Última investigación anterior: R58
 R58 investigó software de gestión para residencias geriátricas y hogares de adultos mayores en Argentina.
 
 **Compradores:** titulares y directores de residencias, administradores de grupos, responsables de enfermería y dirección médica. Un cruce secundario de registros abiertos publicado por BienCuidar informa 3.195 residencias activas al 08/10/2026; el propio informe aclara que es un piso por falta de un registro nacional único. Orbi publica 6.125 establecimientos, pero mezcla residencias con centros de jubilados, hogares y centros de día, por lo que no es comparable ni se adopta como TAM.
