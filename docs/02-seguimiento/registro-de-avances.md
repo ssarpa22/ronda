@@ -1130,3 +1130,20 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria. Sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Los montos de compras públicas corresponden al alquiler de equipos, no a software.
 
 **Documento:** [R49 — alquiler de equipamiento médico domiciliario](../01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md).
+
+
+## 2026-11-29 — R50: mantenimiento y recarga de extintores
+
+**Segmento:** talleres argentinos de mantenimiento, reparación y recarga de extintores, para clientes comerciales, industriales, institucionales y flotas.
+
+**Demanda del servicio:** IRAM informa más de 85 talleres con su sello de certificación; el GCBA mantiene un registro público de habilitados. Se identificaron procesos de compra 2026 del Ministerio de Justicia, ANSV, Ministerio de Seguridad PBA y Obra Social del SPF para mantenimiento, control, recarga y pruebas hidráulicas. Los montos públicos son gasto del servicio, no presupuesto de software.
+
+**Hallazgo competitivo decisivo:** SIGEX declara más de 15 años en el mercado y ofrece dos productos: Evolution (medianas/grandes) y Web (pequeñas, cloud). Las páginas del proveedor documentan taller, trazabilidad, repuestos, pruebas hidráulicas, sustitutos, QR/barcode, vencimientos, controles móviles, logística, certificados, reportes, portal y facturación. SIGEX publica testimonios de empresas argentinas y afirma cubrir más de 100 empresas en Latinoamérica; estas cifras y testimonios son claims propios, no auditados.
+
+**Competencia internacional:** FireInspected, FireProof, Inspect Point, Uptick, BuildingReports y GaugeRoute. Algunos publican precios desde USD 49–59/mes, pero no se asume adecuación normativa argentina.
+
+**Decisión:** NO-GO para SaaS generalista de mantenimiento/recarga de extintores. La competencia argentina ya cubre los procesos centrales y ofrece una versión online para talleres pequeños. No se probó una brecha repetida y pagable en offline, interoperabilidad o gestión de sistemas de incendio más amplios.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r50-mantenimiento-recarga-extintores.md).
