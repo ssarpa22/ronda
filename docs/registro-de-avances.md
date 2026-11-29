@@ -430,3 +430,22 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. La ausencia de testimonios públicos no demuestra inexistencia del problema, pero sí insuficiencia de evidencia para invertir en un MVP.
 
 **Documento:** [Decimonovena ronda: evidencia del flujo multi-proveedor END](decimonovena-ronda-multiproveedor-end-y-validacion-del-dolor-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima ronda: comparación de limpieza, estudios contables y consorcios
+
+**Trabajo realizado:** comparación de señales de dolor, compradores y competencia en tres sectores argentinos; revisión de auditorías públicas de servicios de limpieza, lanzamiento de automatización contable de ONVIO y evidencia de quejas/competencia en consorcios.
+
+**Hallazgos principales:**
+- Auditoría del Instituto Nacional del Agua (INA) 4/2024: no había un sistema estandarizado entre sedes para controlar asistencia, prestación, cumplimiento normativo y registro de operarios; recomendó registro sistematizado y controles diarios homogéneos.
+- Auditoría AFIP CGR 13/2024: encontró criterios disímiles para controlar la ejecución de servicios de limpieza; 27,82% de pagos del ejercicio auditado se efectuó bajo Legítimo Abono; recomendó metodología uniforme para conformidad.
+- Auditoría AFIP CGR 25/2020: documentó deficiencias de asistencia y registros incompletos/inconsistentes; el control de limpieza es crítico por su componente intensivo en recursos humanos.
+- Limpieza presenta una brecha potencial en la conformidad contractual por sede/turno, pero las auditorías son del lado del cliente público. No prueban que prestadores privados pagarían por software. CleanOps, Liberes oClock, CleanTime, GEO y Pulsar ya compiten en operación/supervisión.
+- ONVIO lanzó en febrero de 2026 procesos automáticos multiempresa para estudios contables; Thomson Reuters comunicó cerca de 20.000 usuarios en Argentina. Es señal de demanda por productividad, pero también de un incumbente fuerte y de competidores locales.
+- Consorcios muestra quejas por transparencia/rendición y comunicación, pero hay al menos 13 sistemas argentinos y el usuario afectado no siempre es el comprador.
+
+**Decisión:** limpieza tercerizada queda como candidata para una última ronda de investigación secundaria. Estudios contables y consorcios no se priorizan. La pregunta de salida es si empresas privadas medianas de limpieza sufren costos/penalizaciones/horas administrativas por demostrar cobertura y conformidad frente a clientes corporativos, y si las herramientas actuales dejan una brecha concreta.
+
+**Limitaciones:** investigación secundaria. Las auditorías públicas no se extrapolan automáticamente al sector privado; las afirmaciones de proveedores no son resultados independientes; no hubo entrevistas, pilotos ni pagos. No se estimó TAM ni facturación.
+
+**Documento:** [Vigésima ronda: comparación de limpieza, estudios contables y consorcios](vigesima-ronda-comparacion-limpieza-contable-consorcios-2026-11-29.md).
