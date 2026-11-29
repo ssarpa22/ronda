@@ -11,8 +11,20 @@
 | Confianza, cobro y disputas entre dadores y transportistas | Hipótesis abierta | Dolor sectorial señalado; falta determinar causa económica y solución no cubierta |
 | Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |
 | Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
+| Servicios funerarios y gestión de cementerios | NO-GO para SaaS genérico | R42 identificó suites verticales locales y extranjeras que cubren expedientes, servicios, documentación, planes, cobranzas, cementerios y administración municipal; no se probó una brecha desatendida |
 
-## Última investigación: R41
+## Última investigación: R42
+R42 investigó cocherías, empresas funerarias, planes de previsión y administración de cementerios. Se encontraron requisitos operativos y documentales en normativa, beneficios de entidades y pliegos públicos. La competencia incluye JKMATE, GEFU/LogTech, SFUN, FuneDev y Kindred para funerarias; SAIP, CiviTEC y SIGeMi para cementerios, además de opciones internacionales.
+
+**Decisión:** NO-GO para SaaS genérico de gestión funeraria, expediente digital, coordinación de servicios o administración de cementerios. La oferta vertical es profunda y cubre gran parte del circuito. No se halló evidencia independiente de una brecha actual, repetida y con comprador dispuesto a pagar.
+
+**Brechas examinadas sin validación:** intercambio documental entre cochería y mutual/obra social/aseguradora/cementerio; conciliación de prestaciones y pagos de convenios; interoperabilidad con cementerios municipales; digitalización de cementerios pequeños. Ninguna supera el umbral de evidencia.
+
+**Límites:** investigación secundaria; no hubo entrevistas, pruebas funcionales, pilotos, clientes ni pagos. Las capacidades de proveedores son declaraciones comerciales; precios de competidores se tomaron de fuentes secundarias cuando no estaban publicados en primera parte. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R42 — servicios funerarios y gestión de cementerios](../01-rondas/40-49/r42-servicios-funerarios-y-gestion-cementerios.md).
+
+## Antecedente: R41
 R41 investigó lavanderías industriales y trazabilidad de ropa hospitalaria. Un pliego del Hospital del Bicentenario de Esteban Echeverría incluyó inventario por sector, movimientos, vida útil, envíos a lavandería externa, control de cargas y alertas por demoras. Lavadero Berazategui publica trazabilidad RFID; SMG Laundry describe un sistema propio; HID Acuity, Asis Idtrak y Tecnoimagen/Ibernex publican soluciones específicas.
 
 **Decisión:** NO-GO para software genérico de lavandería industrial, inventario textil o trazabilidad RFID. La necesidad operativa está documentada, pero existen proveedores especializados y desarrollos internos. No se identificó una brecha actual, repetida e independiente ni evidencia de compradores dispuestos a pagar por otra capa de software.
