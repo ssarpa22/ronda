@@ -12,7 +12,16 @@
 | Conciliación multiempresa/multisistema en distribución | NO-GO para SaaS genérico | R39 encontró fricción histórica real, pero la oferta actual ya cubre ERP/TMS/POD e integración sin migración; no se probó brecha actual desatendida |
 | Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
 
-## Última investigación: R40
+## Última investigación: R41
+R41 investigó lavanderías industriales y trazabilidad de ropa hospitalaria. Un pliego del Hospital del Bicentenario de Esteban Echeverría incluyó inventario por sector, movimientos, vida útil, envíos a lavandería externa, control de cargas y alertas por demoras. Lavadero Berazategui publica trazabilidad RFID; SMG Laundry describe un sistema propio; HID Acuity, Asis Idtrak y Tecnoimagen/Ibernex publican soluciones específicas.
+
+**Decisión:** NO-GO para software genérico de lavandería industrial, inventario textil o trazabilidad RFID. La necesidad operativa está documentada, pero existen proveedores especializados y desarrollos internos. No se identificó una brecha actual, repetida e independiente ni evidencia de compradores dispuestos a pagar por otra capa de software.
+
+**Pregunta residual:** conciliación independiente de cantidades, faltantes, daños, tiempos y reclamos entre hospitales y lavanderías que usan sistemas incompatibles. Es una hipótesis sin validación.
+
+Documento: [R41 — lavanderías industriales y trazabilidad textil](../01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md).
+
+## Antecedente: R40
 R40 investigó empresas de seguridad privada que coordinan guardias, turnos, reemplazos, asistencia, rondas y novedades. La Auditoría General de la Ciudad de Buenos Aires publicó en marzo de 2026 un informe sobre el ejercicio 2024 que describe control de cobertura, inspecciones físicas, verificación de dotación y actas; informa 30 verificadores y alrededor de 90 inspecciones diarias.
 
 La competencia vertical es amplia: Softnik, Guarnic, CGuardPro y Rondas Pro publican módulos para turnos, cobertura, fichaje, rondas, novedades, habilitaciones y portales de clientes. Trackforce/TrackTik y QR-Patrol cubren funciones similares. No se verificaron productos funcionalmente ni se encontraron pruebas independientes de una brecha actual que justifique otro sistema.
