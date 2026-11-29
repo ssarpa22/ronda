@@ -57,6 +57,7 @@ La investigación secundaria encontró empresas con abonos preventivos y testimo
 - [Séptima ronda: compradores argentinos y adopción de software](docs/empresas-argentinas-y-adopcion-software.md)
 - [Octava ronda: control de acuerdos y excepciones](docs/octava-ronda-control-acuerdos-y-excepciones.md)
 - [Novena ronda: comparación de cinco verticales](docs/novena-ronda-comparacion-verticales-2026-11-29.md)
+- [Décima ronda: compradores argentinos y señales de compra](docs/decima-ronda-compradores-argentinos-y-senales-de-compra.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
