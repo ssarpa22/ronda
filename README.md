@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** ninguna vertical aprobada. Las rondas 31 y 32 encontraron fricciones reales en retail y datos maestros, pero cobertura directa de Planexware, Mithandir, GS1 DATA.COD/GDSN, ERP/WMS y PIM/MDM. No desarrollar todavía.  
+> **Decisión actual:** ninguna vertical aprobada. Las rondas 31–33 encontraron problemas reales en devoluciones retail, datos maestros y débitos de prestaciones médicas, pero cobertura competitiva directa de Planexware, Mithandir, GS1 DATA.COD/GDSN y sistemas verticales de salud (NexiaSalud, Nexa, Geclisa, RP Sistemas, SIDIS, entre otros). No desarrollar todavía.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 32 rondas realizadas; R31 pendiente de documentación en GitHub | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 33 rondas realizadas; R31 pendiente de documentación en GitHub | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -30,7 +30,7 @@ No hay hoy una vertical aprobada. La hipótesis de control de evidencia para emp
 
 Se encontraron requisitos documentales concretos en pliegos del IOSFA y una auditoría de AGCBA que documenta dispersión de archivos, planillas no normalizadas, problemas de trazabilidad y seguimiento de reclamos en la gestión pública del control de plagas. También se identificó un caso comercial publicado por ServiCentral donde un proveedor de control de plagas habría pasado de Excel/WhatsApp/papel a su sistema.
 
-Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobranzas, liquidaciones de granos, inspecciones, devoluciones de retail y datos maestros, pero con cobertura competitiva relevante. La ronda 31 encontró fricción en devoluciones/rechazos y notas de débito, pero Planexware y Mithandir cubren partes sustanciales. La ronda 32 confirmó la existencia de trabajo de datos maestros y consecuencias operativas de datos inconsistentes, pero GS1 DATA.COD/GDSN, ERP/WMS, PIM/MDM y portales de canal ya cubren el flujo principal. **Nada de esto prueba** que exista una brecha rentable ni que los compradores pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
+Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobranzas, liquidaciones de granos, inspecciones, devoluciones de retail, datos maestros y facturación de prestaciones médicas, pero con cobertura competitiva relevante. La ronda 31 encontró fricción en devoluciones/rechazos y notas de débito, pero Planexware y Mithandir cubren partes sustanciales. La ronda 32 confirmó la existencia de trabajo de datos maestros y consecuencias operativas de datos inconsistentes, pero GS1 DATA.COD/GDSN, ERP/WMS, PIM/MDM y portales de canal ya cubren el flujo principal. La ronda 33 confirmó un flujo recurrente de débitos y refacturación de prestaciones médicas; una fuente de Fundación Favaloro informó una magnitud histórica de 5–10% de la facturación en 2020, pero los sistemas médicos y proveedores como NexiaSalud, Nexa, Geclisa, RP Sistemas y SIDIS ya ofrecen módulos relacionados. **Nada de esto prueba** que exista una brecha rentable ni que los compradores pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
 
 ## Documentación
 
@@ -62,6 +62,7 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 - [Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales](docs/vigesimoseptima-ronda-rine-cumplimiento-y-valorizacion-residuos-industriales-argentina-2026-11-29.md)
 - [Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico](docs/trigesima-ronda-inspecciones-certificaciones-mantenimiento-periodico-argentina-2026-11-29.md)
 - [Trigésima segunda ronda: calidad de datos maestros y catálogos](docs/trigesimosegunda-ronda-calidad-datos-maestros-catalogos-argentina-2026-11-29.md)
+- [Trigésima tercera ronda: débitos, rechazos y recupero de prestaciones médicas](docs/trigesimotercera-ronda-debitos-rechazos-recupero-prestaciones-medicas-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -78,6 +79,6 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 
 ## Próxima meta
 
-La ronda 28 descartó el SaaS genérico de compras y conciliación; la ronda 29 descartó el SaaS genérico TEM, control de líneas, auditoría de facturas y gestión amplia de gasto tecnológico; la ronda 30 descartó el SaaS genérico de inspecciones periódicas; la ronda 31 descartó el SaaS genérico de devoluciones/rechazos B2B y conciliación de notas de débito; la ronda 32 descartó el SaaS genérico de calidad de datos maestros, catálogo B2B y sincronización SKU/GTIN. En todas se encontraron procesos reales, pero también incumbentes o sustitutos relevantes y ninguna brecha con disposición a pagar demostrada. La próxima ronda debe cambiar de familia de problemas y priorizar pérdidas económicas independientes, comprador privado identificable y competencia menos directa. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La ronda 28 descartó el SaaS genérico de compras y conciliación; la ronda 29 descartó el SaaS genérico TEM, control de líneas, auditoría de facturas y gestión amplia de gasto tecnológico; la ronda 30 descartó el SaaS genérico de inspecciones periódicas; la ronda 31 descartó el SaaS genérico de devoluciones/rechazos B2B y conciliación de notas de débito; la ronda 32 descartó el SaaS genérico de calidad de datos maestros, catálogo B2B y sincronización SKU/GTIN; la ronda 33 descartó el SaaS genérico de débitos y recupero de prestaciones médicas. En todos los casos se encontraron procesos reales, pero también incumbentes o sustitutos relevantes y ninguna brecha con disposición a pagar demostrada. La próxima ronda debe cambiar de familia de problemas y priorizar pérdidas económicas independientes, comprador privado identificable y competencia menos directa. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
