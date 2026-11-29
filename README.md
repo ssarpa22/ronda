@@ -1,8 +1,8 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R38 — rendición de entregas y documentación en distribuidores regionales.  
-**Decisión vigente:** NO-GO para otra bolsa genérica de cargas y para un software genérico de rendición de repartos. Sigue abierta, sin validar, la hipótesis de conciliación entre distribuidor, transportista y sistemas distintos.  
+**Último avance:** R39 — auditoría de la brecha residual entre distribuidor, ERP y transporte tercerizado.  
+**Decisión vigente:** NO-GO para marketplace genérico de cargas, software genérico de rendición y SaaS genérico de conciliación ERP–transportista–POD. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
@@ -12,7 +12,7 @@
 3. **[Registro cronológico](docs/02-seguimiento/registro-de-avances.md)** — historial detallado de cada ronda y sus decisiones.
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
 5. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.
-6. **[R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)** — investigación más reciente.
+6. **[R39 — conciliación multiempresa y brecha residual](docs/01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)** — última auditoría de la hipótesis logística.\n7. [R38 — rendición y documentación en distribuidoras](docs/01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md) — antecedente de la hipótesis.
 
 ## Objetivo
 
