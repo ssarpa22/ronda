@@ -982,3 +982,26 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables. Desarrollo bloqueado.
 
 **Documento:** [R41 — lavanderías industriales y trazabilidad textil](../01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md).
+
+
+## 2026-11-29 — R42: servicios funerarios, cocherías y gestión de cementerios
+
+**Pregunta:** ¿hay una brecha operativa repetida y desatendida en cocherías, funerarias, empresas de previsión, mutuales, cooperativas o administradores de cementerios?
+
+**Evidencia revisada:**
+- La Resolución SRT 1195/2004 describe diligencias de servicios funerarios cubiertos por ART/empleadores autoasegurados, incluidos trámites ante Registro Civil, municipalidad y cementerio.
+- Beneficios publicados por SEC y ASIMRA muestran requisitos documentales y coordinación entre entidad, beneficiario y cochería; son ejemplos de esos programas, no reglas universales.
+- El pliego del Cementerio Loma de Paz de Olavarría exige gestión documental, administrativa, inhumaciones/exhumaciones y compatibilidad con sistemas municipales; es de 2020.
+- El Boletín Municipal de Catamarca 30/2025 describe registros de inhumaciones, exhumaciones, traslados, disponibilidad de nichos, expedientes y estadísticas.
+
+**Competencia:** JKMATE publica ERP vertical para funerarias, cementerios y previsión; GEFU/LogTech publica expediente único con atención, servicio, salas, traslados, documentación, planes, parcelas, cobranzas y roles; SFUN publica servicios, previsión, cartera, cobranza, cementerio y agentes IA; FuneDev y Kindred publican SaaS/casos funerarios. SAIP, CiviTEC y SIGeMi cubren cementerios privados o municipales. Cementerios App ofrece una alternativa municipal extranjera.
+
+**Señales comerciales:** SFUN publica desde USD 130/mes en su comparativa argentina; FuneDev aparece con ARS 70.000 y ARS 110.000/mes según la comparación publicada por SFUN. ComparaSoftware lista once productos de servicios funerarios en Argentina, pero la ficha consultada no mostraba reseñas/calificaciones. Los precios de terceros son orientativos y deben confirmarse.
+
+**Brechas examinadas:** intercambio documental con mutuales/obras sociales/aseguradoras; conciliación de prestaciones y pagos; interoperabilidad con cementerios municipales; digitalización de cementerios pequeños. No se encontró evidencia independiente suficiente de frecuencia, impacto, insatisfacción con las soluciones actuales o disposición a pagar.
+
+**Decisión:** NO-GO para SaaS genérico de gestión funeraria, expediente, coordinación de salas/traslados o administración de cementerios. La competencia vertical cubre gran parte de los flujos centrales. No se identificó una brecha actual y repetida que justifique otro producto.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Claims de proveedores no equivalen a resultados independientes; la comparación de SFUN tiene interés comercial explícito. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables.
+
+**Documento:** [R42 — servicios funerarios y gestión de cementerios](../01-rondas/40-49/r42-servicios-funerarios-y-gestion-cementerios.md).
