@@ -212,3 +212,23 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no se contactó a empresas, no hay entrevistas, pilotos ni pagos confirmados. Los precios son nominales y pueden cambiar. Los claims de proveedores no se tratan como métricas auditadas.
 
 **Documento:** [Novena ronda: comparación de cinco verticales](novena-ronda-comparacion-verticales-2026-11-29.md).
+
+
+## 2026-11-29 — Décima ronda: compradores argentinos y señales de compra
+
+**Trabajo realizado:** se identificaron canales gremiales y empresas concretas de control de plagas y limpieza comercial, se revisaron procesos públicos de contratación de servicios y se profundizó la hipótesis de cumplimiento documental/MIP.
+
+**Hallazgos:**
+- UCABA publica un directorio de asociados de control de plagas, filtrable por provincia y servicio. Entre los nombres visibles aparecen Tecnisan, BIOSERV, Vectoris, NOVO, TERMITEK, Recoleta, Pest Solutions, Abadía, ECO Fumigaciones y otros. Es una fuente de prospectos, no prueba de tamaño ni disposición a pagar.
+- Tecnisan publica servicios industriales y documentación de Manejo Integrado de Plagas para auditorías; menciona planillas, cronogramas, aprobaciones de productos y hojas de seguridad.
+- PROAM ofrece planes preventivos y un Monitor de Plagas por QR para reportar incidentes; el QR por sí solo no es diferencial.
+- GNT publica planes mensuales/bimestrales, estaciones de cebo numeradas y certificados.
+- Se encontraron licitaciones públicas de servicios de control de plagas del Hospital Cuenca Alta (apertura prevista 09/12/2026), Ministerio de Seguridad, UNM, UNNOBA y Hospital Garrahan. Validan contratación del servicio, no compra de software.
+- CAELMS publica miembros de limpieza/mantenimiento; CAPL declara 30+ personas, 20+ clientes y operación multi-sede. Son señales de empresas reales, no validación de producto.
+- En limpieza, la hipótesis más diferenciada sería margen por sede/contrato (horas previstas vs reales, ausencias, extras no cobrados, materiales, retrabajos), no otro sistema de fichaje o checklist.
+
+**Decisión:** continuar priorizando control de plagas B2B con contratos recurrentes y exigencia documental; limpieza comercial queda como alternativa. MVP sigue bloqueado.
+
+**Limitaciones:** investigación secundaria. Ninguna empresa fue contactada; no se conoce su software actual, volumen de contratos, problemas internos ni disposición de pago. Los datos de sitios corporativos son autodeclarados.
+
+**Documento:** [Décima ronda: compradores argentinos y señales de compra](decima-ronda-compradores-argentinos-y-senales-de-compra.md).
