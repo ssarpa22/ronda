@@ -7,7 +7,8 @@
 
 ## Empezá por acá
 
-- [R54 — empresas conservadoras de ascensores](docs/01-rondas/40-49/r54-empresas-conservadoras-ascensores.md) — NO-GO para un nuevo SaaS generalista.\n- [R53 — profesionales y consultoras de Higiene y Seguridad laboral](docs/01-rondas/40-49/r53-consultoras-higiene-seguridad.md) — NO-GO para un nuevo SaaS generalista.
+- [R54 — empresas conservadoras de ascensores](docs/01-rondas/40-49/r54-empresas-conservadoras-ascensores.md) — NO-GO para un nuevo SaaS generalista.
+- [R53 — profesionales y consultoras de Higiene y Seguridad laboral](docs/01-rondas/40-49/r53-consultoras-higiene-seguridad.md) — NO-GO para un nuevo SaaS generalista.
 - [R52 — laboratorios de análisis clínicos y bioquímicos](docs/01-rondas/40-49/r52-laboratorios-analisis-clinicos.md) — NO-GO para un nuevo LIS generalista.
 
 - [R51 — laboratorios de calibración metrológica](docs/01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md) — NO-GO para SaaS generalista.
