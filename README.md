@@ -1,8 +1,8 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso. Ninguna vertical aprobada ni producto validado.  
-**Último avance:** R49 — alquiler de equipamiento médico domiciliario.  
-**Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías, gestión funeraria/cementerios, software genérico de servicios técnicos/reparación, autoescuelas, control de plagas/fumigación, alquiler de sanitarios portátiles gestión generalista de cooperativas de agua potable y trazabilidad generalista de residuos patogénicos/peligrosos y alquiler generalista de equipamiento médico domiciliario. Ninguna vertical aprobada.  
+**Último avance:** R50 — mantenimiento y recarga de extintores.  
+**Decisión vigente:** NO-GO para marketplace genérico de cargas, rendición de reparto, conciliación ERP–transportista–POD, operación de guardias, trazabilidad textil/lavanderías, gestión funeraria/cementerios, software genérico de servicios técnicos/reparación, autoescuelas, control de plagas/fumigación, alquiler de sanitarios portátiles gestión generalista de cooperativas de agua potable y trazabilidad generalista de residuos patogénicos/peligrosos y alquiler generalista de equipamiento médico domiciliario y software generalista para talleres de mantenimiento/recarga de extintores. Ninguna vertical aprobada.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
 ## Empezá por acá
@@ -13,7 +13,8 @@
 4. **[Roadmap y criterios de salida](docs/02-seguimiento/roadmap.md)** — gates para pasar de investigación a validación y, eventualmente, producto.
 5. **[Nueva investigación: brecha digital e informalidad operativa](docs/investigacion-transversal-brecha-digital-y-distribucion.md)** — oportunidades en procesos cotidianos gestionados por WhatsApp, papel y planillas.
 6. **[R39 — conciliación multiempresa y brecha residual](docs/01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)** — última auditoría de la hipótesis logística.
-7. [R49 — alquiler de equipamiento médico domiciliario](docs/01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md) — última investigación.
+7. [R50 — mantenimiento y recarga de extintores](docs/01-rondas/40-49/r50-mantenimiento-recarga-extintores.md) — última investigación.
+8. [R49 — alquiler de equipamiento médico domiciliario](docs/01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md).
 8. [R48 — residuos patogénicos y trazabilidad](docs/01-rondas/40-49/r48-residuos-patogenicos-trazabilidad.md).
 8. [R47 — cooperativas de agua potable](docs/01-rondas/40-49/r47-cooperativas-agua-potable.md).
 8. [R46 — baños químicos y sanitarios portátiles](docs/01-rondas/40-49/r46-banos-quimicos-y-sanitarios-portatiles.md).
