@@ -129,7 +129,13 @@ Operadores de playas de estacionamiento, cocheras comerciales y garages.
 - [R62 — software de gestión para playas de estacionamiento y cocheras en Argentina](14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md)
 
 
-## Salud y ciencias de vida\nLaboratorios dentales y protésicos, gestión de órdenes, producción, trazabilidad, materiales y relación con odontólogos.\n\n- [R65 — software para laboratorios dentales en Argentina](05-salud-y-ciencias-de-vida/r65-software-laboratorios-dentales-argentina.md)\n\n\n## Salud visual y ópticas
+## Salud y ciencias de vida
+Laboratorios dentales y protésicos, gestión de órdenes, producción, trazabilidad, materiales y relación con odontólogos.
+
+- [R65 — software para laboratorios dentales en Argentina](05-salud-y-ciencias-de-vida/r65-software-laboratorios-dentales-argentina.md)
+
+
+## Salud visual y ópticas
 Ópticas independientes y cadenas; recetas, laboratorio, obras sociales, stock y gestión comercial.
 
 - [R64 — software de gestión para ópticas en Argentina](15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md)
