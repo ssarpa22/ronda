@@ -449,3 +449,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria. Las auditorías públicas no se extrapolan automáticamente al sector privado; las afirmaciones de proveedores no son resultados independientes; no hubo entrevistas, pilotos ni pagos. No se estimó TAM ni facturación.
 
 **Documento:** [Vigésima ronda: comparación de limpieza, estudios contables y consorcios](vigesima-ronda-comparacion-limpieza-contable-consorcios-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima segunda ronda: RMA, garantías y devoluciones B2B
+
+**Trabajo realizado:** revisión de procesos RMA publicados por mayoristas/importadores argentinos, ofertas laborales de posventa, normativa de garantía y competencia especializada.
+
+**Hallazgos principales:**
+- Mayoristas como ELIT, Ashir Tech y Solution Box publican circuitos RMA con formularios, datos de cliente/factura/serie, autorización previa, diagnóstico y eventual reemplazo o nota de crédito.
+- New CIC, Integrados Argentinos, VT Argentina y otros publican pasos, plazos y condiciones de recepción/inspección. Esto confirma que el proceso es real y estructurado, no que sea insatisfactorio.
+- Avisos de OMODA & JAECOO, un autopartista de Río Cuarto, una importadora de electrónica y CORESA describen trabajo dedicado a garantías, reclamos, devoluciones, coordinación con fabricantes, indicadores y conciliaciones.
+- La Ley 24.240 establece responsabilidad solidaria de productores, importadores, distribuidores y vendedores respecto de la garantía legal; esto crea obligaciones, pero no valida demanda por software adicional.
+- Competencia directa importante: Ciberbrain (especialista histórico en postventa y red de servicios), RODAS (redes de concesionarios/talleres/importadores), Flexxus (RMA y reparaciones integrados a ERP), DARPA ERP (RMA clientes/proveedores) y SIVEC (concesionarias/garantías).
+- También existen portales propios, ERP, planillas, correo y sistemas de taller como sustitutos.
+- No se encontró evidencia independiente de pérdidas cuantificadas, casos RMA extraviados, rechazos por documentación, capital inmovilizado atribuible a sistemas deficientes, fragmentación multi-marca no resuelta ni intención de compra de una herramienta nueva.
+
+**Decisión:** NO-GO provisional para un SaaS genérico de RMA/garantías/devoluciones B2B. El proceso tiene complejidad y compradores identificables, pero la competencia cubre gran parte del flujo y no apareció una brecha diferenciada con evidencia suficiente.
+
+**Próximo paso:** abandonar por ahora la vertical RMA genérica y comparar otra familia de problemas B2B con evidencia más directa de pérdida económica, recurrencia y comprador con presupuesto. MVP continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Las webs de proveedores prueban oferta publicada, no adopción o satisfacción. Los avisos prueban tareas/puestos, no presupuesto de software. No se estimó TAM ni MRR.
+
+**Documento:** [Vigésima segunda ronda: RMA, garantías y devoluciones B2B](vigesimosegunda-ronda-rma-garantias-devoluciones-b2b-argentina-2026-11-29.md).
