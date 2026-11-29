@@ -22,19 +22,9 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 | Desarrollo | ⛔ Bloqueado intencionalmente | No abrir MVP antes de validar |
 | Primeros clientes | ⚪ Pendiente | Conseguir 2–3 pilotos |
 
-## Hipótesis actual (no decisión definitiva)
+## Hipótesis en observación (no decisión definitiva)
 
-La investigación reciente sugiere estudiar una posible capa de **control de evidencia y excepciones para empresas de control de plagas con contratos multi-sede**:
-
-1. Conciliar cronogramas, sedes, contratos y dispositivos.
-2. Detectar visitas vencidas, no ejecutadas o sin evidencia suficiente.
-3. Registrar fecha real, responsable, hallazgo, fotos, firma y documento emitido.
-4. Relacionar reclamos/incidentes con visitas y acciones correctivas.
-5. Señalar reclamos repetidos, vencidos o sin cierre.
-6. Preparar documentación mensual para clientes institucionales y auditorías.
-7. Exportar datos limpios sin obligar a reemplazar el CRM/FSM existente.
-
-Esto es una hipótesis de investigación, no un producto aprobado. ServiCentral ya ofrece CRM, contratos, rutas, app técnica, documentación, portal, facturación y cobranzas; Auvo y Emplag también cubren partes importantes del flujo. No alcanza con construir una versión reducida de lo que ya existe.
+No hay hoy una vertical aprobada. La hipótesis de control de evidencia para empresas de control de plagas y las alternativas evaluadas en rondas posteriores no alcanzaron todavía evidencia suficiente de brecha competitiva y disposición a pagar. Ninguna debe tratarse como producto seleccionado.
 
 ## Evidencia y límites
 
