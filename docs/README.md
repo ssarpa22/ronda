@@ -73,6 +73,7 @@ R21 no tiene documento individual; su investigación está reflejada en el regis
 - [R38 — rendición y documentación en distribuidores](01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)
 - [R39 — conciliación multiempresa y brecha residual](01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)
 - [R40 — operación de guardias y seguridad privada](01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md)
+- [R44 — autoescuelas y academias de conducción](01-rondas/40-49/r44-autoescuelas-y-academias-conduccion.md)
 - [R43 — servicios técnicos y talleres de reparación](01-rondas/40-49/r43-servicios-tecnicos-y-talleres-reparacion.md)
 - [R42 — servicios funerarios y gestión de cementerios](01-rondas/40-49/r42-servicios-funerarios-y-gestion-cementerios.md)
 - [R41 — lavanderías industriales y trazabilidad textil](01-rondas/40-49/r41-lavanderias-industriales-trazabilidad-textil.md)
