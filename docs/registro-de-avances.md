@@ -578,3 +578,24 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. No se estimó TAM, MRR, ahorro ni ROI.
 
 **Documento:** [Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales](vigesimoseptima-ronda-rine-cumplimiento-y-valorizacion-residuos-industriales-argentina-2026-11-29.md).
+
+## 2026-11-29 — Vigésima octava ronda: control de compras y discrepancias entre pedido, recepción y factura
+
+**Trabajo realizado:** revisión de avisos laborales argentinos de Compras y Cuentas a Pagar, normativa ARCA sobre remitos y recepción, casos comerciales de conciliación de facturas y oferta de ERP/AP automation local.
+
+**Hallazgos principales:**
+- Avisos de Grupo Emepa, Farmacias Central Oeste, Sebigus SRL, una empresa industrial de Jáuregui/Luján y Manage Resources describen tareas de órdenes de compra, cotizaciones, control de facturas y remitos, conciliación de proveedores, diferencias y reclamos. Esto confirma trabajo humano en el proceso, no que sea ineficiente ni que exista presupuesto para software adicional.
+- La RG 1415 actualizada de ARCA, modificada por RG 5678/2025, establece documentación del traslado/entrega y contempla la conformidad de recepción para remitos digitales. Es contexto normativo, no prueba de demanda por una solución independiente.
+- FOMO Labs publica un caso de una planta alimenticia con 120 personas y 1.800 facturas mensuales: afirma haber detectado 94 facturas con diferencias por $11,8 millones en un mes, incluyendo diferencias de precio/cantidad y duplicados. Es un caso del propio proveedor, sin verificación independiente del cliente, datos o recuperos; no se extrapola.
+- Flexxus, Tango, Abacus y Corvus publican circuitos de compras, órdenes, recepción, factura y proveedores, incluyendo cotejo de tres vías en varios casos.
+- Opei, FEX/Penta & Uno, SMARTFACTU y Anexa ofrecen automatización documental, lectura de facturas y/o conciliación contra órdenes y remitos. La capa de excepciones también tiene competencia especializada.
+- Mercado Libre publica un flujo propio para comparar oferta, orden y factura y bloquear el pago cuando hay diferencias, señal de que ciertos ecosistemas verticales ya resuelven el problema dentro de su plataforma.
+- No se halló evidencia independiente de una brecha persistente entre ERP y documentos externos, frecuencia de discrepancias en un segmento concreto, pérdidas típicas, recuperación real ni voluntad de pago por una capa adicional.
+
+**Decisión:** NO-GO para un SaaS genérico de compras, órdenes de compra, proveedores o conciliación de tres vías. Mantener sin aprobar la hipótesis de una auditoría transversal de excepciones para empresas medianas con múltiples sistemas/depósitos y alto volumen documental; la competencia existente ya ofrece funciones muy cercanas.
+
+**Próximo paso:** cambiar nuevamente de familia de problemas en la ronda 29. No programar, automatizar ni contactar empresas. Solo reabrir compras si aparece evidencia independiente de una brecha que los ERPs y proveedores de AP automation no cubren.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. Los avisos laborales prueban tareas, no ineficiencia o presupuesto. Los casos de proveedores son claims comerciales, no auditorías independientes. No se estimó TAM, MRR, ROI, ahorro ni recuperos.
+
+**Documento:** [Vigésima octava ronda: control de compras y discrepancias entre pedido, recepción y factura](vigesimoctava-ronda-control-compras-discrepancias-facturas-proveedores-argentina-2026-11-29.md).
