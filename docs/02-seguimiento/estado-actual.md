@@ -2,10 +2,10 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R55 — mandatarios y gestorías del automotor (NO-GO).
+**Último avance:** R56 — software para clínicas y consultorios veterinarios (NO-GO).
 
 ## Decisiones vigentes
-| Mandatarios y gestorías del automotor | NO-GO para SaaS generalista | R55 encontró al menos cuatro productos argentinos con planes/precios y cobertura de trámites, clientes, vehículos, presupuestos, caja, formularios, delegación y portales; SITE/DNRPA ya digitaliza parte del circuito registral. No se probó una brecha residual pagable |
+| Clínicas y consultorios veterinarios | NO-GO para SaaS generalista | R56 encontró al menos 11 sistemas especializados argentinos, nueve con precios públicos, que cubren agenda, historia clínica, vacunas, inventario, caja, facturación, recordatorios, portales y funciones IA. Los dolores de inventario, integraciones y documentación aparecen en foros extranjeros, pero no se validaron localmente ni como brecha pagable |\n| Mandatarios y gestorías del automotor | NO-GO para SaaS generalista | R55 encontró al menos cuatro productos argentinos con planes/precios y cobertura de trámites, clientes, vehículos, presupuestos, caja, formularios, delegación y portales; SITE/DNRPA ya digitaliza parte del circuito registral. No se probó una brecha residual pagable |
 | Área | Decisión | Motivo |
 |---|---|---|
 | Bolsas de cargas y marketplace genérico de retornos | NO-GO | Problema real, pero abundan operadores y existen barreras de liquidez y confianza |
@@ -24,7 +24,16 @@
 | Alquiler de equipamiento médico domiciliario | NO-GO para SaaS generalista de alquileres | FLAP publica un módulo argentino específico para equipamiento médico que cubre unidades, disponibilidad por período, entregas, devoluciones, pendientes, daños y cobros; suites DME/HME internacionales cubren procesos más profundos. No se demostró una brecha local pagable en mantenimiento/sanitización o conciliación con financiadores |
 | Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
 
-## Última investigación: R55
+## Última investigación: R56
+R56 investigó software para clínicas y consultorios veterinarios. Un comparador sectorial releva 11 sistemas argentinos, nueve con precios publicados. Entre ellos GVET (ARS 15.000–20.000/mes), Aturna VET (gratis–ARS 120.000/mes), MASCOTia (ARS 20.000–30.000), NALIX (ARS 20.000), Vet 360iA (gratis–ARS 49.000), VetApp (ARS 29.999–119.000) y VetPanel (ARS 50.000–80.000). La oferta cubre agenda, historias, vacunas, stock, caja, ARCA, recordatorios, portal de tutores y asistentes IA.
+
+**Decisión:** NO-GO para otro SaaS generalista veterinario. Hay competencia local intensa. Problemas de integraciones, inventario, reportes y documentación aparecen en testimonios internacionales, pero no se validaron como brecha repetida ni pagable en Argentina. La documentación por voz integrada al PIMS queda como hipótesis no validada, no como GO.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R56 — software para clínicas y consultorios veterinarios](../01-rondas/40-49/r56-software-veterinarias.md).
+
+## Investigación anterior: R55
 R55 investigó software para mandatarios y gestorías del automotor. La DNRPA mantiene SITE y un portal específico para mandatarios. Se encontraron Argestor (ARS 24.900–49.900/mes), Gestor AR (ARS 39.900/mes o ARS 379.900/año), Gestoría Automotor (ARS 15.999–49.999/mes) y Autoforms (planes anuales por volumen). Multita ofrece una herramienta complementaria de consulta/cotización de multas desde ARS 49.000/mes. Las funciones cubren trámites, clientes, vehículos, formularios, presupuestos, liquidaciones, caja, delegación, WhatsApp y portal.
 
 **Decisión:** NO-GO para otro SaaS generalista de gestorías automotoras. No se encontró una brecha residual con evidencia independiente de repetición y disposición a pagar. Los precios prueban oferta, no ventas ni retención.
