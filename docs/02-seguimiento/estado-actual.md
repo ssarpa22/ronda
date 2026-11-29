@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R49 — alquiler de equipamiento médico domiciliario (NO-GO).
+**Último avance:** R50 — mantenimiento y recarga de extintores (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -19,6 +19,7 @@
 | Control de plagas y fumigación | NO-GO para SaaS genérico | R45 identificó PlagasApp, Emplag, Auvo, AteneaSoft y otros productos que cubren certificados, recurrencias, rutas, productos/dosis, evidencia y portales; no se probó una brecha actual |
 | Residuos patogénicos/peligrosos | NO-GO para SaaS generalista de manifiestos, trazabilidad y retiros | GBA ya dispone de manifiestos electrónicos, validación/cierre, certificados y lotes; SIMEL cubre residuos peligrosos bajo Ley 24.051; existen soluciones privadas de operación/portal |
 | Cooperativas de agua potable | NO-GO para ERP/SaaS generalista, lectura móvil o portal | R47 encontró múltiples proveedores argentinos que cubren socios, medidores, lecturas, facturación, cobranza, contabilidad, reclamos y autogestión; no se demostró una brecha repetida ni disposición a pagar por otra solución |
+| Mantenimiento y recarga de extintores | NO-GO para SaaS generalista de talleres | SIGEX Evolution y SIGEX Web son productos argentinos especializados para empresas pequeñas, medianas y grandes; cubren taller, trazabilidad, PH, repuestos, sustitutos, QR, vencimientos, controles, logística, reportes, certificados y facturación. No se demostró brecha residual pagable |
 | Alquiler de equipamiento médico domiciliario | NO-GO para SaaS generalista de alquileres | FLAP publica un módulo argentino específico para equipamiento médico que cubre unidades, disponibilidad por período, entregas, devoluciones, pendientes, daños y cobros; suites DME/HME internacionales cubren procesos más profundos. No se demostró una brecha local pagable en mantenimiento/sanitización o conciliación con financiadores |
 | Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
 
@@ -152,3 +153,20 @@ R49 investigó empresas que alquilan equipamiento médico domiciliario e institu
 **Límites:** investigación secundaria; no hubo entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. No se propone MVP.
 
 Documento: [R49 — alquiler de equipamiento médico domiciliario](../01-rondas/40-49/r49-alquiler-equipamiento-medico-domiciliario.md).
+
+
+## Última investigación: R50
+
+R50 investigó empresas argentinas de mantenimiento y recarga de extintores.
+
+**Demanda del servicio:** IRAM informa presencia de su sello en más de 85 talleres; el GCBA mantiene un registro público de habilitados. Licitaciones nacionales y provinciales de 2026 compran mantenimiento, control, recarga y pruebas hidráulicas. Esto demuestra demanda del servicio técnico, no demanda de software.
+
+**Competencia local decisiva:** SIGEX declara más de 15 años en el mercado y ofrece SIGEX Evolution para empresas medianas/grandes y SIGEX Web online para pequeñas. Sus funciones incluyen trazabilidad por extintor, taller, PH, repuestos, sustitutos, QR/barcode, vencimientos, controles, logística, certificados, reportes y facturación. Publica testimonios de empresas argentinas y afirma cubrir más de 100 empresas en Latinoamérica; son claims propios, no auditados.
+
+**Competencia internacional:** FireInspected, FireProof, Inspect Point, Uptick, BuildingReports y GaugeRoute. FireInspected publica planes desde USD 49/mes y FireProof desde USD 49/mes según inventario.
+
+**Decisión:** NO-GO para SaaS generalista de talleres de extintores. SIGEX ya segmenta pequeñas y grandes empresas y cubre el núcleo funcional. No se encontró una brecha independiente y pagable en móvil/offline, interoperabilidad o activos de protección contra incendios.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros. Los importes de licitaciones son por servicios, no software.
+
+Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r50-mantenimiento-recarga-extintores.md).
