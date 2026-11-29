@@ -26,7 +26,7 @@
 
 - [R61 — software para operadores de turismo estudiantil y viajes de egresados](01-rubros/13-turismo-y-viajes/r61-software-turismo-estudiantil-argentina.md) — NO-GO.
 
-- [R64 — software de gestión para ópticas](01-rubros/15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md) — NO-GO.
+- [R65 — software para laboratorios dentales](01-rubros/05-salud-y-ciencias-de-vida/r65-software-laboratorios-dentales-argentina.md) — NO-GO.\n- [R64 — software de gestión para ópticas](01-rubros/15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md) — NO-GO.
 - [R62 — software de gestión para playas de estacionamiento y cocheras](01-rubros/14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md) — NO-GO.
 
 ## Archivo histórico
