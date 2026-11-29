@@ -104,3 +104,55 @@ No hay todavía evidencia pública suficiente de insatisfacción sistemática co
 ## Límites de evidencia
 
 Investigación secundaria. No se contactó a empresas ni proveedores; no hubo entrevistas, pilotos, clientes, pagos ni acceso a registros privados. Las capacidades de los competidores se describen según sus propios sitios; no se verificó su calidad en producción. Los casos regulatorios y de pérdidas son casos específicos, no tasas sectoriales. No se estimó TAM, MRR, ROI, ahorro ni recupero. Desarrollo continúa bloqueado hasta superar los gates de validación comercial definidos en el proyecto.
+
+
+## Ampliación de enfoque: PyMEs, flotas regionales y brecha de adopción
+
+La observación del proyecto es válida: la oferta visible para grandes empresas no demuestra que una pequeña distribuidora, un transportista regional o un frigorífico familiar conozca esas herramientas, pueda pagarlas o esté bien atendido por ellas. El análisis debe distinguir **existencia de producto**, **conocimiento del comprador**, **accesibilidad**, **adopción efectiva** y **calidad de ejecución**.
+
+### Evidencia nueva de adopción tecnológica en PyMEs alimentarias
+
+La revista oficial *Alimentos Argentinos* N.º 85 (diciembre de 2025), en el artículo “Competitividad 4.0 en pymes alimentarias”, afirma que el 99% de la estructura productiva de alimentos y bebidas está formada por micro, pequeñas y medianas empresas. Como ejemplos de digitalización práctica propone sensores con datalogger y alarmas por email/WhatsApp, termómetros Bluetooth con reporte semanal, Excel/Google Sheets, mantenimiento con calendarios compartidos y ruteo con Google Maps. También enumera como barreras el costo inicial, la escasez de talento digital, la conectividad y culturas organizacionales poco innovadoras. El programa público-privado citado capacitó a más de 90 PyMEs.
+
+Fuente:
+- https://alimentosargentinos.magyp.gob.ar/HomeAlimentos/difusion-y-publicaciones/Revistas/AA_85.pdf
+
+Interpretación: existe una brecha de implementación y capacidades en parte del universo PyME. El artículo no mide cuántas empresas usan cada herramienta ni demuestra que desconozcan proveedores comerciales; sus ejemplos son recomendaciones y no una encuesta de adopción.
+
+### Evidencia nueva en transporte de cargas
+
+El Índice de Digitalización del Transporte (IDT) 2026 de Avancargo informa 378 respuestas de empresas vinculadas al transporte terrestre argentino. Según el reporte:
+- Para asignación de viajes, 31,0% declaró proceso manual y 51,0% Excel/WhatsApp; solo 13,5% indicó TMS/SaaS.
+- Para documentación de choferes y flota, 25,8% manual y 46,5% Excel/WhatsApp.
+- Para seguimiento de viajes, 20,6% manual y 40,0% Excel/WhatsApp.
+- El 47,6% declaró flota 100% propia; el propio informe advierte que la composición puede diferir de años anteriores y no prueba una transformación estructural.
+- Los costos fueron señalados como barrera de digitalización por 40,6%, el conocimiento por 35,7% y la incertidumbre económica por 33,6%.
+- El 37,3% no había pensado cuánto tiempo ahorraría automatizando procesos.
+- El 49,7% señaló viajes vacíos como principal preocupación operativa; 22,2% seleccionó rentabilidad y costos por viaje como el proceso con mayor potencial económico de automatización.
+
+Fuente:
+- https://reportes.avancargo.com/idt-2026
+
+**Limitación importante:** Avancargo es un actor comercial del sector que ofrece servicios logísticos y SaaS; la muestra es de 378 respuestas, no se debe asumir que representa estadísticamente a todas las empresas ni que todos los respondentes son micro o pequeñas flotas. Aun así, el reporte ofrece una señal directa de procesos que siguen resolviéndose con Excel y WhatsApp y de barreras de costo/conocimiento. No demuestra que una solución nueva vaya a venderse.
+
+### Consecuencia para la investigación
+
+No debemos limitar la oportunidad a empresas farmacéuticas reguladas ni a corporaciones con departamentos de calidad. Se amplía la exploración a:
+- transportistas de cargas generales con flotas pequeñas y medianas;
+- transportistas refrigerados y distribuidores regionales;
+- frigoríficos, cámaras de frío y comercios alimentarios con depósitos;
+- PyMEs alimentarias que elaboran, almacenan o distribuyen productos refrigerados;
+- droguerías pequeñas y operadores logísticos regionales, sin asumir que todos tienen el mismo proceso de compra o regulación.
+
+No se debe asumir que un transportista de cargas generales necesita cadena de frío. El IDT sirve para demostrar brecha digital en el sector transporte; la oportunidad de frío debe validarse separadamente en los subsegmentos que efectivamente transportan productos refrigerados.
+
+### Nueva pregunta de investigación
+
+En lugar de preguntar solo “¿qué software compite con nosotros?”, preguntar:
+1. ¿Qué tamaño de empresa puede contratar hoy estas soluciones sin hardware, consultoría o contratos empresariales costosos?
+2. ¿Qué proceso se sigue haciendo por WhatsApp/Excel incluso cuando existen productos especializados?
+3. ¿Qué entiende el dueño como pérdida: viajes vacíos, merma, combustible, horas administrativas, multas, reclamos o mercadería rechazada?
+4. ¿Qué puede implementarse en una tarde y empezar a aportar valor sin cambiar todo el sistema del negocio?
+5. ¿Qué canales de llegada ya usa ese comprador: talleres de frío, proveedores de sensores, cámaras empresarias, contadores, distribuidores de repuestos, aseguradoras o asociaciones sectoriales?
+
+**Actualización del veredicto:** CONTINUAR INVESTIGANDO. La brecha de adopción en PyMEs y transporte aporta una señal comercial mucho más interesante que la mera lista de proveedores. Todavía falta conectar esa brecha con un dolor específico, presupuesto, comprador y un segmento accesible. No aprobar producto ni descartar por competencia.
