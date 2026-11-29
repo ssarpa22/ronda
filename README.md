@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** las hipótesis industriales END, contables, consorcios, limpieza tercerizada y RMA genérico no mostraron una brecha defendible con evidencia suficiente. Continuar comparando sectores; no desarrollar todavía.  
+> **Decisión actual:** las hipótesis industriales END, contables, consorcios, limpieza tercerizada, RMA genérico y conciliación B2B no mostraron una brecha defendible. La auditoría independiente de liquidaciones de granos queda como hipótesis a investigar, no como producto aprobado. No desarrollar todavía.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 23 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 24 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -71,6 +71,6 @@ Estas fuentes prueban que ciertos procesos pueden ser complejos y que existe com
 
 ## Próxima meta
 
-La hipótesis industrial END no superó la investigación secundaria. Limpieza tercerizada y RMA B2B tampoco mostraron una brecha defendible frente a la competencia. La selección de vertical sigue abierta. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La hipótesis industrial END, limpieza tercerizada, RMA genérico y conciliación B2B no superaron la investigación secundaria. El control independiente de liquidaciones de granos mostró señales de dolor económico y una oferta de auditoría a resultado, pero también competencia existente y ninguna prueba independiente de adopción o recuperos. Sigue siendo una hipótesis, no una vertical seleccionada. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
