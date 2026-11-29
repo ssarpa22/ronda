@@ -410,3 +410,23 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no se contactó a empresas ni se verificaron ventas/adopción de los portales. Los claims son autodeclarados. El pliego ENERFE es un caso contractual particular; no se generaliza a toda la industria. Sin entrevistas, pilotos ni pagos.
 
 **Documento:** [Decimoctava ronda: portales END e intercambio de informes](decimoctava-ronda-portales-end-intercambio-informes-cierre-documental-2026-11-29.md).
+
+
+## 2026-11-29 — Decimonovena ronda: comprobar el flujo multi-proveedor END
+
+**Trabajo realizado:** revisión de pliegos de GNEA, ENERFE/Litoral Gas y ECOGAS; casos públicos de END en obras argentinas; capacidades de laboratorios y prestadores.
+
+**Hallazgos principales:**
+- Los pliegos confirman que los contratistas deben entregar informes END, certificados, mapas de soldadura y otros registros, y que la inspección revisa documentación emitida por proveedores.
+- El pliego ENERFE/Litoral Gas 2025 establece que el contratista contrate equipos radiográficos y operadores, y entregue permisos, certificaciones, informes y placas clasificadas.
+- El caso del Gasoducto Néstor Kirchner identifica a ENOD como responsable de END y registra 45.378 soldaduras radiografiadas por sus operarios. Esto muestra que una obra de gran escala puede concentrar el trabajo en un proveedor.
+- Se identificaron capacidades propias en proveedores como INFA y servicios técnicos del INTI; existe un ecosistema de prestadores, pero no prueba que varios intervengan en cada obra.
+- No se encontró evidencia independiente de que contratistas argentinos concilien rutinariamente informes de varios laboratorios/portales, de costos atribuibles a esa tarea, de rechazos por fragmentación ni de disposición a pagar por un agregador.
+
+**Decisión:** NO-GO provisional para construir un agregador/preauditor multi-proveedor END. La línea industrial documental queda en pausa/candidata a descarte. La obligación documental es real, pero la oportunidad de software no está demostrada.
+
+**Próximo paso:** dejar de profundizar esta microhipótesis y volver a comparar sectores con señales más directas de dolor y compradores. No programar, automatizar ni contactar empresas sin autorización explícita.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. La ausencia de testimonios públicos no demuestra inexistencia del problema, pero sí insuficiencia de evidencia para invertir en un MVP.
+
+**Documento:** [Decimonovena ronda: evidencia del flujo multi-proveedor END](decimonovena-ronda-multiproveedor-end-y-validacion-del-dolor-2026-11-29.md).
