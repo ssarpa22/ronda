@@ -1330,4 +1330,18 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R64 — software de gestión para ópticas](../01-rubros/15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md).
-\n\n## 2026-11-29 — R65: software para laboratorios dentales en Argentina\n\n**Pregunta:** ¿existe una brecha operativa repetida y pagable para un nuevo SaaS B2B dirigido a laboratorios dentales/protésicos?\n\n**Evidencia de problemas:** documentos académicos públicos de UdeSA contienen entrevistas y análisis cualitativos que describen pedidos recibidos por WhatsApp, órdenes con información incompleta, cambios de último momento, planillas caseras, demoras logísticas y retrasos de cobranza. La muestra es acotada y no representativa; no permite estimar prevalencia ni disposición de pago.\n\n**Competencia identificada:** AlGest, Soluciones FE, ROMA, Denteo Lab, MOLAB, CinloLabs, Fabrikdent y LabPocket. Sus sitios publican cobertura de órdenes, portales, trazabilidad, producción por etapas, técnicos internos/externos, materiales, costos, cuentas corrientes, cobranza y archivos digitales. Precios visibles desde ARS 25.000/mes y USD 49/mes en algunos productos. Son declaraciones de proveedores, no ventas verificadas.\n\n**Decisión:** NO-GO para otro sistema integral. Las brechas detectadas ya aparecen cubiertas por proveedores verticales; no se halló una brecha residual repetida con presupuesto verificable.\n\n**Límites:** investigación secundaria, sin contactos ni entrevistas propias, demos, pruebas, pilotos, clientes o pagos. No se estimaron TAM, MRR, ROI ni ahorros.\n\n**Documento:** [R65 — laboratorios dentales](../01-rubros/05-salud-y-ciencias-de-vida/r65-software-laboratorios-dentales-argentina.md).\n
+
+
+## 2026-11-29 — R65: software para laboratorios dentales en Argentina
+
+**Pregunta:** ¿existe una brecha operativa repetida y pagable para un nuevo SaaS B2B dirigido a laboratorios dentales/protésicos?
+
+**Evidencia de problemas:** documentos académicos públicos de UdeSA contienen entrevistas y análisis cualitativos que describen pedidos recibidos por WhatsApp, órdenes con información incompleta, cambios de último momento, planillas caseras, demoras logísticas y retrasos de cobranza. La muestra es acotada y no representativa; no permite estimar prevalencia ni disposición de pago.
+
+**Competencia identificada:** AlGest, Soluciones FE, ROMA, Denteo Lab, MOLAB, CinloLabs, Fabrikdent y LabPocket. Sus sitios publican cobertura de órdenes, portales, trazabilidad, producción por etapas, técnicos internos/externos, materiales, costos, cuentas corrientes, cobranza y archivos digitales. Precios visibles desde ARS 25.000/mes y USD 49/mes en algunos productos. Son declaraciones de proveedores, no ventas verificadas.
+
+**Decisión:** NO-GO para otro sistema integral. Las brechas detectadas ya aparecen cubiertas por proveedores verticales; no se halló una brecha residual repetida con presupuesto verificable.
+
+**Límites:** investigación secundaria, sin contactos ni entrevistas propias, demos, pruebas, pilotos, clientes o pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R65 — laboratorios dentales](../01-rubros/05-salud-y-ciencias-de-vida/r65-software-laboratorios-dentales-argentina.md).
