@@ -254,3 +254,26 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Documento:** [Undécima ronda: evidencia operativa, auditorías y ServiCentral](undecima-ronda-evidencia-operativa-auditorias-y-servicentral-2026-11-29.md).
 
 **Limitaciones:** no hubo entrevistas, contacto comercial, pilotos ni pagos. Los precios pueden cambiar. Las cifras de ahorro del caso Legion PRECO son afirmaciones comerciales de ServiCentral.
+
+
+## 2026-11-29 — Duodécima ronda: control documental minero y contratistas
+
+**Trabajo realizado:** investigación de ofertas laborales recientes, plataformas de gestión documental, proveedores de servicios administrativos y software orientado a contratistas de minería/Oil & Gas. También se amplió la comparación de limpieza comercial y se revisó adopción real de software en control de plagas.
+
+**Hallazgos principales:**
+- Dos ofertas laborales recientes para Neuquén (ManpowerGroup, 22/11/2026; Halliburton, 19/11/2026) requieren control documental de personal, terceros y vehículos, carga en plataformas como Exactian, Certronic, Auditium, SICOP y Minexus, y seguimiento de documentación pendiente para habilitar ingresos.
+- Exactian publica un caso de Pluspetrol con alrededor de 40.000 recursos gestionados y una problemática previa de correos/documentación dispersa. Sus métricas son claims del proveedor.
+- Se identificaron competidores enfocados en el lado del contratista: DocuControl (planes publicados de US$149/299 mensuales), AptaDoc (San Juan, prueba de 45 días, precio a medida), 1registro (Oil & Gas/minería, piloto acompañado) y Documenta. Exactian es más fuerte en el lado de las operadoras; XPan, Team South y NeXus ofrecen servicios administrados.
+- La posible brecha es un precontrol de habilitación por persona, vehículo, minera, contrato, puesto y fecha, preparando carpetas para distintos portales sin reemplazarlos. Ya hay competencia; no es un mercado vacío.
+- En limpieza, CleanOps muestra un caso argentino de una empresa con cientos de operarios que necesitaba conocer cobertura real de puestos y reemplazos; existen productos como Liberes oClock, Clean Spot Check, CleanTime, GEO y Pulsar que cubren parte de la operación.
+- En control de plagas, Protegel declara usar Emplag; Control AB declara tener software con portal, mapas e informes; SANAM publica procesos MIP detallados. La hipótesis generalista pierde atractivo por competencia y adopción existente.
+
+**Interpretación:** el precontrol documental para pequeñas contratistas de minería/Oil & Gas es el candidato nuevo más específico. Hay trabajo administrativo recurrente y consecuencias económicas visibles (rechazo de ingreso, turno perdido o demora de cobro), pero la competencia especializada es creciente y los datos implican obligaciones fuertes de privacidad y seguridad.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. Investigar tamaño y perfil de contratistas que trabajan para varias operadoras, sistemas actuales y fricciones no resueltas. No programar ni automatizar todavía.
+
+**Criterios de salida:** 5 contratistas confirman independientemente el mismo problema; 3 pilotos con documentación autorizada y minimizada; 2 compromisos de pago para un segundo ciclo; revisión de privacidad, seguridad y límites de responsabilidad.
+
+**Documento:** [Duodécima ronda: control documental minero y contratistas](duodecima-ronda-control-documental-mineria-y-contratistas-2026-11-29.md).
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas ni se verificaron clientes, ventas o retención de los productos. Los avisos laborales muestran tareas demandadas, no disposición de pago. Los claims de plataformas no son auditorías independientes.
