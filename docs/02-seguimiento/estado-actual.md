@@ -8,7 +8,8 @@
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |\n| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
+| R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |
+| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
 | R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
 | R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
 | R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
