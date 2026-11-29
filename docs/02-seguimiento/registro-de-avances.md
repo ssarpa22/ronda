@@ -1183,3 +1183,20 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. El dato de FBA no es censo total; el directorio privado no es registro oficial. Precios y capacidades de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/40-49/r52-laboratorios-analisis-clinicos.md).
+
+
+## 2026-11-29 — R53: profesionales y consultoras de Higiene y Seguridad laboral
+
+**Pregunta:** ¿los profesionales independientes y consultoras argentinas que prestan servicios externos de Higiene y Seguridad tienen una brecha operativa repetida, no cubierta y con presupuesto para un nuevo SaaS?
+
+**Demanda y normativa:** la Resolución SRT 905/2015 define funciones y registros para los Servicios de Higiene y Seguridad y Medicina del Trabajo: relevamientos, mapa y evaluación de riesgos, capacitaciones documentadas, informes periódicos y mantenimiento de registros. La normativa demuestra trabajo documental y operativo, no disposición a comprar software. No se halló un censo público actual fiable del número de profesionales/consultoras que componen el mercado comprador.
+
+**Competencia local:** Favax publica ARS 100.000/mes hasta 10 clientes y ARS 130.000/mes para 11–25; otra sección mostró ARS 99.000 promocional. SIGMETRÍA publica ARS 30.000 para profesional, ARS 143.750 para consultora chica y ARS 285.000 para consultora media. Inditia Safe publica ARS 34.900/mes profesional y ARS 79.900/mes estudio. Gister publica ARS 15.900/mes Pro y ARS 29.900/mes Premium. Safety Panel publica planes de USD 120, 300 y 750/mes para consultoras. INTELI Gestión publica desde ARS 129.900/mes. SystemIdea SeH ofrece una suite SaaS para consultoras sin precio público consultado.
+
+**Cobertura:** los productos publican módulos para cartera multiempresa/establecimiento, agenda, visitas, inspecciones, riesgos, mediciones, capacitaciones, EPP, informes, vencimientos, contratos, honorarios, facturación, permisos por profesional, portales de cliente y/o IA. La competencia cubre prácticamente todas las brechas inicialmente consideradas.
+
+**Decisión:** NO-GO para otro SaaS generalista de profesionales y consultoras de Higiene y Seguridad. Hay oferta local profunda con precios publicados y propuestas específicas. No se encontró evidencia independiente de una brecha repetida, no resuelta y pagable. Los precios son señales de monetización intentada, no ventas ni adopción comprobadas.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Claims de producto, clientes y resultados no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R53 — software para profesionales y consultoras de Higiene y Seguridad laboral](../01-rondas/40-49/r53-consultoras-higiene-seguridad.md).
