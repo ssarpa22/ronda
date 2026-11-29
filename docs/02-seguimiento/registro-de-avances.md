@@ -940,3 +940,30 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas propias, pruebas, pilotos, clientes ni pagos. Los casos históricos no prueban prevalencia actual; Reddit es anecdótico; las capacidades y métricas de proveedores son declaraciones comerciales. No se estimó mercado, ingresos, ROI ni ahorro.
 
 **Documento:** [R39 — conciliación multiempresa y brecha residual](../01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md).
+
+
+## 2026-11-29 — R40: operación de guardias y seguridad privada
+
+**Pregunta:** ¿las empresas pequeñas/medianas de seguridad privada tienen una brecha operativa desatendida al coordinar guardias, turnos, reemplazos, asistencia, novedades y evidencia de cobertura?
+
+**Evidencia del proceso comprador:**
+- Auditoría General de la Ciudad de Buenos Aires, informe aprobado el 18/03/2026 sobre el ejercicio 2024: describe planificación de inspecciones, registro de novedades, control de pliegos, verificación física de dotación/puesto/persona y actas. El organismo informó 30 verificadores distribuidos en seis turnos y alrededor de 90 inspecciones diarias. El informe indica que en la muestra de contratación examinada no se habían aplicado multas durante 2024 al momento de la respuesta administrativa. Fuente: https://www.agcba.gov.ar/docs/inf-20260320_2548---Custodia-y-Seguridad-de-Edificios-Publicos-RESOLUCION-N%C2%B0-40.pdf
+- Resolución 732/2007 homologatoria del CCT 507/07: el convenio contempla jornada, turnos y descanso entre jornadas, y casos excepcionales de falta de reemplazo. El encuadre laboral debe verificarse por jurisdicción y convenio aplicable; no se generaliza una regla única. Fuente: https://www.argentina.gob.ar/normativa/nacional/norma-131475/texto
+- Nota de CEMARA (07/07/2025), basada en un informe de Claves 360 no revisado directamente, menciona 2.104 empresas y casi 140.000 trabajadores formales. El dato se conserva como contexto secundario, no como conteo validado ni TAM. Fuente: https://www.cemara.org.ar/blog/novedades-2/el-monitoreo-de-alarmas-en-el-centro-del-mapa-de-la-seguridad-privada-en-argentina-122
+
+**Auditoría competitiva:**
+- Softnik publica RRHH/legajo, fichaje facial/GPS, biometría, habilitaciones por jurisdicción, turnos, alertas de cobertura, rondas, novedades, activos y portal de clientes.
+- Guarnic publica jornadas/asistencia, comparación planificado/ejecutado, rondas QR/NFC/GPS, novedades, cronogramas, órdenes de trabajo y emergencias.
+- CGuardPro publica objetivos, vigiladores, francos, rotaciones, coberturas, asistencia, rondas, bitácora, pase de turno, SOS y portal de cliente.
+- Rondas Pro publica tablero por objetivo, rondas, novedades, reportes, alertas, fichadas y turnos.
+- Trackforce/TrackTik y QR-Patrol publican funciones comparables a nivel internacional. QR-Patrol lista precios desde USD 3,20 por guardia/mes (Base), USD 6,15 (Pro) y USD 11,10 (Gold), sujetos a plan/cantidad.
+
+**Decisión:** NO-GO para software genérico de operación de guardias, turnos, asistencia, rondas o novedades. La necesidad contractual está documentada, pero la competencia vertical es amplia y no se encontró una brecha actual, repetida e independiente que justifique otro sistema.
+
+**Pregunta residual:** auditoría del lado del cliente contratante que administra varias sedes y proveedores de seguridad. No está validada y debe competir con portales de clientes ya ofrecidos por Softnik y CGuardPro.
+
+**Siguiente paso:** cerrar la formulación genérica y cambiar de vertical en R41.
+
+**Límites:** investigación secundaria; sin entrevistas propias, pruebas de producto, pilotos, clientes, pagos ni acceso a datos privados. La auditoría pública corresponde a CABA y al ejercicio 2024; la cifra sectorial procede de una nota secundaria; los módulos y problemas mencionados por proveedores son claims comerciales. No se estimó TAM, MRR, ROI, ahorro ni pérdidas evitables.
+
+**Documento:** [R40 — operación de guardias y seguridad privada](../01-rondas/40-49/r40-operacion-guardias-seguridad-privada.md).
