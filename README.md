@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 29 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 30 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -60,6 +60,7 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 - [Vigésima quinta ronda: auditoría independiente de liquidaciones, competencia y validación](docs/vigesimoquinta-ronda-auditoria-liquidaciones-granos-competencia-validacion-2026-11-29.md)
 - [Vigésima sexta ronda: gestión de turnos, patios y esperas de camiones](docs/vigesimosexta-ronda-gestion-turnos-patios-espera-camiones-argentina-2026-11-29.md)
 - [Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales](docs/vigesimoseptima-ronda-rine-cumplimiento-y-valorizacion-residuos-industriales-argentina-2026-11-29.md)
+- [Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico](docs/trigesima-ronda-inspecciones-certificaciones-mantenimiento-periodico-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -76,6 +77,6 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 
 ## Próxima meta
 
-La auditoría independiente de liquidaciones de granos, la gestión genérica de patios/turnos de camiones y el SaaS genérico de cumplimiento RINE no superaron el umbral para seleccionar una vertical. RINE tiene una obligación regulatoria nueva, pero el Estado ya ofrece sistemas y hay consultoras privadas especializadas. La ronda 28 descartó el SaaS genérico de compras y conciliación: Flexxus, Tango, Abacus, Corvus y herramientas de automatización como Opei, FEX y SMARTFACTU ya cubren el flujo o partes relevantes. La hipótesis de auditoría transversal de excepciones entre sistemas queda sin validar. La ronda 29 descartó el SaaS genérico TEM, control de líneas, auditoría de facturas y gestión amplia de gasto tecnológico: Nexserver, Aforar, Cloudbeach y proveedores SAM/FinOps ya ofrecen servicios o productos muy cercanos. No se identificó una brecha desatendida. La ronda 30 debe cambiar de familia de problemas y buscar pérdidas económicas verificables, compradores privados identificables y brechas no cubiertas. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La auditoría independiente de liquidaciones de granos, la gestión genérica de patios/turnos de camiones y el SaaS genérico de cumplimiento RINE no superaron el umbral para seleccionar una vertical. RINE tiene una obligación regulatoria nueva, pero el Estado ya ofrece sistemas y hay consultoras privadas especializadas. La ronda 28 descartó el SaaS genérico de compras y conciliación: Flexxus, Tango, Abacus, Corvus y herramientas de automatización como Opei, FEX y SMARTFACTU ya cubren el flujo o partes relevantes. La hipótesis de auditoría transversal de excepciones entre sistemas queda sin validar. La ronda 29 descartó el SaaS genérico TEM, control de líneas, auditoría de facturas y gestión amplia de gasto tecnológico: Nexserver, Aforar, Cloudbeach y proveedores SAM/FinOps ya ofrecen servicios o productos muy cercanos. No se identificó una brecha desatendida. La ronda 30 comparó ascensores, extintores/IFCI y aparatos sometidos a presión. Encontró obligaciones recurrentes y contratación pública, pero también sistema oficial digital en CABA y software vertical (Elevar App, Ascento, SIGEX, GEMA) o sistemas provinciales. No se identificó una brecha defendible: NO-GO para productos genéricos. La ronda 31 debe cambiar de dominio y buscar pérdidas económicas observables, comprador privado identificable y cobertura competitiva menor. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
