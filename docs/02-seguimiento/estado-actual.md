@@ -8,7 +8,8 @@
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |\n| R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
+| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
+| R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
 | R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
 | R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
 | R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
