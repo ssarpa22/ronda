@@ -121,3 +121,9 @@ Clubes de barrio, asociaciones deportivas amateur, academias y complejos deporti
 Operadores de turismo estudiantil, agencias de viajes grupales y organización de contingentes.
 
 - [R61 — software para operadores de turismo estudiantil y viajes de egresados en Argentina](13-turismo-y-viajes/r61-software-turismo-estudiantil-argentina.md)
+
+
+## Comercio minorista y estacionamientos
+Operadores de playas de estacionamiento, cocheras comerciales y garages.
+
+- [R62 — software de gestión para playas de estacionamiento y cocheras en Argentina](14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md)
