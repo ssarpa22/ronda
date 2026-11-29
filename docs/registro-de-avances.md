@@ -556,3 +556,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Los testimonios y claims de proveedores no son auditorías independientes. No se estimó TAM, MRR ni ROI.
 
 **Documento:** [Vigésima sexta ronda: gestión de turnos, patios y esperas de camiones](vigesimosexta-ronda-gestion-turnos-patios-espera-camiones-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales
+
+**Trabajo realizado:** revisión de la Resolución 60/2026 y 181/2026 de PBA, páginas e instructivos oficiales, sistemas públicos de manifiestos, oferta de consultoras ambientales, plataformas de reciclaje industrial y guía nacional de simbiosis industrial.
+
+**Hallazgos principales:**
+- La Resolución 60/2026 creó el régimen de Residuos Industriales No Especiales (RINE) en PBA, vigente desde el 15/07/2026. Alcanza a establecimientos industriales bonaerenses que generan residuos no incluidos en regímenes especiales, patogénicos o urbanos.
+- El régimen requiere inscripción de generadores, declaraciones juradas y acreditación de gestión mediante certificados de tratamiento, valorización o disposición final. La Resolución 181/2026 complementa el régimen para residuos espejo y uso de RINE como insumo de otro proceso.
+- PBA publica registros, instructivos y sistemas digitales; el régimen articula información con el Legajo Único Electrónico. SIMEL y el catálogo de software público muestran que manifiestos y trazabilidad ya tienen infraestructura estatal en otros regímenes.
+- HIDECA y EQS Solutions comercializan servicios específicos de RINE que incluyen clasificación, inscripción, DDJJ, control de operadores, manifiestos, certificados y seguimiento. Consa ofrece gestión de inscripción/renovación de residuos industriales no especiales; Econsult ofrece asesoramiento ambiental y boletín normativo.
+- La gestión por tonelada, la clasificación incorrecta y la valorización pueden tener impacto económico, pero no se hallaron estudios independientes que cuantifiquen pérdidas, errores, ahorros o disposición a pagar por software.
+- La valorización/simbiosis industrial puede reducir costos cuando hay suficiente volumen y valor y la logística es viable; la guía nacional advierte barreras legales, técnicas, culturales y de confianza.
+- Scrapy Industrial y MetalHub ya ofrecen plataformas de compraventa de materiales reciclables; Reaquila opera en gestión amplia de residuos y economía circular. No se identificó espacio para otro marketplace genérico.
+
+**Decisión:** NO-GO provisional para un SaaS genérico RINE/trazabilidad o marketplace de residuos. La nueva obligación crea trabajo, pero el Estado ofrece sistemas y las consultoras ya comercializan servicios. Mantener como hipótesis no validada un gestor multi-planta o para consultoras, solo si se demuestra que hay fragmentación real que los sistemas oficiales no resuelven.
+
+**Próximo paso:** cambiar de sector en la siguiente ronda, salvo que aparezca evidencia nueva de dolor multi-planta. Buscar pérdidas económicas verificables, comprador privado y brecha competitiva concreta.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a documentos privados. No se estimó TAM, MRR, ahorro ni ROI.
+
+**Documento:** [Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales](vigesimoseptima-ronda-rine-cumplimiento-y-valorizacion-residuos-industriales-argentina-2026-11-29.md).
