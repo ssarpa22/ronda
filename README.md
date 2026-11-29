@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 27 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 28 rondas documentadas | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -76,6 +76,6 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 
 ## Próxima meta
 
-La auditoría independiente de liquidaciones de granos, la gestión genérica de patios/turnos de camiones y el SaaS genérico de cumplimiento RINE no superaron el umbral para seleccionar una vertical. RINE tiene una obligación regulatoria nueva, pero el Estado ya ofrece sistemas y hay consultoras privadas especializadas. La siguiente ronda debe cambiar de familia de problemas y buscar pérdidas económicas verificables, compradores privados identificables y brechas no cubiertas. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La auditoría independiente de liquidaciones de granos, la gestión genérica de patios/turnos de camiones y el SaaS genérico de cumplimiento RINE no superaron el umbral para seleccionar una vertical. RINE tiene una obligación regulatoria nueva, pero el Estado ya ofrece sistemas y hay consultoras privadas especializadas. La ronda 28 descartó el SaaS genérico de compras y conciliación: Flexxus, Tango, Abacus, Corvus y herramientas de automatización como Opei, FEX y SMARTFACTU ya cubren el flujo o partes relevantes. La hipótesis de auditoría transversal de excepciones entre sistemas queda sin validar. La ronda 29 debe cambiar de familia de problemas y buscar pérdidas económicas verificables, compradores privados identificables y brechas no cubiertas. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
