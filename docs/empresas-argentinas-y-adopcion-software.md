@@ -111,3 +111,33 @@ La única vía razonable para continuar es demostrar una brecha concreta en cont
 | Grupo Refri | Caso publicado por proveedor | Operación de mantenimiento en +700 tiendas DIA | No confirma software utilizado |
 | Aviso de empleo | Publicación laboral | Uso requerido de Fracttal One en tareas de mantenimiento | No confirma decisión de compra ni escala |
 | COMPR.AR / Boletín Oficial | Fuentes públicas oficiales | Existencia de contratación de servicios de mantenimiento | No informa software de gestión |
+
+
+## 11. Nuevas señales de prospectos pequeños/medianos (búsqueda ampliada)
+
+Se encontraron cuatro organizaciones que publican abonos o mantenimiento recurrente y podrían servir para estudiar el segmento más pequeño. **No se conoce su software actual ni se verificó su cantidad de contratos**, salvo las métricas explícitamente indicadas.
+
+### MG Zero Ingeniería
+Publica contratos y abonos preventivos para cámaras frigoríficas y refrigeración comercial/industrial. Los abonos incluyen visitas programadas a costo reducido, descuentos de mano de obra y prioridad ante emergencias. También ofrece atención de emergencia 24/7 y contratos adaptados por instalación. Es un encaje directo por tipo de servicio, pero no hay datos públicos sobre tamaño de equipo o cartera.  
+Fuente: https://mgzerosrl.com.ar/servicios/
+
+### RefriFast
+Publica soluciones para empresas, abonos de mantenimiento, climatización y refrigeración comercial (cámaras, heladeras y exhibidoras). Su web declara más de 100 equipos instalados y mantenidos. También ofrece consulta online de garantías mediante DNI o email. Es una señal interesante de digitalización de posventa, aunque no confirma que el historial de mantenimiento esté en un sistema de gestión ni que los 100 equipos estén bajo abono.  
+Fuente: https://www.refrifast.com.ar/
+
+### Econex SRL
+Declara más de 100 equipos instalados y mantenidos, mantenimiento preventivo por abono y la posibilidad de asignar un técnico fijo una jornada semanal para cumplir un cronograma en empresas. Describe informes técnicos y mantenimiento tercerizado de edificios, además de climatización y refrigeración. Su foco en salud, industria y mantenimiento integral puede llevarla a un segmento más complejo que el MVP previsto.  
+Fuente: https://econex.com.ar/
+
+### Proclimes 235 SRL
+Publica contratos mensuales y abonos preventivos para comercios, oficinas, consorcios, clínicas, restaurantes, galpones e industrias. Ofrece distintos niveles de abono (comercios, oficinas/consorcios e integral), lo que hace relevante estudiar cómo separa alcance, visitas y servicios incluidos. No publica cantidad de técnicos, clientes ni software utilizado.  
+Fuente: https://proclimes.com/
+
+### Otras señales de abonos empresariales
+- Service BGH: https://service-bgh.com.ar/ — ofrece abonos preventivos para empresas, comercios e industrias.
+- Service Goodman: https://www.service-goodman.com.ar/ — publica abonos de mantenimiento para aire acondicionado central y calefacción central.
+- Service Carrier: https://www.service-carrier.com.ar/ — publica abonos preventivos y correctivos para empresas, comercios e industrias.
+- Service York: https://servicek.com.ar/quienes.html — publica abonos para empresas, comercios e industrias.
+- Climargentina: https://www.climargentina.com.ar/ — declara contratos anuales o abonos mensuales para mantenimiento industrial.
+
+**Lectura:** estas páginas demuestran oferta comercial de abonos y potenciales perfiles para entrevistar; no prueban que sean pequeñas, que tengan problemas administrativos ni que compren software. La mejor señal de ajuste inicial sigue siendo encontrar datos concretos sobre tamaño, volumen de contratos y herramientas actuales.
