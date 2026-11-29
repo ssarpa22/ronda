@@ -13,8 +13,20 @@
 | Operación de guardias y seguridad privada | NO-GO para software genérico | R40 encontró necesidad contractual real, pero Softnik, Guarnic, CGuardPro, Rondas Pro y opciones internacionales cubren los flujos centrales |
 | Servicios funerarios y gestión de cementerios | NO-GO para SaaS genérico | R42 identificó suites verticales locales y extranjeras que cubren expedientes, servicios, documentación, planes, cobranzas, cementerios y administración municipal; no se probó una brecha desatendida |
 | Servicios técnicos y talleres de reparación | NO-GO para software genérico | R43 encontró oferta local amplia para órdenes, presupuestos, stock, WhatsApp, facturación, garantías y hasta centros autorizados; no se probó una brecha residual actual |
+| Autoescuelas y academias de conducción | NO-GO para software genérico | R44 identificó al menos nueve ofertas específicas que cubren agenda, packs, instructores, flota, cobros, portales y validación de clases; no se probó una brecha residual |
 
-## Última investigación: R43
+## Última investigación: R44
+R44 investigó autoescuelas y academias de conducción. La Ley 2148 de CABA incluye registros de alumnos, vehículos e instructores, seguro y requisitos de dotación; no se extrapolan esas reglas a otras jurisdicciones. Se identificaron Drivia, Volante by Kopia, 4driving, Vialsys, Digital Nexo, Mi Escuela de Manejo Digital, ManejoTotal, ConduceMax y CEACloud.
+
+**Decisión:** NO-GO para SaaS generalista de autoescuelas, agenda, packs de horas, cobros, portales, flota, vencimientos, validación GPS de clases o CRM. La competencia ya cubre los flujos que parecían diferenciales. Drivia declara 40+ autoescuelas activas; Volante publica ARS 59.000 inicial y ARS 80.000/mes luego; Digital Nexo publica ARS 69.900/mes; estos datos son claims/precios de proveedores, no ventas verificadas.
+
+**Hipótesis residual:** formación profesional o flotas especiales (camiones, colectivos, maquinaria, categorías avanzadas). Sin compradores ni evidencia de un proceso no cubierto; no se aprueba.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R44 — autoescuelas y academias de conducción](../01-rondas/40-49/r44-autoescuelas-y-academias-conduccion.md).
+
+## Antecedente: R43
 R43 investigó talleres de reparación, servicios técnicos de electrónica/electrodomésticos y centros autorizados. Se revisaron la Ley 24.240, un directorio de services oficiales y la oferta de SAT Global, Mendly, STApp, SST 2.5, Nixora, Flicty, Fixtrack, Kontto y Líder Gestión.
 
 **Decisión:** NO-GO para SaaS genérico de órdenes de reparación, seguimiento de talleres, presupuestos, stock, caja, garantías o centros autorizados. La oferta local es amplia; SAT Global publica incluso funciones específicas para centros autorizados, garantías de fabricantes, certificados y expedientes. Mendly publica ARS 39.999/mes y STApp ARS 19.999/mes para sus planes consultados.
