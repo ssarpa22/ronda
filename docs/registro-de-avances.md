@@ -299,3 +299,27 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Documento:** [Decimotercera ronda: tamaño del segmento y competencia documental](decimotercera-ronda-tamano-segmento-y-competencia-documental-2026-11-29.md).
 
 **Limitaciones:** investigación secundaria. No hubo contactos, entrevistas, pilotos ni pagos. Los tamaños de registros no deben convertirse en TAM ni en estimaciones de ingresos. Los claims de competidores no se trataron como ventas verificadas.
+
+
+## 2026-11-29 — Decimocuarta ronda: dossiers de calidad y cierre documental industrial
+
+**Trabajo realizado:** investigación de requisitos contractuales argentinos, avisos laborales QA/QC/document control, servicios profesionales de armado/revisión de dossiers y plataformas EDMS/gestión de obra.
+
+**Hallazgos principales:**
+- La normativa/pliegos de contratación pública y documentos de proyectos de gasoductos, infraestructura ferroviaria y obra en San Juan muestran que la documentación conforme a obra, manuales, certificados de materiales, ensayos, inspecciones, trazabilidad y dossiers pueden ser requisitos formales de recepción o certificación.
+- Una búsqueda de OCA Global (22/11/2026) asigna a un puesto tareas de registrar/codificar documentos, administrar transmittals, mantener master lists y armar dossiers físicos/digitales.
+- Una búsqueda de Trace Group para Bahía Blanca requiere revisar ITP, matrices, certificados, protocolos, Data Books y dossiers de Mechanical Completion/turnover, además de seguir observaciones.
+- SER-IND en San Juan ofrece armado y revisión de dossier/MDR para terceros por hora o proyecto, junto con servicios QA/QC y gestión con EPCM. Esto demuestra que el servicio profesional existe, pero no que haya demanda por una suscripción.
+- Procore, Oracle Aconex, Calidad Cloud y otras herramientas ya cubren almacenamiento, versiones, transmittals, permisos, documentos y flujos de proyecto. Excel/SharePoint + responsable documental y consultores QA/QC son sustitutos adicionales.
+
+**Hipótesis específica a investigar:** preauditor de integridad de dossier por contrato/proyecto que contraste índice y requisitos, detecte faltantes, versiones, firmas, fechas y referencias inconsistentes, y genere lista de observaciones/paquete ordenado. No certificaría técnicamente materiales, soldaduras, ensayos ni cumplimiento normativo; la aprobación queda en manos de profesionales responsables y del cliente.
+
+**Segmentos a investigar primero:** talleres/fabricantes que entregan equipos a minería/O&G; contratistas de piping, montaje y mantenimiento industrial; consultoras QA/QC que producen dossiers para múltiples clientes.
+
+**Decisión:** ITERAR; MVP BLOQUEADO. La evidencia confirma obligaciones y trabajo especializado, pero no cuantifica el dolor, las demoras, el gasto ni la disposición a pagar por software. La próxima ronda debe buscar empresas que producen dossiers repetidamente y evidencia de devoluciones, aceptación tardía, retenciones o reconstrucción documental.
+
+**Gates:** 5 empresas confirman el mismo problema; 3 pilotos con datos autorizados y minimizados; 2 compromisos de pago por un segundo ciclo; revisión de privacidad, seguridad y responsabilidad técnica.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Los pliegos prueban requisitos contractuales, no demanda de software. Los claims comerciales se trataron como autodeclaraciones.
+
+**Documento:** [Decimocuarta ronda: dossiers de calidad y cierre documental industrial](decimocuarta-ronda-dossiers-calidad-cierre-documental-industrial-2026-11-29.md).
