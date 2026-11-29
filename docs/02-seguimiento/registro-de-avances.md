@@ -1164,3 +1164,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Los precios y capacidades de proveedores son declaraciones publicadas, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R51 — laboratorios de calibración metrológica](../01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md).
+
+
+## 2026-11-29 — R52: laboratorios de análisis clínicos y bioquímicos
+
+**Pregunta:** ¿los laboratorios clínicos argentinos tienen una brecha repetida y pagable en LIS, integración de analizadores, resultados, facturación y relación con pacientes/obras sociales?
+
+**Demanda:** FBA informa alrededor de 900 laboratorios acreditados por su PAL en 18 provincias, tras más de 9.000 auditorías desde 1994. No es censo de todos los laboratorios. Cómo lo Mido lista 6.255 registros y advierte que algunos no están verificados o actualizados. CABA y PBA publican trámites y requisitos de habilitación.
+
+**Competencia local:** HÉLIX publica integración HL7/ASTM, analizadores, ManLab/Qualium, FABA/PAMI/IOMA, migración, portal y operación local. BioData/LabWin declara desarrollar software para laboratorios desde 1977 y ofrece flujos administrativos, técnicos, interfaces bidireccionales, control de calidad y productividad. SisLab publica planes anuales de ARS 31.500–37.000/mes y ficha externa de precios mensuales de ARS 34.000–40.000 (03/11/2026), con protocolos, resultados, prácticas, cálculos, informes, WhatsApp y turnos. Control Salud publica un precio histórico de ARS 110.000 válido hasta 31/01/2026, no vigente a la fecha de esta ronda.
+
+**Anatomía patológica:** PathoFlow publica ARS 250.000/mes por laboratorio y cubre ingreso, macroscopía, técnica, diagnóstico, informe, cobranza y estadísticas. Pathology Assistant, Juno y Citorush también publican soluciones específicas.
+
+**Brechas examinadas:** conectividad con analizadores, financiadores, migración, operación offline, seguridad y doble carga. Los proveedores existentes ya cubren las capacidades centrales. No se encontró evidencia independiente de fallas repetidas no resueltas ni disposición a pagar por una alternativa.
+
+**Decisión:** NO-GO para un nuevo LIS/SaaS generalista de laboratorios clínicos argentinos. Hay proveedores locales especializados y opciones económicas para laboratorios pequeños. La existencia de mercado y de acreditaciones no demuestra una brecha de software desatendida.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. El dato de FBA no es censo total; el directorio privado no es registro oficial. Precios y capacidades de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/40-49/r52-laboratorios-analisis-clinicos.md).
