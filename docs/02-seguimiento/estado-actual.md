@@ -1,6 +1,8 @@
 # Estado actual de Ronda
 
-**Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.\n\n**Último avance:** R47 — cooperativas de agua potable (NO-GO).
+**Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
+
+**Último avance:** R47 — cooperativas de agua potable (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -15,7 +17,8 @@
 | Servicios técnicos y talleres de reparación | NO-GO para software genérico | R43 encontró oferta local amplia para órdenes, presupuestos, stock, WhatsApp, facturación, garantías y hasta centros autorizados; no se probó una brecha residual actual |
 | Autoescuelas y academias de conducción | NO-GO para software genérico | R44 identificó al menos nueve ofertas específicas que cubren agenda, packs, instructores, flota, cobros, portales y validación de clases; no se probó una brecha residual |
 | Control de plagas y fumigación | NO-GO para SaaS genérico | R45 identificó PlagasApp, Emplag, Auvo, AteneaSoft y otros productos que cubren certificados, recurrencias, rutas, productos/dosis, evidencia y portales; no se probó una brecha actual |
-| Cooperativas de agua potable | NO-GO para ERP/SaaS generalista, lectura móvil o portal | R47 encontró múltiples proveedores argentinos que cubren socios, medidores, lecturas, facturación, cobranza, contabilidad, reclamos y autogestión; no se demostró una brecha repetida ni disposición a pagar por otra solución |\n| Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
+| Cooperativas de agua potable | NO-GO para ERP/SaaS generalista, lectura móvil o portal | R47 encontró múltiples proveedores argentinos que cubren socios, medidores, lecturas, facturación, cobranza, contabilidad, reclamos y autogestión; no se demostró una brecha repetida ni disposición a pagar por otra solución |
+| Alquiler de baños químicos/sanitarios portátiles | NO-GO para SaaS genérico; localización pendiente de evidencia | R46 encontró suites especializadas internacionales para inventario de unidades, rutas, servicios, facturación y app de campo; no se demostró una brecha argentina |
 
 ## Última investigación: R46
 R46 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
@@ -90,7 +93,21 @@ La competencia vertical es amplia: Softnik, Guarnic, CGuardPro y Rondas Pro publ
 
 **Pregunta residual:** posible auditoría del lado del cliente contratante que administra varias sedes y proveedores de seguridad. No está validada y debe competir con portales de clientes existentes. Próximo paso: cambiar de vertical en R41.
 
-## Última investigación: R47 — cooperativas de agua potable\n\nR47 investigó cooperativas argentinas proveedoras de agua potable. Un relevamiento de UNLP (2022) informó 157 cooperativas en la provincia de Buenos Aires y visitas a 50 localidades; la OCDE publicó una referencia nacional histórica de 1.407 cooperativas basada en SIPH 2016. Estos datos prueban la existencia de prestadores, no un mercado actual direccionable de software.\n\n**Competencia:** SIA Coop, AquaGest, SINAP-ARG, Ñandutí/DeltaTec, CDS Cooperativas, Elim, GestBit SLME, CoopInfo, ADCP y Todosoft publican soluciones específicas para socios, conexiones, lecturas, medidores, facturación, cobranza, contabilidad, reclamos, portales y/o lectura móvil offline. Todosoft publica ARS 40.000/mes por razón social y ARS 10.000 por dispositivo adicional; no se verificaron ventas.\n\n**Decisión:** NO-GO para ERP generalista, padrón/lecturas/facturación/cobranza, app genérica de lectura o portal del socio. La oferta local es amplia y específica. Los problemas de mantenimiento, calidad y continuidad del agua son reales según el relevamiento, pero no se demostró que sean una brecha de software con comprador y presupuesto.\n\n**Brechas residuales:** integración neutral entre apps de lectura y ERPs heredados; migración de datos; mantenimiento predictivo/calidad. No hay evidencia independiente de frecuencia, impacto, bloqueo de adopción o disposición a pagar.\n\n**Límites:** investigación secundaria; UNLP 2022 y OCDE/SIPH 2016 son referencias históricas. Claims de proveedores no auditados. Sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.\n\nDocumento: [R47 — cooperativas de agua potable](../01-rondas/40-49/r47-cooperativas-agua-potable.md).\n\n## Gates para autorizar desarrollo
+## Última investigación: R47 — cooperativas de agua potable
+
+R47 investigó cooperativas argentinas proveedoras de agua potable. Un relevamiento de UNLP (2022) informó 157 cooperativas en la provincia de Buenos Aires y visitas a 50 localidades; la OCDE publicó una referencia nacional histórica de 1.407 cooperativas basada en SIPH 2016. Estos datos prueban la existencia de prestadores, no un mercado actual direccionable de software.
+
+**Competencia:** SIA Coop, AquaGest, SINAP-ARG, Ñandutí/DeltaTec, CDS Cooperativas, Elim, GestBit SLME, CoopInfo, ADCP y Todosoft publican soluciones específicas para socios, conexiones, lecturas, medidores, facturación, cobranza, contabilidad, reclamos, portales y/o lectura móvil offline. Todosoft publica ARS 40.000/mes por razón social y ARS 10.000 por dispositivo adicional; no se verificaron ventas.
+
+**Decisión:** NO-GO para ERP generalista, padrón/lecturas/facturación/cobranza, app genérica de lectura o portal del socio. La oferta local es amplia y específica. Los problemas de mantenimiento, calidad y continuidad del agua son reales según el relevamiento, pero no se demostró que sean una brecha de software con comprador y presupuesto.
+
+**Brechas residuales:** integración neutral entre apps de lectura y ERPs heredados; migración de datos; mantenimiento predictivo/calidad. No hay evidencia independiente de frecuencia, impacto, bloqueo de adopción o disposición a pagar.
+
+**Límites:** investigación secundaria; UNLP 2022 y OCDE/SIPH 2016 son referencias históricas. Claims de proveedores no auditados. Sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
+
+Documento: [R47 — cooperativas de agua potable](../01-rondas/40-49/r47-cooperativas-agua-potable.md).
+
+## Gates para autorizar desarrollo
 1. Cinco empresas confirman el mismo dolor concreto.
 2. Tres pilotos con datos reales y autorización.
 3. Dos compromisos de pago.
