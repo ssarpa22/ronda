@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
-> **Estado:** investigación secundaria ampliada · competencia argentina ampliada · hipótesis en iteración · validación comercial pendiente  
-> **Decisión actual:** continuar evaluando un SaaS vertical para empresas pequeñas de refrigeración comercial y climatización.  
+> **Estado:** investigación comparativa de cinco verticales · selección de nicho pendiente · validación comercial pendiente  
+> **Decisión actual:** no elegir todavía el vertical; comparar control de plagas, limpieza comercial y HVAC antes de validar un nicho.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -56,6 +56,7 @@ La investigación secundaria encontró empresas con abonos preventivos y testimo
 - [Fricciones de contratos y competencia argentina](docs/fricciones-contratos-y-competencia-argentina.md)
 - [Séptima ronda: compradores argentinos y adopción de software](docs/empresas-argentinas-y-adopcion-software.md)
 - [Octava ronda: control de acuerdos y excepciones](docs/octava-ronda-control-acuerdos-y-excepciones.md)
+- [Novena ronda: comparación de cinco verticales](docs/novena-ronda-comparacion-verticales-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
