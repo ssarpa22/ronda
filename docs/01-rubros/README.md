@@ -115,3 +115,9 @@ Empresas de viandas, catering recurrente y comedores corporativos/institucionale
 Clubes de barrio, asociaciones deportivas amateur, academias y complejos deportivos.
 
 - [R60 — software de gestión para clubes deportivos en Argentina](12-deportes-y-clubes/r60-software-gestion-clubes-deportivos-argentina.md)
+
+
+## Turismo y viajes
+Operadores de turismo estudiantil, agencias de viajes grupales y organización de contingentes.
+
+- [R61 — software para operadores de turismo estudiantil y viajes de egresados en Argentina](13-turismo-y-viajes/r61-software-turismo-estudiantil-argentina.md)
