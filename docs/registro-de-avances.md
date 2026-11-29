@@ -44,6 +44,17 @@ Este archivo es la bitácora de referencia. Cada avance debe incluir fecha, evid
 
 **Documentos:** [Investigación de compradores](investigacion-compradores.md) · [Competencia directa](competencia-directa.md).
 
+
+## 2026-11-29 — Cuarta ronda: reseñas externas y fricciones de adopción
+
+**Hallazgo:** Capterra muestra Auvo con 19 reseñas y 4,5/5 en la ficha consultada. Algunas reseñas positivas mencionan adecuación y soporte; otras señalan dificultades de alta masiva de equipos, falta de modalidad para un solo prestador y soporte no disponible 24/7. La muestra es pequeña, internacional y no específica de refrigeración argentina.
+
+**Ofixio:** no se encontraron reseñas independientes suficientes para evaluar satisfacción o retención. Su web declara planes de ARS 14.990 y ARS 29.900 y posicionamiento mobile-first, con plan Business para equipos.
+
+**Interpretación:** la carga inicial de equipos, adopción móvil, contratos y simplicidad son fricciones para investigar. Una reseña aislada no justifica construir una función.
+
+**Decisión:** investigar brechas concretas de onboarding y seguimiento de contratos; mantener bloqueado el MVP. Documento: [Fricciones y reseñas](fricciones-y-resenas.md).
+
 ## Registro de decisiones
 
 | Fecha | Decisión | Estado | Evidencia / motivo |
