@@ -167,3 +167,22 @@ Los enlaces siguientes son puntos de partida que deben reabrirse y verificarse a
 - STApp: https://stapp.com.ar/
 
 **Nota de rigor:** algunas cifras y precios fueron recogidos en la investigación conversacional inicial y deben verificarse en las páginas originales, con fecha y moneda, antes de publicarse o usarse como base de una decisión. No considerar esta lista una auditoría de fuentes.
+
+
+## 12. Séptima ronda: adopción de software en empresas argentinas (2026-11-29)
+
+Se identificaron dos empresas del rubro que declaran utilizar software especializado:
+- Deuma confirma en su web el uso de Protecnus para planificación de trabajos preventivos/correctivos, historial, registros y portal de clientes. https://www.deumasrl.com/
+- SERMAX anuncia Fracttal operativo en sus contratos de servicio y publica métricas de 140 clientes, 14.900 toneladas de refrigeración y 514.000 m² mantenidos. https://www.sermax.com.ar/
+
+Un caso comercial de Protecnus sobre Deuma describe su situación anterior con órdenes en papel, Excel e historiales dispersos; el proveedor afirma reducción de 60% de tareas administrativas y 35% más renovaciones. Son cifras autodeclaradas en un caso de éxito, no auditadas independientemente. https://www.protecnus.com/deuma-con-protecnus-caso-de-exito/
+
+Grupo Refri publica mantenimiento para DIA Argentina en más de 700 tiendas, con seis técnicos y un ejecutivo de cuentas dedicados, pero no se encontró qué software utiliza. https://gruporefri.com/dia-mantenimiento-integral/
+
+También se encontró un aviso laboral argentino que exige usar Fracttal One para registrar tareas de climatización y mantenimiento edilicio. Esto corrobora adopción de software en operaciones locales, no demanda para Ronda.
+
+**Impacto sobre la hipótesis:** la digitalización de mantenimiento ya está adoptada por empresas medianas/grandes y los flujos genéricos están cubiertos. La hipótesis debe enfocarse en contratistas pequeños (2–10 técnicos) que administren abonos preventivos y no estén satisfechos con las alternativas accesibles. Esto sigue sin validación primaria.
+
+**Decisión:** ITERAR; MVP bloqueado. No posicionar Ronda como otra solución general de órdenes, activos, historial y preventivos. Buscar una brecha de gestión de acuerdos que los sistemas existentes no resuelvan y comprobar disposición a pagar.
+
+Ver [séptima ronda: empresas argentinas y adopción de software](empresas-argentinas-y-adopcion-software.md).
