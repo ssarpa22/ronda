@@ -781,3 +781,19 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a registros privados. Las capacidades de proveedores proceden de sus propias páginas. Los casos de ANMAT y Tierra del Fuego son específicos; no se estimó incidencia nacional, TAM, MRR, ROI ni ahorro. Desarrollo continúa bloqueado.
 
 **Documento:** [Trigésima séptima ronda: cadena de frío, pérdidas operativas y calidad de ejecución](trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — R37 ampliación: brecha de adopción en PyMEs y flotas regionales
+
+**Observación metodológica:** no limitar el análisis a soluciones enterprise ni asumir que la existencia de un proveedor significa que el dueño de una flota pequeña, una distribuidora regional o un frigorífico familiar lo conozca, pueda pagarlo o esté bien atendido.
+
+**Evidencia nueva:**
+- La revista oficial Alimentos Argentinos N.º 85 (diciembre de 2025) afirma que el 99% de la estructura productiva de alimentos y bebidas está compuesta por micro, pequeñas y medianas empresas. Propone para ellas soluciones prácticas como sensores/dataloggers con alertas por email/WhatsApp, termómetros Bluetooth con reportes semanales, Excel/Sheets, calendarios compartidos y Google Maps. Enumera barreras de costo inicial, talento digital, conectividad y cultura organizacional. El dato 99% describe la composición productiva, no adopción tecnológica ni mercado accesible.
+- El IDT 2026 de Avancargo recoge 378 respuestas del transporte de cargas argentino. En asignación de viajes, 31% manual y 51% Excel/WhatsApp; solo 13,5% TMS/SaaS. Reporta barreras de costo (40,6%) y conocimiento (35,7%). Avancargo es proveedor comercial del sector y la muestra no debe tratarse como censo ni como representativa sin reservas.
+- La encuesta de Avancargo no permite inferir que esas empresas transporten productos refrigerados; la brecha de adopción general del transporte debe mantenerse separada de la hipótesis de cadena de frío.
+
+**Decisión:** ampliar la investigación de R37 a transportistas pequeños/medianos, distribuidores regionales, PyMEs alimentarias, frigoríficos y cámaras de frío, además de droguerías. Buscar dolor específico, presupuesto, comprador, accesibilidad y canales de llegada. No suponer que todos necesitan la misma solución.
+
+**Interpretación:** la existencia de SaaS especializados no cierra la oportunidad. La pregunta comercial pasa a ser si una solución sencilla, accesible y enfocada puede servir mejor a una empresa que hoy resuelve procesos con chat, planillas y llamadas.
+
+**Documento:** [R37 ampliada: cadena de frío, pérdidas y brecha de adopción](trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md).
