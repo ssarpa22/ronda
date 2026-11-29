@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** investigar dossiers de calidad y cierre documental industrial para talleres/fabricantes y contratistas de montaje. Precontrol documental minero y limpieza comercial siguen como alternativas.  
+ > **Decisión actual:** investigar una última vez el control de conformidad de servicios de limpieza tercerizados. Las hipótesis industriales END, contables y consorcios no se priorizan por falta de brecha defendible o competencia elevada.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -63,6 +63,7 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 - [Decimoséptima ronda: competencia específica en soldadura y END](docs/decimoseptima-ronda-competencia-soldadura-end-2026-11-29.md)
 - [Decimoctava ronda: portales END e intercambio de informes](docs/decimoctava-ronda-portales-end-intercambio-informes-cierre-documental-2026-11-29.md)
 - [Decimonovena ronda: evidencia real del flujo multi-proveedor END](docs/decimonovena-ronda-multiproveedor-end-y-validacion-del-dolor-2026-11-29.md)
+- [Vigésima ronda: comparación entre limpieza, estudios contables y consorcios](docs/vigesima-ronda-comparacion-limpieza-contable-consorcios-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -79,6 +80,6 @@ Estas fuentes prueban que el proceso puede ser complejo y que existe competencia
 
 ## Próxima meta
 
-La hipótesis industrial de preauditoría multi-proveedor END no superó la investigación secundaria: hay requisitos y proveedores externos, pero no evidencia independiente suficiente de multiplicidad habitual, conciliación manual costosa ni disposición a pagar. Pausar esta línea y comparar oportunidades de otros sectores. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+La hipótesis industrial END no superó la investigación secundaria. La comparación de sectores deja limpieza tercerizada como candidata para una última ronda: auditorías públicas documentan problemas de control y conformidad, pero aún falta evidencia de compradores privados, costos y brecha frente a software existente. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
