@@ -31,6 +31,38 @@ Este archivo es la bitácora de referencia. Cada avance debe incluir fecha, evid
 
 **Documento de evidencia:** [Investigación de compradores](investigacion-compradores.md).
 
+
+## 2026-11-29 — Tercera ronda: competidores directos y nuevos prospectos
+
+**Hallazgo crítico:** se identificaron Ofixio y Auvo como competidores directos del concepto original. Ofixio publica funciones para técnicos de refrigeración, historial por equipo, contratos de mantenimiento, visitas, órdenes, presupuestos y cobros, con planes publicados en pesos argentinos. Auvo ofrece una solución más amplia para climatización/refrigeración con planes preventivos por equipo, contratos, órdenes automáticas, QR, informes firmados, modo offline y SLA.
+
+**Consecuencia:** la propuesta inicial de Ronda se superpone con productos existentes. No alcanza con construir CRM + activos + historial + visitas + PDF. La diferenciación debe surgir de una brecha concreta, por ejemplo una operación de menor complejidad/costo o un problema de renovaciones y cumplimiento de acuerdos que las soluciones actuales no resuelvan satisfactoriamente. Ninguna brecha está validada todavía.
+
+**Nuevos prospectos públicos:** Refrigeración de Marco, Aire Rosario, Quatrini, Difatec, Intermec, SN Refrigeraciones, Ozono, Frioxa Industrial, Aire Acondicionado AS, Solvertec, Full Air Service e Instalador Aire. Todos publican servicios recurrentes o preventivos; ninguno fue contactado.
+
+**Decisión actualizada:** mantener bloqueado el desarrollo del MVP. Investigar las brechas reales de Ofixio/Auvo y priorizar empresas pequeñas con contratos preventivos. No asumir que los precios, métricas o claims de los proveedores representan resultados independientes.
+
+**Documentos:** [Investigación de compradores](investigacion-compradores.md) · [Competencia directa](competencia-directa.md).
+
+## Registro de decisiones
+
+| Fecha | Decisión | Estado | Evidencia / motivo |
+|---|---|---|---|
+| 2026-11-29 | Evaluar mantenimiento preventivo vertical | Provisional | Investigación exploratoria y análisis competitivo |
+| 2026-11-29 | Empezar por refrigeración comercial/HVAC | Pendiente de validación | Hipótesis de segmento |
+| 2026-11-29 | No iniciar desarrollo todavía | Activa | Falta evidencia de compradores y pagos |
+| 2026-11-29 | Nombre provisional: Ronda | Provisional | No se comprobó marca ni dominio |
+| 2026-11-29 | Priorizar refrigeración comercial con abonos preventivos | Hipótesis reforzada | Testimonios de propietarios y oferta pública de empresas argentinas; falta contacto directo |
+| 2026-11-29 | No competir como clon de gestión HVAC | Activa | Ofixio y Auvo cubren gran parte del flujo funcional inicial |
+
+## Historial de experimentos
+
+| ID | Experimento | Fecha | Resultado | Decisión |
+|---|---|---|---|---|
+| EXP-001 | Investigación secundaria inicial | 2026-11-29 | Hipótesis de oportunidad elegida | Continuar con entrevistas |
+| EXP-002 | Investigación secundaria de compradores | 2026-11-29 | Testimonios de dolor, prospectos y referencias de competencia; sin validación directa | Ampliar prospectos y buscar señales de compra |
+| EXP-003 | Análisis de competencia directa | 2026-11-29 | Ofixio y Auvo se superponen fuertemente con Ronda; se amplió lista de prospectos | Buscar brecha específica antes de desarrollar |
+
 ## Registro de decisiones
 
 | Fecha | Decisión | Estado | Evidencia / motivo |
@@ -46,7 +78,7 @@ Este archivo es la bitácora de referencia. Cada avance debe incluir fecha, evid
 | ID | Experimento | Fecha | Resultado | Decisión |
 |---|---|---|---|---|
 | EXP-001 | Investigación secundaria inicial | 2026-11-29 | Hipótesis de oportunidad elegida | Continuar con entrevistas |
-| EXP-002 | Investigación secundaria de compradores | 2026-11-29 | Testimonios de dolor, 9 prospectos y referencias de competencia; sin validación directa | Ampliar prospectos y buscar señales de compra |
+| EXP-002 | Investigación secundaria de compradores | 2026-11-29 | Testimonios de dolor, prospectos y referencias de competencia; sin validación directa | Ampliar prospectos y buscar señales de compra |
 
 ## Próxima actualización
 
