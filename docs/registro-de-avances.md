@@ -388,3 +388,25 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no se contactó a empresas ni proveedores; no hay compradores argentinos confirmados, entrevistas, pilotos ni ventas. Los precios son publicados por vendedores, no prueba de ventas. Los avisos laborales prueban tareas, no presupuesto.
 
 **Documento:** [Decimoséptima ronda: competencia específica en soldadura y END](decimoseptima-ronda-competencia-soldadura-end-2026-11-29.md).
+
+
+## 2026-11-29 — Decimoctava ronda: portales END e intercambio de informes
+
+**Trabajo realizado:** revisión de portales de informes y trazabilidad publicados por laboratorios/proveedores argentinos de END y servicios industriales; análisis de pliego ENERFE y oferta laboral QA/QC para identificar consecuencias contractuales y tareas de consolidación.
+
+**Hallazgos principales:**
+- CAEFE Connect/NDT Suite organiza informes por cliente, proyecto y activo, con búsquedas, versiones, permisos, trazabilidad, vencimientos y métricas.
+- Pro Tools Solutions publica portal de clientes con informes firmados, estados e historial por pozo/yacimiento; también NFC para trazabilidad de herramientas.
+- Gamma END ofrece descarga de informes para clientes; SP Inspecciones ofrece verificación/descarga mediante QR y clave; Erloma publica seguimiento de órdenes y documentación. Waiki Service Ops ofrece trazabilidad, custodia, mediciones, informes, firma y portal de cliente sobre Odoo.
+- Por lo tanto, la idea de que los proveedores END argentinos carecen de portales o trazabilidad no es defendible como generalización.
+- El pliego ENERFE (Plan de Gasoductos para el Desarrollo, Santa Fe, 2024) requiere certificados de materiales, pruebas, inspecciones, END y mapas de soldadura para respaldar certificaciones. No certifica trabajos hasta recibir toda la documentación; prevé pago dentro de 60 días corridos desde la aprobación completa. Es evidencia de consecuencia contractual en ese proyecto, no frecuencia sectorial de demoras.
+- Una oferta reciente de revisión QA/QC para Bahía Blanca requiere consolidar observaciones, respuestas, matrices de faltantes, certificados, protocolos y Data Books, usando Excel/Word/PDF/EDMS.
+- Un trabajo académico INTI/UNSAM de 2019 describe el proceso comercial y documental de una pequeña empresa END, pero es histórico y de un solo caso.
+
+**Hipótesis residual:** preauditoría multi-proveedor de entregables de calidad desde el lado del contratista: consolidar archivos provenientes de varios laboratorios/inspectores, relacionarlos con activos/juntas/lotes/paquetes y cotejarlos contra el índice contractual. La existencia de portales individuales no demuestra que el contratista tenga una vista unificada; tampoco demuestra que la necesite o pague por ella.
+
+**Decisión:** ITERAR una última ronda específica para comprobar frecuencia, costo y limitaciones de las herramientas actuales en el flujo multi-proveedor. Si no aparece evidencia independiente, abandonar la línea industrial documental y reasignar la investigación.
+
+**Limitaciones:** investigación secundaria; no se contactó a empresas ni se verificaron ventas/adopción de los portales. Los claims son autodeclarados. El pliego ENERFE es un caso contractual particular; no se generaliza a toda la industria. Sin entrevistas, pilotos ni pagos.
+
+**Documento:** [Decimoctava ronda: portales END e intercambio de informes](decimoctava-ronda-portales-end-intercambio-informes-cierre-documental-2026-11-29.md).
