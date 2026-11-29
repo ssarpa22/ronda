@@ -127,4 +127,9 @@ Operadores de turismo estudiantil, agencias de viajes grupales y organización d
 Operadores de playas de estacionamiento, cocheras comerciales y garages.
 
 - [R62 — software de gestión para playas de estacionamiento y cocheras en Argentina](14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md)
-\n\n## Salud visual y ópticas\nÓpticas independientes y cadenas; recetas, laboratorio, obras sociales, stock y gestión comercial.\n\n- [R64 — software de gestión para ópticas en Argentina](15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md)\n
+
+
+## Salud visual y ópticas
+Ópticas independientes y cadenas; recetas, laboratorio, obras sociales, stock y gestión comercial.
+
+- [R64 — software de gestión para ópticas en Argentina](15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md)
