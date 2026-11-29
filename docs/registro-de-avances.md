@@ -711,3 +711,27 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a expedientes privados. Los datos de escala de ARM, Grant e InsurHub son declaraciones comerciales de sus propios proveedores. La normativa demuestra obligaciones, no pérdidas agregadas ni disposición a pagar. No se estimó TAM, MRR, ROI, ahorro ni recupero.
 
 **Documento:** [Trigésima cuarta ronda: siniestros y recupero de pérdidas empresariales](trigesimocuarta-ronda-siniestros-y-recupero-perdidas-empresariales-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima quinta ronda: control de costos eléctricos y eficiencia energética industrial
+
+**Trabajo realizado:** revisión de la Guía de Eficiencia Energética para PyMEs, regulación ENRE sobre factor de potencia, información de distribuidoras sobre grandes demandas, estudio UBA-CONICET sobre incidencia del gasto eléctrico, declaraciones de IPA sobre cambios de contratación y oferta de plataformas/consultoras argentinas.
+
+**Hallazgos principales:**
+- La guía oficial explica penalizaciones por exceso de potencia contratada y energía reactiva; EDELAR publica transgresiones de potencia, cargos pico y recomendaciones para evitar simultaneidad de maquinaria. El ENRE regula recargos por factor de potencia en EDENOR/EDESUR.
+- EXER Group publicó un caso de una fábrica de plásticos de Lanús que habría pagado ARS 4.596.520 en penalizaciones por coseno phi durante doce meses. Es un caso del proveedor, no una auditoría independiente.
+- El IIEP UBA-CONICET estimó una incidencia media del gasto eléctrico de 1,59% sobre facturación para GUDIs entre 2018 y primer semestre de 2024, con 3.710 empresas relevadas y consumo medio de 290 MWh en 2023. Para PyMEs no residenciales menores a 300 kW informó 1,92% en el primer semestre de 2024. Son datos históricos agregados, no una estimación actual ni evidencia de que un software adicional ahorre esos montos.
+- Hoy Día Córdoba reprodujo declaraciones de IPA sobre facturas que en algunos casos se habrían cuadruplicado y empresas con costos cercanos al doble de lo pactado tras cambios de contratación. No se obtuvo la base primaria del relevamiento.
+- Kit 4.0 incluye BAS-05 Eficiencia Energética para medir y monitorear 2–3 tableros/equipos y el programa contempla cobertura de hasta 50% del valor neto bajo condiciones. No se encontró número público de kits BAS-05 adjudicados o implementados.
+- Competencia: Suministro y Estrategias ofrece auditoría de facturas, contratos, potencia, factor de potencia, seguimiento mensual y honorarios vinculados al ahorro; Powermeter/Powermate ofrece medidores, SaaS y auditoría; Smartsen ofrece hardware + plataforma desde USD 50–70 por equipo/mes; Grupo Nabla/SIGER, AREC/EFIVO y EXER ofrecen monitoreo, análisis e implementación.
+- Los resultados de Nutralmix publicados por Powermeter y los clientes/casos publicados por otros proveedores son claims comerciales; no se tratan como resultados independientes.
+
+**Decisión:** NO-GO para SaaS genérico de monitoreo energético, auditoría automática de facturas, detector aislado de penalizaciones, plataforma multi-sitio de gestión energética o servicio genérico de optimización tarifaria. El dolor económico existe, pero la categoría ya tiene software, hardware, consultoras e integradores con ofertas próximas. No se demostró una brecha ni disposición a pagar por una alternativa nueva.
+
+**Hipótesis residual:** auditoría independiente de facturas y contratos para grupos industriales multi-planta con varios proveedores y mediciones dispersas. No aprobada; Suministro y Estrategias y SIGER ya cubren parte sustancial del flujo y no se encontró evidencia de compradores insatisfechos.
+
+**Próximo paso:** cambiar otra vez de familia de problemas en la ronda 36. Buscar pérdidas verificables por fuentes independientes, comprador privado identificable, señales de pago y menor cobertura de incumbentes. No programar, automatizar ni contactar empresas.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a facturas/contratos privados. Cifras de ahorro y clientes de proveedores son claims propios; los datos UBA-CONICET son históricos; la nota de IPA reproduce declaraciones de la entidad; la existencia de Kit 4.0 no prueba adjudicaciones ni compras efectivas. No se estimó TAM, MRR, ROI ni ahorro.
+
+**Documento:** [Trigésima quinta ronda: control de costos eléctricos y eficiencia energética industrial](trigesimoquinta-ronda-control-costos-electricos-eficiencia-energetica-industrial-argentina-2026-11-29.md).
