@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 37 rondas realizadas; R31 pendiente de documentación en GitHub | Profundizar R37: PyMEs, flotas regionales, brecha de adopción y problemas operativos concretos |
+| Investigación de mercado | 🟡 37 rondas realizadas; R31 pendiente de documentación en GitHub | Profundizar R37: tareas concretas, fricciones de adopción y calidad real de proveedores para flotas chicas y distribución regional |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -66,7 +66,7 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 - [Trigésima cuarta ronda: siniestros y recupero de pérdidas empresariales](docs/trigesimocuarta-ronda-siniestros-y-recupero-perdidas-empresariales-argentina-2026-11-29.md)
 - [Trigésima quinta ronda: control de costos eléctricos y eficiencia energética industrial](docs/trigesimoquinta-ronda-control-costos-electricos-eficiencia-energetica-industrial-argentina-2026-11-29.md)
 - [Trigésima sexta ronda: adicionales, certificados y claims en construcción](docs/trigesimo%20sexta-ronda-adicionales-certificados-claims-construccion-argentina-2026-11-29.md)
-- [Trigésima séptima ronda: cadena de frío, pérdidas operativas y calidad de ejecución](docs/trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md)
+- [Trigésima séptima ronda: cadena de frío, pérdidas operativas y calidad de ejecución](docs/trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md)\n- [R37: contraste competitivo, precios y fricciones para flotas pequeñas y medianas](docs/r37-contraste-competitivo-precios-y-fricciones-flotas-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
@@ -83,6 +83,6 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 
 ## Próxima meta
 
-Las rondas 28–36 descartaron propuestas genéricas en varios sectores, pero no porque la mera existencia de competencia pruebe que no haya oportunidad: el criterio actualizado es encontrar un segmento y una ejecución capaces de superar a las alternativas. R37 investiga cadena de frío y busca brechas verificables en respuesta a incidentes, evidencia, soporte y experiencia real de usuarios. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago. La próxima ronda debe cambiar de familia de problemas y priorizar pérdidas económicas independientes, comprador privado identificable y competencia menos directa. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
+Las rondas 28–36 descartaron propuestas genéricas en varios sectores, pero no porque la mera existencia de competencia pruebe que no haya oportunidad: el criterio actualizado es encontrar un segmento y una ejecución capaces de superar a las alternativas. R37 investiga cadena de frío, flotas regionales y brechas de adopción. La comparación inicial encontró opciones de entrada para flotas pequeñas; la oportunidad, si existe, debe estar en fricciones concretas de uso y ejecución, no en afirmar que no hay software accesible. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago. La próxima ronda debe cambiar de familia de problemas y priorizar pérdidas económicas independientes, comprador privado identificable y competencia menos directa. Antes de autorizar cualquier MVP: 5 empresas con el mismo dolor, 3 pilotos con datos autorizados y 2 compromisos de pago.
 
 **Última actualización:** 2026-11-29.
