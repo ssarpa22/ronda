@@ -471,3 +471,23 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos ni pagos. Las webs de proveedores prueban oferta publicada, no adopción o satisfacción. Los avisos prueban tareas/puestos, no presupuesto de software. No se estimó TAM ni MRR.
 
 **Documento:** [Vigésima segunda ronda: RMA, garantías y devoluciones B2B](vigesimosegunda-ronda-rma-garantias-devoluciones-b2b-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B
+
+**Trabajo realizado:** revisión de avisos laborales argentinos, un caso académico cualitativo de una distribuidora, instrucciones de imputación de pagos y oferta de ERP para mayoristas/distribuidoras.
+
+**Hallazgos principales:**
+- Avisos de Humanset para una distribuidora, Bunge y ManpowerGroup describen conciliación de cuentas corrientes, aplicación de cobranzas, órdenes de pago, retenciones, descuentos por faltantes/roturas/devoluciones, diferencias de precio y coordinación con ventas/facturación.
+- Un trabajo académico de UFLO incluye una entrevista a una distribuidora que recibe planillas Excel diarias de vendedores junto con efectivo/cheques, verifica los montos y luego imputa pagos en su sistema; menciona pagos parciales. Es un caso puntual, no una muestra representativa.
+- Instrucciones de cuenta corriente publicadas por Iturria piden detallar facturas canceladas, descuentos, devoluciones y pagos a cuenta para que ambas partes concilien con la misma imputación.
+- Sistema VS, Manager2, Jazz Gestión, Paikan, Yavu ERP, ALAMO y CONTABILIS publican funciones de cuentas corrientes, cobranzas, imputación, conciliación y/o circuitos integrados para distribuidoras y mayoristas.
+- El microproblema potencial restante serían las excepciones complejas originadas por la contraparte: retenciones, descuentos, devoluciones, pagos parciales, transferencias de terceros y órdenes de pago incompletas. El aviso de Manpower confirma tareas relacionadas, pero no su coste, volumen ni insatisfacción con el ERP.
+
+**Decisión:** NO-GO provisional para un SaaS genérico de conciliación de cuentas corrientes/cobranzas B2B. El trabajo existe, pero la oferta local cubre el flujo básico y no se demostró una brecha defendible, daño económico cuantificado ni voluntad de pago por una capa adicional.
+
+**Próximo paso:** cambiar de familia de problemas y buscar procesos con consecuencias económicas observables, comprador claro y menor cobertura por incumbentes. No programar ni iniciar MVP.
+
+**Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, acceso a datos privados, clientes ni pagos. Avisos laborales prueban tareas, no presupuesto ni insatisfacción. Páginas comerciales prueban oferta publicada, no adopción o satisfacción. No se estimó TAM ni MRR.
+
+**Documento:** [Vigésima tercera ronda: conciliación de cuentas corrientes y cobranzas B2B](vigesimotercera-ronda-conciliacion-cuentas-corrientes-cobranzas-b2b-argentina-2026-11-29.md).
