@@ -1,7 +1,7 @@
 # Ronda — centro de proyecto
 
 > **Estado:** investigación comparativa y validación secundaria en curso · selección de nicho pendiente · validación comercial directa pendiente  
-> **Decisión actual:** ninguna vertical aprobada. Las rondas 31–33 encontraron problemas reales en devoluciones retail, datos maestros y débitos de prestaciones médicas, pero cobertura competitiva directa de Planexware, Mithandir, GS1 DATA.COD/GDSN y sistemas verticales de salud (NexiaSalud, Nexa, Geclisa, RP Sistemas, SIDIS, entre otros). No desarrollar todavía.  
+> **Decisión actual:** ninguna vertical aprobada. Las rondas 31–34 encontraron procesos reales en devoluciones retail, datos maestros, débitos médicos y siniestros empresariales, pero cobertura competitiva directa de Planexware, Mithandir, GS1 DATA.COD/GDSN, sistemas de salud y proveedores de seguros (InsurHub, ARM, Grant, Claims Argentina, entre otros). No desarrollar todavía.  
 > **Regla:** no iniciar desarrollo de producto hasta conseguir evidencia comercial suficiente.
 
 Ronda es un nombre provisional. No se ha comprobado disponibilidad de marca ni dominio.
@@ -14,7 +14,7 @@ Encontrar, validar y construir un negocio de software con ingresos recurrentes, 
 
 | Área | Estado | Próximo paso |
 |---|---|---|
-| Investigación de mercado | 🟡 33 rondas realizadas; R31 pendiente de documentación en GitHub | Comparar nuevas verticales con dolor económico y comprador identificable |
+| Investigación de mercado | 🟡 34 rondas realizadas; R31 pendiente de documentación en GitHub | Comparar nuevas verticales con dolor económico y comprador identificable |
 | Selección de segmento | 🟡 Pendiente | Encontrar una brecha no cubierta por incumbentes |
 | Validación de problema | ⚪ Pendiente | 5 empresas deben confirmar el mismo problema; aún no hay entrevistas |
 | Validación de pago | ⚪ Pendiente | 3 pilotos con datos autorizados y 2 compromisos de pago |
@@ -30,7 +30,7 @@ No hay hoy una vertical aprobada. La hipótesis de control de evidencia para emp
 
 Se encontraron requisitos documentales concretos en pliegos del IOSFA y una auditoría de AGCBA que documenta dispersión de archivos, planillas no normalizadas, problemas de trazabilidad y seguimiento de reclamos en la gestión pública del control de plagas. También se identificó un caso comercial publicado por ServiCentral donde un proveedor de control de plagas habría pasado de Excel/WhatsApp/papel a su sistema.
 
-Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobranzas, liquidaciones de granos, inspecciones, devoluciones de retail, datos maestros y facturación de prestaciones médicas, pero con cobertura competitiva relevante. La ronda 31 encontró fricción en devoluciones/rechazos y notas de débito, pero Planexware y Mithandir cubren partes sustanciales. La ronda 32 confirmó la existencia de trabajo de datos maestros y consecuencias operativas de datos inconsistentes, pero GS1 DATA.COD/GDSN, ERP/WMS, PIM/MDM y portales de canal ya cubren el flujo principal. La ronda 33 confirmó un flujo recurrente de débitos y refacturación de prestaciones médicas; una fuente de Fundación Favaloro informó una magnitud histórica de 5–10% de la facturación en 2020, pero los sistemas médicos y proveedores como NexiaSalud, Nexa, Geclisa, RP Sistemas y SIDIS ya ofrecen módulos relacionados. **Nada de esto prueba** que exista una brecha rentable ni que los compradores pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
+Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobranzas, liquidaciones de granos, inspecciones, devoluciones de retail, datos maestros y facturación de prestaciones médicas, pero con cobertura competitiva relevante. La ronda 31 encontró fricción en devoluciones/rechazos y notas de débito, pero Planexware y Mithandir cubren partes sustanciales. La ronda 32 confirmó la existencia de trabajo de datos maestros y consecuencias operativas de datos inconsistentes, pero GS1 DATA.COD/GDSN, ERP/WMS, PIM/MDM y portales de canal ya cubren el flujo principal. La ronda 33 confirmó un flujo recurrente de débitos y refacturación de prestaciones médicas; una fuente de Fundación Favaloro informó una magnitud histórica de 5–10% de la facturación en 2020, pero los sistemas médicos y proveedores como NexiaSalud, Nexa, Geclisa, RP Sistemas y SIDIS ya ofrecen módulos relacionados. La ronda 34 encontró complejidad documental y plazos en siniestros empresariales y transporte, pero InsurHub Empresas cubre la gestión corporativa de pólizas/activos/siniestros, mientras ARM, Grant y Claims Argentina ofrecen gestión especializada o tercerizada. No se hallaron pérdidas independientes cuantificadas ni una brecha desatendida. **Nada de esto prueba** que exista una brecha rentable ni que los compradores pagarían por Ronda. No se contactó a empresas; no hay entrevistas, pilotos ni pagos.
 
 ## Documentación
 
@@ -63,6 +63,7 @@ Las rondas posteriores encontraron procesos reales en RMA, conciliación de cobr
 - [Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico](docs/trigesima-ronda-inspecciones-certificaciones-mantenimiento-periodico-argentina-2026-11-29.md)
 - [Trigésima segunda ronda: calidad de datos maestros y catálogos](docs/trigesimosegunda-ronda-calidad-datos-maestros-catalogos-argentina-2026-11-29.md)
 - [Trigésima tercera ronda: débitos, rechazos y recupero de prestaciones médicas](docs/trigesimotercera-ronda-debitos-rechazos-recupero-prestaciones-medicas-argentina-2026-11-29.md)
+- [Trigésima cuarta ronda: siniestros y recupero de pérdidas empresariales](docs/trigesimocuarta-ronda-siniestros-y-recupero-perdidas-empresariales-argentina-2026-11-29.md)
 - [Producto, segmento y diferenciación](docs/producto-y-posicionamiento.md)
 - [Plan de validación comercial](docs/validacion-comercial.md)
 - [Roadmap y criterios de salida](docs/roadmap.md)
