@@ -70,7 +70,7 @@ R21 no tiene documento individual; su investigación está reflejada en el regis
 - [R37 — cadena de frío](01-rondas/30-39/r37-cadena-de-frio-y-perdidas-operativas.md)
 - [R37 — competencia y precios de flotas](01-rondas/30-39/r37-ampliacion-competencia-y-precios-flotas.md)
 - [R37 — compradores y bolsas de cargas](01-rondas/30-39/r37-ampliacion-compradores-y-bolsas-de-cargas.md)
-- [R38 — rendición y documentación en distribuidores](01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)
+- [R38 — rendición y documentación en distribuidores](01-rondas/30-39/r38-rendicion-entregas-documentacion-distribuidores.md)\n- [R39 — conciliación multiempresa y brecha residual](01-rondas/30-39/r39-conciliacion-multiempresa-y-brecha-residual.md)
 
 R31 está pendiente de recuperar/publicar como documento individual; el registro conserva el resultado. R37 tiene ampliaciones separadas para no mezclar preguntas y evidencia.
 
