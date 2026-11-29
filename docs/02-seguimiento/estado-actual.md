@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R50 — mantenimiento y recarga de extintores (NO-GO).
+**Último avance:** R51 — laboratorios de calibración metrológica (NO-GO).
 
 ## Decisiones vigentes
 | Área | Decisión | Motivo |
@@ -170,3 +170,20 @@ R50 investigó empresas argentinas de mantenimiento y recarga de extintores.
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros. Los importes de licitaciones son por servicios, no software.
 
 Documento: [R50 — mantenimiento y recarga de extintores](../01-rondas/40-49/r50-mantenimiento-recarga-extintores.md).
+
+
+## Última investigación: R51 — laboratorios de calibración metrológica
+
+**Pregunta:** ¿los laboratorios argentinos de calibración tienen una brecha repetida y pagable en órdenes, lecturas, incertidumbre, patrones, trazabilidad y certificados ISO/IEC 17025?
+
+**Compradores/actividad:** se identificaron laboratorios y servicios públicos de CNEA/LCIM, CIPEM, WIKA Argentina, Testo Argentina y FAdeA. El OAA mantiene un buscador de entidades acreditadas, pero sus 336 resultados totales incluyen distintos esquemas y no representan laboratorios de calibración. Una referencia histórica del Plan Nacional de Calidad mencionó 25 laboratorios de calibración acreditados por OAA y 46 de la entonces Red SAC; no es un censo vigente. En enero de 2026 el Gobierno informó la incorporación/reconocimiento de 58 laboratorios tras la disolución de la Red SAC, sin atribuir ese total exclusivamente a calibración.
+
+**Competencia:** Axiospec publica español, cloud, offline, incertidumbre, certificados, trazabilidad, API, plan gratuito hasta 50 instrumentos y planes pagos de USD 59–399/mes. Calibra Fácil es open source MIT y publica cobertura ISO/IEC 17025, GUM, certificados, firmas, portal y offline; el proyecto declara origen como SaaS usado por laboratorios acreditados brasileños, no verificado independientemente. Calibix publica gestión completa de laboratorios. También existen GAGEtrak, IndySoft, MET/CAL, Beamex CMX, GageList, Qualer y otras suites.
+
+**Brechas examinadas:** localización argentina, transición institucional 2026, integración con equipos y sistemas heredados. No se encontró evidencia independiente de que estas brechas sean repetidas, costosas, no resueltas o presupuestadas.
+
+**Decisión:** NO-GO para SaaS generalista de gestión de laboratorios de calibración metrológica. Los procesos centrales ya están cubiertos y el segmento argentino identificable es especializado y de escala no demostrada. No se identificó dolor desatendido con compromiso de pago.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y claims de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R51 — laboratorios de calibración metrológica](../01-rondas/40-49/r51-laboratorios-calibracion-metrologica.md).
