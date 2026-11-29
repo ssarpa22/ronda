@@ -1238,3 +1238,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios, funciones y claims de uso no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R55 — mandatarios y gestorías del automotor](../01-rondas/40-49/r55-mandatarios-gestorias-automotor.md).
+
+
+## 2026-11-29 — R56: software para clínicas y consultorios veterinarios
+
+**Segmento:** consultorios independientes, clínicas y hospitales veterinarios argentinos.
+
+**Demanda y compradores:** veterinarios independientes, clínicas con recepción/equipos y hospitales con internación, cirugía y laboratorio. El Consejo Profesional de Médicos Veterinarios informó 407 locales auditados en CABA entre enero y abril de 2025, incluidos 174 consultorios y 6 clínicas; no es un censo nacional. Una base comercial basada en Google Maps lista 4.166 registros veterinarios, pero puede estar incompleta/desactualizada y no es fuente oficial.
+
+**Competencia:** comparador sectorial actualizado en octubre/noviembre de 2026 releva 11 sistemas argentinos y nueve con precios publicados. Entre ellos GVET (ARS 15.000–20.000/mes), Aturna VET (gratis–ARS 120.000), MASCOTia (ARS 20.000–30.000), NALIX (ARS 20.000), Vet 360iA (gratis–ARS 49.000), VetApp (ARS 29.999–119.000), VetPanel (ARS 50.000–80.000), IMATEC Vet, SimpleTurno, Veteris y VetSoft. Se identificaron además VetFlow y EasyVet. Funciones declaradas: agenda, historia clínica, vacunas, recetas, inventario, caja, facturación ARCA, recordatorios, portales, multi-sucursal e IA.
+
+**Fricciones públicas:** Reddit contiene testimonios internacionales sobre integración de laboratorios, reportes, inventario, migración y usabilidad de sistemas veterinarios. Un hilo sobre inventario describe conteos manuales en un hospital con varios departamentos; otro sobre documentación menciona carga administrativa y uso de dictado. Son casos y opiniones extranjeras, no prueba de frecuencia ni disposición a pagar en Argentina.
+
+**Brecha hipotética:** documentación clínica asistida por voz integrada al PIMS existente. No se verificó frecuencia local, compatibilidad técnica, demanda ni compromiso de pago. Inventario por departamento e interoperabilidad tampoco se validaron como brechas locales.
+
+**Decisión:** NO-GO para otro SaaS generalista veterinario. Competencia local intensa y cobertura funcional amplia. No desarrollar agenda/HC/stock/caja ni un asistente IA genérico. La herramienta de documentación por voz queda como hipótesis a validar, no como oportunidad GO.
+
+**Límites:** investigación secundaria; sin entrevistas, pruebas, contactos, pilotos, clientes ni pagos. Precios y funciones son declaraciones públicas; claims de usuarios/calificaciones no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R56 — software para clínicas y consultorios veterinarios](../01-rondas/40-49/r56-software-veterinarias.md).
