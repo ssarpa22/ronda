@@ -664,3 +664,26 @@ Se identificaron nuevos candidatos con abonos publicados:
 **Limitaciones:** investigación secundaria; no hubo contactos, entrevistas, pilotos, clientes, pagos ni acceso a datos privados. Claims de GS1 son del proveedor; avisos prueban tareas, no intención de compra; datos FMG miden faltantes, no errores de catálogo. No se estimó TAM, MRR, ROI ni ahorro.
 
 **Documento:** [Trigésima segunda ronda: calidad de datos maestros y catálogos](trigesimosegunda-ronda-calidad-datos-maestros-catalogos-argentina-2026-11-29.md).
+
+
+## 2026-11-29 — Trigésima tercera ronda: débitos, rechazos y recupero de prestaciones médicas
+
+**Trabajo realizado:** revisión de Fundación Favaloro, AMR Gestión, procedimiento de débitos del Hospital de la Baxada, normativa SSS 1743/2024 y mecanismos de integración; revisión de NexiaSalud, Nexa, Geclisa, RP Sistemas, SIDIS, Data.Salud, Logimed, Medical Care SaaS y comparativas de HIS/ERP.
+
+**Hallazgos principales:**
+- Fundación Favaloro publicó en 2020 que los débitos podían representar entre 5% y 10% de la facturación de un prestador. Dato histórico, no extrapolable a 2026 ni a todos los prestadores.
+- AMR Gestión documenta un circuito de facturación, cobranza, análisis de débitos, reclamos, corrección documental y refacturación.
+- El Hospital de la Baxada tiene un procedimiento formal que involucra auditoría médica, comparación con convenios e historia clínica y reclamo ante la obra social cuando un débito es erróneo.
+- La normativa SSS exige trazabilidad de beneficiario, prestación, facturación y documentación; el importe reconocido descuenta débitos. La SSS informó en noviembre de 2026 un plazo máximo de 20 días corridos para que las obras sociales paguen luego de recibir los fondos del mecanismo de integración.
+- La presión financiera general de clínicas y sanatorios está documentada en prensa, pero no se atribuye automáticamente a débitos ni a fallas de software.
+- Competencia directa: NexiaSalud HisMe/CoreMe conecta prestadores y financiadores y ofrece autorizaciones, facturación auditable, auditoría y liquidación; Nexa incluye cuenta corriente con débitos y refacturación; Geclisa, RP Sistemas, SIDIS, Data.Salud y otros sistemas incluyen funcionalidades cercanas. AMR Gestión también demuestra oferta de servicio administrativo.
+
+**Decisión:** NO-GO para SaaS genérico de gestión de débitos, refacturación, conciliación de prestaciones y recupero de obras sociales/prepagas. El problema es real y potencialmente material, pero ya hay cobertura vertical relevante y no se encontró un hueco concreto ni disposición a pagar demostrada.
+
+**Hipótesis residual:** auditoría independiente de débitos complejos que exigen revisar convenio, autorización, historia clínica y liquidación. No aprobada; no hay casos públicos verificables de recupero, recurrencia o pago por un servicio nuevo.
+
+**Próximo paso:** cambiar de sector y familia de problemas; priorizar pérdidas económicas medidas por fuentes independientes, comprador privado identificable y competencia menos directa. Desarrollo continúa bloqueado.
+
+**Limitaciones:** investigación secundaria; no hubo entrevistas, contactos, pilotos, clientes, pagos ni acceso a datos privados. El 5–10% de Favaloro es de 2020. Funcionalidades de competidores se tomaron de sus páginas comerciales. No se estimó TAM, MRR, ROI, ahorro ni recupero.
+
+**Documento:** [Trigésima tercera ronda: débitos, rechazos y recupero de prestaciones médicas](trigesimotercera-ronda-debitos-rechazos-recupero-prestaciones-medicas-argentina-2026-11-29.md).
