@@ -29,6 +29,8 @@ Línea de análisis para detectar procesos cotidianos que microoperadores resuel
 
 ## 4. Rondas completas
 
+- [R55 — mandatarios y gestorías del automotor](01-rondas/40-49/r55-mandatarios-gestorias-automotor.md)
+
 ### Rondas 1–9 — hipótesis inicial y comparación
 - [R08 — control de acuerdos y excepciones](01-rondas/01-09/r08-control-acuerdos-y-excepciones.md)
 - [R09 — comparación de verticales](01-rondas/01-09/r09-comparacion-verticales.md)
