@@ -875,3 +875,21 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Pendiente prioritario:** confirmar jurisdicción, nivel, modalidad, gestión y rol de la docente que originó la idea. La investigación PBA es preliminar hasta esa confirmación.
 
 **Documentación:** [carpeta de oportunidad](../oportunidades/agenda-docente-institucional/README.md).
+
+
+## 2026-11-29 — Auditoría funcional de competencia y brecha de descubrimiento en agenda docente
+
+**Trabajo realizado:** revisión de los sitios de producto de ProfePanel, BRB Educa, Aulix, SInIDE y REDES, sus enlaces a aplicaciones, capturas, tutoriales, manuales, acceso/prueba y precios públicos visibles.
+
+**Hallazgos:**
+- ProfePanel es el competidor directo más concreto para organización docente individual: publica capturas, videos/tutoriales, prueba gratuita de 30 días y plan mensual de ARS 9.499 en la fecha consultada. Declara agenda/eventos, documentos, actas e informes, además de funciones áulicas. Requiere prueba real antes de afirmar calidad.
+- BRB Educa declara once plataformas (diez en producción), con herramientas enlazadas y licencias. No se verificó que compartan identidad, datos, historial o experiencia unificada. La cantidad de plataformas no se toma como indicador de valor.
+- Aulix es una plataforma de gestión institucional con app móvil declarada y propuesta de convenios para escuelas públicas; no se verificó uso interno ni adopción independiente.
+- SInIDE es sustituto público en registros escolares oficiales; REDES es principalmente repositorio/calendario.
+- La observación de que una docente de gestión estatal no conocía estas herramientas abre una hipótesis de brecha de descubrimiento: conocimiento espontáneo, canales de recomendación, confianza y barreras de adopción. Es una señal anecdótica, no evidencia de mercado ni de disposición a pagar.
+
+**Decisión:** CONTINUAR INVESTIGANDO — NO-GO para construir. Probar funcionalmente ProfePanel y herramientas BRB antes de afirmar brechas. Separar calidad de marketing, producto, distribución y adopción. Investigar la brecha de descubrimiento por separado de la brecha funcional.
+
+**Privacidad:** calendario, resoluciones y normas públicas pueden referenciarse; eso no convierte en públicos los legajos, informes identificables ni datos sensibles de menores.
+
+**Documento:** [Auditoría funcional de competencia y brecha de descubrimiento](../oportunidades/agenda-docente-institucional/06-auditoria-competencia-y-descubrimiento.md).
