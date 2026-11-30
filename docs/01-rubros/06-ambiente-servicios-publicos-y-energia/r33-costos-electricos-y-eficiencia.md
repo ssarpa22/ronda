@@ -1,4 +1,4 @@
-# Ronda 35 — Control de costos eléctricos y eficiencia energética industrial en Argentina
+# Ronda 33 — Control de costos eléctricos y eficiencia energética industrial en Argentina
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria completada  
