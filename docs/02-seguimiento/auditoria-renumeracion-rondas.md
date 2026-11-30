@@ -27,7 +27,7 @@ No se crearon rondas ficticias para ocupar esos números. Se compactó la secuen
 | R63 | No documentada; número eliminado |
 | R64–R67 | R61–R64 |
 
-Por lo tanto, la secuencia documentada queda en **64 rondas**.
+Por lo tanto, la secuencia documentada queda en **64 rondas**. En la numeración corregida, **R63 es la investigación de distribuidoras de gas envasado** (antes R66) y **R64 es transporte escolar** (antes R67). La ausencia de la antigua R63 no significa que la nueva R63 esté vacía: las rondas posteriores ocuparon ese lugar al compactarse.
 
 ## R1–R7: trazabilidad inicial
 
@@ -35,7 +35,7 @@ La bitácora registra expresamente las rondas segunda a séptima. La primera cor
 
 ## Repetición del número R37
 
-Se encontraron tres piezas bajo R37: cadena de frío, contraste competitivo/precios de flotas y compradores/bolsas de cargas. El registro las describe como ampliaciones sucesivas de una misma línea de investigación, no como tres rondas independientes. Se conserva todo el material y se renumera el conjunto como **R36** en la secuencia corregida.
+Se encontraron tres piezas de investigación bajo el antiguo R37: cadena de frío, contraste competitivo/precios de flotas y compradores/bolsas de cargas. El registro las describe como ampliaciones sucesivas de una misma línea, no como tres rondas independientes. Se conserva todo el material y se renumera el conjunto como **R35** en la secuencia corregida.
 
 ## Criterio de organización
 
