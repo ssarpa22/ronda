@@ -1,4 +1,4 @@
-# Vigésima primera ronda: auditoría de gasto en telecomunicaciones, cloud y SaaS en empresas argentinas
+# Vigésima octava ronda: auditoría de gasto en telecomunicaciones, cloud y SaaS en empresas argentinas
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria; ninguna oportunidad aprobada  
