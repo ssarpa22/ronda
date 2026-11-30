@@ -1,4 +1,4 @@
-# R55 — software para mandatarios y gestorías del automotor
+# R53 — software para mandatarios y gestorías del automotor
 
 **Fecha:** 2026-11-29  
 **Segmento:** mandatarios matriculados del automotor que trabajan de forma independiente, gestorías con varios mandatarios y agencias que incorporan trámites registrales a su operación.  

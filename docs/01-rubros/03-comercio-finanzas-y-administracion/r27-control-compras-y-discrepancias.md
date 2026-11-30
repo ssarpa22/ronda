@@ -1,4 +1,4 @@
-# Vigésima octava ronda: control de compras y discrepancias entre pedido, recepción y factura
+# Vigésima primera ronda: control de compras y discrepancias entre pedido, recepción y factura
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria; ninguna oportunidad aprobada  

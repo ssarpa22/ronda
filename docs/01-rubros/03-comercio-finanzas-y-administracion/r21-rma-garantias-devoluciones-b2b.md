@@ -1,4 +1,4 @@
-# Vigésima segunda ronda — RMA, garantías y devoluciones B2B en Argentina
+# Vigésima primera ronda — RMA, garantías y devoluciones B2B en Argentina
 
 **Fecha:** 2026-11-29  
 **Estado:** NO-GO provisional para un SaaS genérico de RMA/devoluciones; no se identificó una brecha diferenciada ni disposición de pago independiente.  

@@ -1,4 +1,4 @@
-# Trigésima ronda: inspecciones, certificaciones y mantenimiento periódico en Argentina
+# Vigésima primera ronda: inspecciones, certificaciones y mantenimiento periódico en Argentina
 
 **Fecha:** 2026-11-29  
 **Tipo:** investigación secundaria de oportunidades B2B  
