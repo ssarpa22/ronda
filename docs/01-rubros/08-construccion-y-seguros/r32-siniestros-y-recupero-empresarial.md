@@ -1,4 +1,4 @@
-# Ronda 34 — Gestión de siniestros y recupero de pérdidas empresariales en Argentina
+# Ronda 32 — Gestión de siniestros y recupero de pérdidas empresariales en Argentina
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria completada  
