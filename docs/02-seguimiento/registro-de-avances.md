@@ -1364,3 +1364,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y claims son declaraciones de proveedores, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R66 — software para distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md).
+
+
+## 2026-11-29 — R67: software para empresas de transporte escolar en Argentina
+
+**Pregunta:** ¿existe una brecha operativa repetida, desatendida y con presupuesto para un nuevo software dirigido a transportistas escolares independientes y empresas con flotas y rutas recurrentes?
+
+**Compradores:** titulares de empresas, coordinadores de flota y responsables administrativos. No se encontró un padrón nacional público y consolidado de empresas activas que permita estimar compradores de software.
+
+**Marco:** la Provincia de Buenos Aires define el servicio escolar como traslado de educandos mediante abonos mensuales y regula habilitaciones y fiscalización, con participación municipal según convenios. La AGCBA auditó el circuito porteño de transporte escolar de 2024: en una muestra de 85 partes de recepción definitiva encontró omisiones en remitos y facturas y falta de validación CAE/CAI en 66 legajos; también observó limitaciones de trazabilidad y control operacional. Es evidencia independiente de problemas en contrataciones públicas porteñas, no una muestra representativa de transportistas privados.
+
+**Competencia:** Tu Combi publica ARS 99.900–599.900+/mes según cantidad de combis y ofrece seguimiento, asistencia, app para familias, abonos y pagos; CombiGo publica ARS 87.000–250.000/mes según flota y ofrece alumnos, recorridos, asistencia, calendario escolar, cobranzas, facturación y liquidaciones; miRuta School publica planes de ARS 79.000–115.000/mes con GPS, avisos e historial. También se identificaron ServisX, Busbanz y GeoEscolar, con funciones de rutas, seguimiento, asistencia y comunicación.
+
+**Brechas examinadas:** habilitaciones/documentación, asistencia y trazabilidad, abonos/cobranzas, contratos institucionales y protección de datos de menores. Los competidores directos ya anuncian cobertura de la mayor parte de los procesos. La auditoría pública no demuestra que las empresas privadas tengan una necesidad desatendida ni presupuesto para otro producto.
+
+**Decisión:** NO-GO para otro SaaS integral de transporte escolar. Hay compradores y proveedores comerciales, pero no se encontró una brecha residual repetida con presupuesto verificable.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y funciones son declaraciones de proveedores, no ventas verificadas. La auditoría AGCBA se limita a una muestra de contrataciones públicas de CABA. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R67 — software para empresas de transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/r67-software-transporte-escolar-argentina.md).
