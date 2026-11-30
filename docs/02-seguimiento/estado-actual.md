@@ -8,7 +8,8 @@
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R66 — distribuidoras de gas envasado | NO-GO | El nicho tiene competidores directos que cubren envases, reparto, cobros y operación móvil; no se halló brecha residual con presupuesto verificable. |\n| R65 — laboratorios dentales | NO-GO | Competidores verticales cubren órdenes, trazabilidad, técnicos, materiales, portales, cuentas y cobranza; no se encontró brecha residual pagable. |
+| R66 — distribuidoras de gas envasado | NO-GO | El nicho tiene competidores directos que cubren envases, reparto, cobros y operación móvil; no se halló brecha residual con presupuesto verificable. |
+| R65 — laboratorios dentales | NO-GO | Competidores verticales cubren órdenes, trazabilidad, técnicos, materiales, portales, cuentas y cobranza; no se encontró brecha residual pagable. |
 | R64 — ópticas | NO-GO | Múltiples suites verticales cubren recetas, laboratorio, obras sociales, inventario, caja y ARCA; no se halló brecha residual repetida y pagable. |
 | R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |
 | R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
