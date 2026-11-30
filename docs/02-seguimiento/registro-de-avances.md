@@ -1345,3 +1345,22 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria, sin contactos ni entrevistas propias, demos, pruebas, pilotos, clientes o pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R65 — laboratorios dentales](../01-rubros/05-salud-y-ciencias-de-vida/r65-software-laboratorios-dentales-argentina.md).
+
+
+## 2026-11-29 — R66: software para distribuidoras de gas envasado
+
+**Pregunta:** ¿hay una brecha operativa repetida y pagable para un nuevo SaaS dirigido a distribuidoras argentinas de GLP envasado?
+
+**Compradores y universo:** titulares y administradores de distribuidoras, responsables de depósito, despacho, caja y reparto. Un informe de Jefatura de Gabinete ante Diputados, con datos RNIGLP, registra 376 distribuidores de envases de hasta 45 kg. Es un universo de operadores inscriptos, no un censo de compradores SaaS activos.
+
+**Flujos:** pedidos, rutas, choferes, envases llenos/vacíos por cliente/camión/depósito, precios por zona, cobros en ruta, rendiciones, cuentas corrientes, ARCA y reportes.
+
+**Competencia:** AppDeliveryGas ofrece plan gratuito para un vehículo y plan Empresa a cotizar; Reparto.cloud publica planes ARS 39.999/74.999/99.999 al mes y anuncia trazabilidad, rutas, cobros y pedidos automáticos; Adiasoft ofrece ERP multirrubro configurado para distribuidoras, aunque su página de precios aclara que en Argentina la facturación aún no es fiscal ARCA; XpertoGas y ERPgas muestran cobertura vertical adicional. CualSistema relevó ocho sistemas para distribuidoras en general, cinco con precios verificados, pero no todos son específicos de GLP.
+
+**Brecha examinada:** conciliación de envases, rendición de choferes, offline e integración ARCA. Los proveedores directos ya anuncian cobertura de gran parte de esos flujos. No se halló evidencia independiente de un problema residual repetido y presupuestado.
+
+**Decisión:** NO-GO para otro SaaS integral de distribuidoras de gas envasado. El universo de compradores existe y la categoría tiene oferta comercial, pero no se demostró una brecha desatendida con presupuesto verificable.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y claims son declaraciones de proveedores, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R66 — software para distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md).
