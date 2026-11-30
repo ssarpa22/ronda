@@ -1,4 +1,4 @@
-# R67 — software para empresas de transporte escolar en Argentina
+# R64 — software para empresas de transporte escolar en Argentina
 
 **Fecha:** 2026-11-29  
 **Veredicto:** **NO-GO** para desarrollar otro SaaS integral de transporte escolar.

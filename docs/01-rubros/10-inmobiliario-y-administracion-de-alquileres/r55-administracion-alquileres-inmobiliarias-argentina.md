@@ -1,4 +1,4 @@
-# R57 — Administración de alquileres para inmobiliarias en Argentina
+# R55 — Administración de alquileres para inmobiliarias en Argentina
 
 **Fecha:** 2026-11-29  
 **Rubro:** inmobiliario y administración de alquileres  
@@ -13,7 +13,7 @@ Se separa este segmento de:
 - CRM de captación/venta de propiedades.
 - Administración de consorcios y expensas.
 - Aplicaciones para propietarios particulares que autoadministran una o pocas unidades.
-- Alquiler de equipamiento, ya investigado en R49.
+- Alquiler de equipamiento, ya investigado en R47.
 
 ## 2. Compradores y evidencia de mercado
 
@@ -109,7 +109,7 @@ El dolor operativo existe como señal cualitativa, pero la oferta local es demas
 
 No se descarta todo el rubro inmobiliario. Se descarta esta formulación generalista. Solo tendría sentido reabrir una subhipótesis si aparece evidencia independiente de un flujo específico no resuelto, compradores identificables, frecuencia e impacto, y presupuesto o compromiso de piloto.
 
-**Próxima acción de Ronda:** cambiar de vertical en R58. No desarrollar ni prototipar esta idea.
+**Próxima acción de Ronda:** cambiar de vertical en R56. No desarrollar ni prototipar esta idea.
 
 ## 8. Fuentes y metodología
 

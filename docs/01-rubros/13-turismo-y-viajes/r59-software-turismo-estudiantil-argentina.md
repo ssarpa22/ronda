@@ -1,4 +1,4 @@
-# R61 — Software para operadores de turismo estudiantil y viajes de egresados en Argentina
+# R59 — Software para operadores de turismo estudiantil y viajes de egresados en Argentina
 
 **Fecha de corte:** 2026-11-29  
 **Veredicto: NO-GO** para desarrollar otro ERP/SaaS generalista para agencias de turismo estudiantil.

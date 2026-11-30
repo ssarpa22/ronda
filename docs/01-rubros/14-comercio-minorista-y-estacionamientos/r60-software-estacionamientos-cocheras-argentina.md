@@ -1,4 +1,4 @@
-# R62 — Software de gestión para playas de estacionamiento y cocheras en Argentina
+# R60 — Software de gestión para playas de estacionamiento y cocheras en Argentina
 
 **Fecha de corte:** 2026-11-29  
 **Veredicto: NO-GO** para desarrollar otro SaaS generalista de gestión de estacionamientos.

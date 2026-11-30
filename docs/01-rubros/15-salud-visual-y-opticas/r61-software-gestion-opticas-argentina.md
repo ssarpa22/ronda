@@ -1,4 +1,4 @@
-# R64 — software de gestión para ópticas en Argentina
+# R61 — software de gestión para ópticas en Argentina
 
 **Fecha:** 2026-11-29  
 **Veredicto:** **NO-GO** para desarrollar otro SaaS generalista de gestión para ópticas.
@@ -85,4 +85,4 @@ Los precios publicados muestran que los proveedores intentan monetizar estas sol
 
 Investigación secundaria basada en sitios de proveedores, comparativas públicas y una fuente institucional. No se realizaron entrevistas, contactos comerciales, demos, pruebas funcionales, pilotos ni ventas. No se verificaron clientes, adopción, retención, ingresos ni calidad real de integraciones. Las cifras de uso publicadas por proveedores son claims no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Conclusión operativa:** descartar esta formulación y continuar con R65 en otro rubro, sin desarrollar un producto para ópticas.
+**Conclusión operativa:** descartar esta formulación y continuar con R62 en otro rubro, sin desarrollar un producto para ópticas.

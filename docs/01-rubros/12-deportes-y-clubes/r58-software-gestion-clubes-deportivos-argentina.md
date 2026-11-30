@@ -1,4 +1,4 @@
-# R60 — software de gestión para clubes deportivos y de barrio en Argentina
+# R58 — software de gestión para clubes deportivos y de barrio en Argentina
 
 **Fecha:** 2026-11-29  
 **Veredicto:** **NO-GO** para lanzar otro SaaS generalista de administración de clubes deportivos argentinos.  

@@ -1,4 +1,4 @@
-# R59 — software para empresas de catering, viandas y comedores corporativos en Argentina
+# R57 — software para empresas de catering, viandas y comedores corporativos en Argentina
 
 **Fecha de investigación:** 2026-11-29  
 **Veredicto:** **NO-GO** para crear otro SaaS generalista de gestión de catering/viandas.  
