@@ -1,4 +1,4 @@
-# R66 — software para distribuidoras de gas envasado en Argentina
+# R63 — software para distribuidoras de gas envasado en Argentina
 
 **Fecha:** 2026-11-29  
 **Veredicto:** **NO-GO** para desarrollar otro sistema integral de gestión y reparto de garrafas.

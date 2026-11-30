@@ -1,4 +1,4 @@
-# R51 — software para laboratorios de calibración metrológica
+# R49 — software para laboratorios de calibración metrológica
 
 **Fecha:** 2026-11-29  
 **Segmento:** laboratorios argentinos que prestan servicios de calibración de instrumentos a terceros o realizan calibraciones internas bajo sistemas de calidad; foco en laboratorios pequeños y medianos con alcance ISO/IEC 17025.

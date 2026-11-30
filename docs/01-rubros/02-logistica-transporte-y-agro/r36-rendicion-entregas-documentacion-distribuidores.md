@@ -1,4 +1,4 @@
-# R38 — rendición de entregas y documentación en distribuidores regionales de alimentos
+# R36 — rendición de entregas y documentación en distribuidores regionales de alimentos
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria exploratoria; ninguna oportunidad aprobada.  

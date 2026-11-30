@@ -1,8 +1,8 @@
-# R39 — conciliación entre distribuidor y transporte tercerizado: prueba de la brecha residual
+# R37 — conciliación entre distribuidor y transporte tercerizado: prueba de la brecha residual
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria; no se aprueba producto.  
-**Continuidad:** R38 dejó abierta una sola pregunta: si la separación entre ERP del distribuidor, sistemas del operador logístico, POD y documentación física crea una conciliación manual y económicamente costosa.  
+**Continuidad:** R36 dejó abierta una sola pregunta: si la separación entre ERP del distribuidor, sistemas del operador logístico, POD y documentación física crea una conciliación manual y económicamente costosa.  
 **Pregunta de esta ronda:** ¿la evidencia independiente confirma esa fricción y existe un hueco que no esté ya cubierto por ERP, TMS o integradores?
 
 ## 1. Conclusión ejecutiva
@@ -69,7 +69,7 @@ En r/SupplyChainLogistics, una persona describe envíos con varios transportista
 
 Una respuesta describe una adaptación de ERPNext que controla la ejecución por unidad de envío y facilita el cruce con el POD. La persona afirma manejar más de 1.000 cajas diarias con esa configuración durante más de 18 meses.
 
-**Lectura:** el problema sigue apareciendo en conversaciones recientes y el patrón es comparable al planteado en R38. La respuesta también muestra un sustituto viable: adaptar un ERP open source para que el pedido y la ejecución queden vinculados.
+**Lectura:** el problema sigue apareciendo en conversaciones recientes y el patrón es comparable al planteado en R36. La respuesta también muestra un sustituto viable: adaptar un ERP open source para que el pedido y la ejecución queden vinculados.
 
 **Límites:** es un hilo individual, de baja interacción, fuera de Argentina. No prueba prevalencia ni disposición a pagar por un producto separado. La respuesta de ERPNext es un caso individual no auditado.
 

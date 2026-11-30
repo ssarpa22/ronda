@@ -1,4 +1,4 @@
-# Vigésima quinta ronda: auditoría independiente de liquidaciones de granos, competencia y validación — Argentina
+# Vigésima primera ronda: auditoría independiente de liquidaciones de granos, competencia y validación — Argentina
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria; hipótesis abierta, sin aprobación de producto.  
