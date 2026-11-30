@@ -1,4 +1,4 @@
-# Ronda 32 — Calidad de datos maestros y catálogos entre fabricantes, distribuidores y canales
+# R30 — Calidad de datos maestros y catálogos entre fabricantes, distribuidores y canales
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria completada  

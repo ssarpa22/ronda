@@ -1,4 +1,4 @@
-# Vigésima primera ronda: cadena de frío, pérdidas operativas y calidad de ejecución en Argentina
+# R35 — cadena de frío, pérdidas operativas y calidad de ejecución en Argentina
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación exploratoria en curso; oportunidad no aprobada ni descartada.  
