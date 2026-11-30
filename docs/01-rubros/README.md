@@ -17,7 +17,7 @@ La ubicación de cada documento responde al **rubro o problema investigado**, no
 - [R17 — competencia en soldadura y END](01-industria-manufactura-y-calidad/r17-competencia-soldadura-end.md)
 - [R18 — portales END e intercambio de informes](01-industria-manufactura-y-calidad/r18-portales-end-e-intercambio-informes.md)
 - [R19 — multiproveedor END y validación](01-industria-manufactura-y-calidad/r19-multiproveedor-end-y-validacion.md)
-- [R47 — laboratorios de calibración metrológica](01-industria-manufactura-y-calidad/r49-laboratorios-calibracion-metrologica.md)
+- [R49 — laboratorios de calibración metrológica](01-industria-manufactura-y-calidad/r49-laboratorios-calibracion-metrologica.md)
 
 ## Logística, transporte y agro
 - [R23 — liquidaciones, pesajes y mermas de granos](02-logistica-transporte-y-agro/r23-liquidaciones-pesajes-mermas-granos.md)
