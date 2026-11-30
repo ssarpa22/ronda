@@ -2,13 +2,13 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R65 — software para laboratorios dentales (NO-GO).
+**Último avance:** R66 — software para distribuidoras de gas envasado (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R65 — laboratorios dentales | NO-GO | Competidores verticales cubren órdenes, trazabilidad, técnicos, materiales, portales, cuentas y cobranza; no se encontró brecha residual pagable. |
+| R66 — distribuidoras de gas envasado | NO-GO | El nicho tiene competidores directos que cubren envases, reparto, cobros y operación móvil; no se halló brecha residual con presupuesto verificable. |\n| R65 — laboratorios dentales | NO-GO | Competidores verticales cubren órdenes, trazabilidad, técnicos, materiales, portales, cuentas y cobranza; no se encontró brecha residual pagable. |
 | R64 — ópticas | NO-GO | Múltiples suites verticales cubren recetas, laboratorio, obras sociales, inventario, caja y ARCA; no se halló brecha residual repetida y pagable. |
 | R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |
 | R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
@@ -347,3 +347,9 @@ Documento: [R60 — gestión de clubes deportivos](../01-rubros/12-deportes-y-cl
 **Veredicto: NO-GO** para otro SaaS generalista. Compradores: dueños y administradores de playas, garages y operadores con varias sedes o abonados. Necesidades: tickets, patentes, tarifas, caja por turno, abonados, ocupación, reservas, ARCA, QR, cámaras y barreras. La oferta argentina incluye Staciona (ARS 9.900–39.900/mes), FAMA (ARS 30.000/mes), ParkOS, ParkGO, AdminParking (USD 99/mes hasta 50 espacios + USD 50 por bloque adicional de 50), FacilParking, ADDPark, E-PARKING, TicketControl, Yrix Park, Parqueadero.app, Sintesys, Grandi y Asociados, JR-Parking, Kaelco, ParkingNube, ZonaPark, uParking, Adiasoft y Partrax. Los precios de proveedores son declaraciones comerciales, no ventas verificadas. Caja, abonados, tickets, tarifas, facturación, ocupación, hardware y reservas están cubiertos por varias propuestas. No se encontró una brecha residual repetida con comprador y presupuesto verificables.
 
 **Límites:** investigación secundaria, sin entrevistas, pruebas, pilotos, clientes ni pagos propios. No se verificaron adopción, retención, ingresos ni calidad de integraciones. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R62 — estacionamientos y cocheras](../01-rubros/14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md).
+
+
+## Última investigación: R66
+R66 evaluó software para distribuidoras argentinas de gas envasado. El RNIGLP, según informe de Jefatura de Gabinete ante Diputados, registra 376 distribuidores de envases de hasta 45 kg; el dato identifica un universo regulado, no compradores SaaS activos. Se identificaron AppDeliveryGas (plan gratuito para un vehículo y plan Empresa a cotizar), Reparto.cloud (planes publicados de ARS 39.999 a 99.999/mes), Adiasoft, XpertoGas y ERPgas. La cobertura pública incluye pedidos, rutas, envases retornables, cobranza, caja, apps de choferes y reportes. Adiasoft aclara que su facturación configurada para Argentina aún no emite comprobantes fiscales ARCA. No se encontró una brecha residual repetida y pagable que permita justificar otro sistema integral.
+
+**Decisión:** NO-GO. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y claims son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R66 — distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md).
