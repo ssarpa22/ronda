@@ -1,7 +1,7 @@
 # Ronda — investigación de oportunidades comerciales
 
 **Estado:** investigación secundaria en curso.  
-**Última ronda:** R66 — software para distribuidoras de gas envasado (**NO-GO**).  
+**Última ronda:** R67 — software para empresas de transporte escolar (**NO-GO**).  
 **Vertical aprobada:** ninguna.  
 **Desarrollo:** bloqueado hasta superar los criterios de validación comercial.
 
