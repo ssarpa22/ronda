@@ -1383,3 +1383,20 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y funciones son declaraciones de proveedores, no ventas verificadas. La auditoría AGCBA se limita a una muestra de contrataciones públicas de CABA. No se estimaron TAM, MRR, ROI ni ahorros.
 
 **Documento:** [R61 — software para empresas de transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/R59-software-transporte-escolar-argentina.md).
+
+
+## 2026-11-29 — R65: alquiler de mobiliario y equipamiento para eventos
+
+**Segmento:** empresas argentinas que alquilan sillas, mesas, vajilla, mantelería, livings, carpas, gazebos y equipamiento para eventos sociales y corporativos.
+
+**Compradores:** titulares y administradores, responsables comerciales, encargados de depósito y coordinadores de entregas/retiros.
+
+**Evidencia de mercado:** directorios sectoriales publican proveedores de alquiler de mobiliario y vajilla en varias ciudades. Loqal informa estimaciones de búsquedas relacionadas con alquiler de mobiliario, pero esos datos no son un censo ni una medida de compras de software.
+
+**Competencia argentina:** RentalFlow publica setup ARS 300.000 y ARS 40.000/mes, y muestra tres empresas como clientes; gesti.ar publica ARS 60.000/mes básico y ARS 80.000/mes para Combo Alquiler; FLAP ofrece una solución específica con stock por cantidad, reservas por rango, entregas, devoluciones parciales y faltantes. Goodshuffle Pro y otras suites internacionales amplían la competencia.
+
+**Decisión:** NO-GO para otro sistema generalista. Los procesos centrales están cubiertos y no se encontró una brecha residual repetida con presupuesto verificable.
+
+**Límites:** investigación secundaria; sin entrevistas, demos, pruebas, pilotos, clientes ni pagos. Los precios y testimonios son claims de proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
+
+**Documento:** [R65 — alquiler de mobiliario y equipamiento para eventos](../01-rubros/17-alquileres-y-equipamiento-para-eventos/r65-software-alquiler-equipamiento-eventos-argentina.md).
