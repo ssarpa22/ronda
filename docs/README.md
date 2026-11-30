@@ -1,12 +1,20 @@
 # Índice general de Ronda
 
 ## Navegación principal
-- [Investigaciones por rubro](01-rubros/README.md) — índice temático de todas las rondas documentadas.
-- [Estado actual](02-seguimiento/estado-actual.md) — decisiones, hipótesis abiertas y última investigación.
-- [Auditoría de numeración](02-seguimiento/auditoria-renumeracion-rondas.md) — huecos detectados, regla de compactación y trazabilidad.
-- [Registro cronológico](02-seguimiento/registro-de-avances.md) — historial completo de decisiones.
-- [Roadmap](02-seguimiento/roadmap.md) — etapas y criterios para avanzar.
+- [Investigaciones por rubro](01-rubros/README.md) — índice temático con enlaces a todas las fichas.
+- [Estado actual](02-seguimiento/estado-actual.md) — última decisión y estado de la investigación.
+- [Registro cronológico](02-seguimiento/registro-de-avances.md) — historial de rondas.
+- [Auditoría de numeración](02-seguimiento/auditoria-renumeracion-rondas.md) — criterio de compactación.
+- [Roadmap](02-seguimiento/roadmap.md) — etapas y criterios.
 - [Validación comercial](03-validacion/validacion-comercial.md) — gates antes de desarrollar.
+
+## Últimas rondas
+- [R65 — alquiler de mobiliario y equipamiento para eventos](01-rubros/17-alquileres-y-equipamiento-para-eventos/r65-software-alquiler-equipamiento-eventos-argentina.md) — NO-GO.
+- [R64 — transporte escolar](01-rubros/16-transporte-escolar-y-movilidad-escolar/r64-software-transporte-escolar-argentina.md) — NO-GO.
+- [R63 — distribuidoras de gas envasado](01-rubros/02-logistica-transporte-y-agro/r63-software-distribuidoras-gas-envasado-argentina.md) — NO-GO.
+- [R62 — laboratorios dentales](01-rubros/05-salud-y-ciencias-de-vida/r62-software-laboratorios-dentales-argentina.md) — NO-GO.
+- [R61 — ópticas](01-rubros/15-salud-visual-y-opticas/r61-software-gestion-opticas-argentina.md) — NO-GO.
+- [R60 — estacionamientos y cocheras](01-rubros/14-comercio-minorista-y-estacionamientos/r60-software-estacionamientos-cocheras-argentina.md) — NO-GO.
 
 ## Marco transversal
 - [Investigación de mercado](00-marco/investigacion-mercado.md)
@@ -20,28 +28,11 @@
 - [Brecha digital, informalidad y distribución](investigacion-transversal-brecha-digital-y-distribucion.md)
 - [Criterio transversal de oportunidades](00-marco/criterio-oportunidades-informalidad-y-distribucion.md)
 
-- [R58 — software de gestión para clubes deportivos](01-rubros/12-deportes-y-clubes/r581479 — NO-GO.
-- [R57 — catering, viandas y comedores corporativos](01-rubros/11-alimentos-gastronomia-y-catering/r571625 — NO-GO.
-- [R56 — software para residencias geriátricas](01-rubros/05-salud-y-ciencias-de-vida/r561787 — NO-GO.
-- [R55 — administración de alquileres para inmobiliarias](01-rubros/10-inmobiliario-y-administracion-de-alquileres/r551933 — NO-GO.
-
-- [R59 — software para operadores de turismo estudiantil y viajes de egresados](01-rubros/13-turismo-y-viajes/r592116 — NO-GO.
-
-- [R62 — software para laboratorios dentales](01-rubros/05-salud-y-ciencias-de-vida/r622283 — NO-GO.
-- [R61 — software de gestión para ópticas](01-rubros/15-salud-visual-y-opticas/r612425 — NO-GO.
-- [R60 — software de gestión para playas de estacionamiento y cocheras](01-rubros/14-comercio-minorista-y-estacionamientos/r602556 — NO-GO.
-
-## Archivo histórico
-Los documentos de rondas antiguas que permanecen directamente en `docs/` son versiones ampliadas o materiales originales previos. Se conservan para no perder contenido. Su consolidación con las fichas temáticas queda pendiente de una revisión comparativa.
-
 ## Reglas de evidencia
-- Diferenciar hechos documentados, declaraciones comerciales, casos individuales e hipótesis.
+- Diferenciar hechos documentados, declaraciones comerciales, reseñas, casos individuales e hipótesis.
 - No extrapolar una muestra o un caso aislado a todo un sector.
 - No estimar TAM, MRR, ROI, ahorros ni pérdidas evitables sin datos suficientes.
-- GO requiere comprador identificable, dolor no resuelto y evidencia de presupuesto o compromiso de piloto.
+- GO requiere comprador identificable, dolor repetido no resuelto y evidencia de presupuesto o compromiso de piloto.
 
-
-- [R63 — software para distribuidoras de gas envasado](01-rubros/02-logistica-transporte-y-agro/r633392 — NO-GO.
-
-
-- [R64 — software para empresas de transporte escolar](01-rubros/16-transporte-escolar-y-movilidad-escolar/r643554 — NO-GO.
+## Archivo histórico
+Los documentos ampliados que permanecen en la raíz de `docs/` se conservan como material histórico. No se eliminan por asumir que son duplicados.
