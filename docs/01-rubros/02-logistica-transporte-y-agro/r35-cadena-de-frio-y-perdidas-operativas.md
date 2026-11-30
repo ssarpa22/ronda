@@ -1,4 +1,4 @@
-# Trigésima séptima ronda: cadena de frío, pérdidas operativas y calidad de ejecución en Argentina
+# Vigésima primera ronda: cadena de frío, pérdidas operativas y calidad de ejecución en Argentina
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación exploratoria en curso; oportunidad no aprobada ni descartada.  
@@ -84,7 +84,7 @@ La hipótesis más interesante por ahora no es fabricar otro datalogger ni otro 
 
 Los casos ANMAT muestran que puede haber una brecha entre «tener un sistema» y poder utilizarlo y demostrar control efectivo. Esta es una hipótesis de flujo de trabajo, no evidencia de que los proveedores actuales fallen sistemáticamente.
 
-## Próxima investigación dentro de R37
+## Próxima investigación dentro de R35
 
 1. Buscar reseñas, reclamos y testimonios independientes de usuarios de las plataformas y proveedores identificados. Separar quejas reales de comentarios promocionales.
 2. Investigar si las empresas compradoras tienen sistemas instalados y qué tareas siguen haciendo por Excel, papel, WhatsApp o intervención manual.

@@ -1,7 +1,7 @@
-# R37 — contraste competitivo y accesibilidad para flotas pequeñas y medianas
+# R35 — contraste competitivo y accesibilidad para flotas pequeñas y medianas
 
 **Fecha:** 2026-11-29  
-**Estado:** ampliación exploratoria de R37; ninguna oportunidad aprobada.  
+**Estado:** ampliación exploratoria de R35; ninguna oportunidad aprobada.  
 **Pregunta:** ¿las soluciones existentes son realmente accesibles y satisfactorias para operadores pequeños, o persisten fricciones que abren espacio para una oferta más simple y mejor ejecutada?
 
 ## 1. Hallazgo central: existe una oferta de entrada, no solo software enterprise

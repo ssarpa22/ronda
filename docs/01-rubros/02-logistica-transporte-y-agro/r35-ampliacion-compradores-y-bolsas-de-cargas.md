@@ -1,4 +1,4 @@
-# R37 — compradores, operación real y saturación de bolsas de cargas
+# R35 — compradores, operación real y saturación de bolsas de cargas
 
 **Fecha:** 2026-11-29  
 **Estado:** ampliación exploratoria; ninguna oportunidad aprobada.  
@@ -136,7 +136,7 @@ Otro artículo relata un caso de cerezas rechazadas y una flota mediana de doce 
 Fuente:
 - https://noticiasrionegro.com.ar/contenido/90104/el-furgon-llego-a-las-1140-y-la-carga-ya-no-servia
 
-La evidencia más sólida de esta subvertical sigue siendo la regulatoria de ANMAT ya documentada en la R37 original. Falta prueba independiente de que los proveedores locales tengan fallas sistemáticas o de que el comprador pequeño pagaría por una solución alternativa.
+La evidencia más sólida de esta subvertical sigue siendo la regulatoria de ANMAT ya documentada en la R35 original. Falta prueba independiente de que los proveedores locales tengan fallas sistemáticas o de que el comprador pequeño pagaría por una solución alternativa.
 
 ## 8. Veredicto de esta ampliación
 

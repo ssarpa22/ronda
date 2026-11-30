@@ -2,6 +2,6 @@
 
 El contenido completo se trasladó para ordenar el repositorio.
 
-**Nueva ubicación:** [Abrir documento](/ssarpa22/test1/blob/main/docs/01-rondas/30-39/r37-ampliacion-compradores-y-bolsas-de-cargas.md)
+**Nueva ubicación:** [Abrir documento](/ssarpa22/test1/blob/main/docs/01-rondas/30-39/R35-ampliacion-compradores-y-bolsas-de-cargas.md)
 
 El contenido original se conserva íntegro. Esta página puente evita romper referencias históricas.
