@@ -2,51 +2,51 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R67 — software para empresas de transporte escolar (NO-GO).
+**Último avance:** R64 — software para empresas de transporte escolar (NO-GO).
 
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
-| R66 — distribuidoras de gas envasado | NO-GO | El nicho tiene competidores directos que cubren envases, reparto, cobros y operación móvil; no se halló brecha residual con presupuesto verificable. |
-| R65 — laboratorios dentales | NO-GO | Competidores verticales cubren órdenes, trazabilidad, técnicos, materiales, portales, cuentas y cobranza; no se encontró brecha residual pagable. |
-| R64 — ópticas | NO-GO | Múltiples suites verticales cubren recetas, laboratorio, obras sociales, inventario, caja y ARCA; no se halló brecha residual repetida y pagable. |
-| R62 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |
-| R61 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
-| R60 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
-| R59 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
-| R58 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
-| R57 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
-| R56 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
-| R55 — mandatarios y gestorías del automotor | NO-GO | Oferta local y herramientas oficiales cubren los flujos centrales. |
-| R54 — conservadoras de ascensores | NO-GO | Competidores locales cubren mantenimiento, órdenes, remitos, QR y facturación. |
-| R53 — Higiene y Seguridad laboral | NO-GO | Múltiples productos cubren cartera, visitas, informes, riesgos y vencimientos. |
-| R52 — laboratorios de análisis clínicos | NO-GO | LIS locales cubren gestión, analizadores, financiadores y portales. |
-| R51 — laboratorios de calibración | NO-GO | Suites especializadas cubren trazabilidad, incertidumbre y certificados. |
-| R50 — mantenimiento de extintores | NO-GO | SIGEX cubre los flujos centrales de talleres pequeños y grandes. |
-| R49 — alquiler de equipamiento médico | NO-GO | FLAP y suites DME/HME cubren el núcleo del alquiler. |
-| R48 — residuos patogénicos y peligrosos | NO-GO | Sistemas oficiales y privados cubren manifiestos y trazabilidad básica. |
-| R47 — cooperativas de agua | NO-GO | Proveedores locales cubren socios, lecturas, facturación y cobranza. |
-| R46 — baños químicos | NO-GO | Suites verticales cubren inventario, rutas, servicios y facturación. |
-| R45 — control de plagas | NO-GO | Productos existentes cubren certificados, recurrencias, rutas y evidencia. |
-| R44 — autoescuelas | NO-GO | Oferta especializada cubre agenda, instructores, flota, cobros y portales. |
-| R43 — talleres y servicios técnicos | NO-GO | Oferta local amplia para órdenes, presupuestos, stock y garantías. |
-| R42 — funerarias y cementerios | NO-GO | Suites verticales cubren expedientes, servicios, cobros y administración. |
-| R41 — lavanderías industriales | NO-GO | Existen sistemas especializados y desarrollos internos; no se probó brecha pagable. |
-| R40 — seguridad privada | NO-GO | Suites locales e internacionales cubren guardias, turnos, rondas y novedades. |
+| R63 — distribuidoras de gas envasado | NO-GO | El nicho tiene competidores directos que cubren envases, reparto, cobros y operación móvil; no se halló brecha residual con presupuesto verificable. |
+| R62 — laboratorios dentales | NO-GO | Competidores verticales cubren órdenes, trazabilidad, técnicos, materiales, portales, cuentas y cobranza; no se encontró brecha residual pagable. |
+| R61 — ópticas | NO-GO | Múltiples suites verticales cubren recetas, laboratorio, obras sociales, inventario, caja y ARCA; no se halló brecha residual repetida y pagable. |
+| R60 — playas de estacionamiento y cocheras | NO-GO | Competencia local amplia y de bajo costo: caja, abonados, tarifas, tickets, ARCA, ocupación, reservas, cámaras y barreras ya están cubiertos por múltiples productos. No se halló brecha residual pagable. |
+| R59 — turismo estudiantil y viajes de egresados | NO-GO | Oferta vertical directa (Pupil, Pax Manager, iEVT, GTOUR) cubre contratos, pasajeros, cuotas, cobros, pólizas, logística y reportes; no se encontró brecha residual pagable. |
+| R58 — gestión de clubes deportivos | NO-GO | Oferta local numerosa con planes gratuitos y pagos; socios, cuotas, morosidad, pagos, accesos y funciones deportivas ya tienen soluciones. No se halló brecha residual pagable. |
+| R57 — catering, viandas y comedores corporativos | NO-GO | Mercado con proveedores verticales que ya cubren pedidos, producción, despacho, conciliación, comedores y reportes; no se halló brecha residual pagable. |
+| R56 — residencias geriátricas y hogares de adultos mayores | NO-GO | Múltiples sistemas argentinos cubren cuidados, medicación, enfermería, familias, administración, ARCA y financiadores. |
+| R55 — administración de alquileres para inmobiliarias | NO-GO | Oferta argentina muy amplia: múltiples sistemas cubren contratos, ajustes, cobros, liquidaciones, portales, ARCA e IA. |
+| R54 — clínicas y consultorios veterinarios | NO-GO | Competencia argentina amplia; no se validó una brecha local y pagable. |
+| R53 — mandatarios y gestorías del automotor | NO-GO | Oferta local y herramientas oficiales cubren los flujos centrales. |
+| R52 — conservadoras de ascensores | NO-GO | Competidores locales cubren mantenimiento, órdenes, remitos, QR y facturación. |
+| R51 — Higiene y Seguridad laboral | NO-GO | Múltiples productos cubren cartera, visitas, informes, riesgos y vencimientos. |
+| R50 — laboratorios de análisis clínicos | NO-GO | LIS locales cubren gestión, analizadores, financiadores y portales. |
+| R49 — laboratorios de calibración | NO-GO | Suites especializadas cubren trazabilidad, incertidumbre y certificados. |
+| R48 — mantenimiento de extintores | NO-GO | SIGEX cubre los flujos centrales de talleres pequeños y grandes. |
+| R47 — alquiler de equipamiento médico | NO-GO | FLAP y suites DME/HME cubren el núcleo del alquiler. |
+| R46 — residuos patogénicos y peligrosos | NO-GO | Sistemas oficiales y privados cubren manifiestos y trazabilidad básica. |
+| R45 — cooperativas de agua | NO-GO | Proveedores locales cubren socios, lecturas, facturación y cobranza. |
+| R44 — baños químicos | NO-GO | Suites verticales cubren inventario, rutas, servicios y facturación. |
+| R43 — control de plagas | NO-GO | Productos existentes cubren certificados, recurrencias, rutas y evidencia. |
+| R42 — autoescuelas | NO-GO | Oferta especializada cubre agenda, instructores, flota, cobros y portales. |
+| R41 — talleres y servicios técnicos | NO-GO | Oferta local amplia para órdenes, presupuestos, stock y garantías. |
+| R40 — funerarias y cementerios | NO-GO | Suites verticales cubren expedientes, servicios, cobros y administración. |
+| R39 — lavanderías industriales | NO-GO | Existen sistemas especializados y desarrollos internos; no se probó brecha pagable. |
+| R38 — seguridad privada | NO-GO | Suites locales e internacionales cubren guardias, turnos, rondas y novedades. |
 
-## Última investigación: R65
-R65 evaluó software de gestión para laboratorios dentales/protésicos argentinos. Se identificaron AlGest, Soluciones FE, ROMA, Denteo Lab, MOLAB, CinloLabs, Fabrikdent y LabPocket. Cubren órdenes, portales odontólogos, producción por etapas, asignación de técnicos, tercerización, materiales, cuentas corrientes, cobranza y reportes. Hay precios públicos desde ARS 25.000/mes y desde USD 49/mes en distintos proveedores; los precios y funciones son claims, no ventas verificadas. Documentos académicos públicos aportan testimonios cualitativos sobre WhatsApp, órdenes incompletas y demoras, pero no permiten medir prevalencia.
+## Última investigación: R62
+R62 evaluó software de gestión para laboratorios dentales/protésicos argentinos. Se identificaron AlGest, Soluciones FE, ROMA, Denteo Lab, MOLAB, CinloLabs, Fabrikdent y LabPocket. Cubren órdenes, portales odontólogos, producción por etapas, asignación de técnicos, tercerización, materiales, cuentas corrientes, cobranza y reportes. Hay precios públicos desde ARS 25.000/mes y desde USD 49/mes en distintos proveedores; los precios y funciones son claims, no ventas verificadas. Documentos académicos públicos aportan testimonios cualitativos sobre WhatsApp, órdenes incompletas y demoras, pero no permiten medir prevalencia.
 
-**Decisión:** NO-GO para otro SaaS integral de laboratorios dentales. No se halló una brecha residual repetida con presupuesto verificable. Investigación secundaria, sin entrevistas propias, demos, pruebas, pilotos ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R65](../01-rubros/05-salud-y-ciencias-de-vida/r65-software-laboratorios-dentales-argentina.md).
+**Decisión:** NO-GO para otro SaaS integral de laboratorios dentales. No se halló una brecha residual repetida con presupuesto verificable. Investigación secundaria, sin entrevistas propias, demos, pruebas, pilotos ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R62](../01-rubros/05-salud-y-ciencias-de-vida/r60-software-laboratorios-dentales-argentina.md).
 
-## Investigación anterior: R64
-R64 evaluó software de gestión para ópticas argentinas. Compradores: titulares y administradores de ópticas y cadenas pequeñas/medianas. La operación incluye recetas, órdenes y seguimiento de laboratorio, stock, señas/saldos, obras sociales, caja, ARCA y sucursales. Se identificaron OptiGest, Optix, Medical Care Ópticas, Óptica Simple, OptiABI, Visionsoft, SIVO, Optia, Softic, Optodata/Moebius/Optolab, NexHub y Vektra ERP. Varios publican precios y planes; funciones y uso son claims no auditados. La cobertura de laboratorio y liquidaciones de obras sociales aparece en productos existentes. No se encontró una brecha residual independiente con comprador y presupuesto verificables.
+## Investigación anterior: R61
+R61 evaluó software de gestión para ópticas argentinas. Compradores: titulares y administradores de ópticas y cadenas pequeñas/medianas. La operación incluye recetas, órdenes y seguimiento de laboratorio, stock, señas/saldos, obras sociales, caja, ARCA y sucursales. Se identificaron OptiGest, Optix, Medical Care Ópticas, Óptica Simple, OptiABI, Visionsoft, SIVO, Optia, Softic, Optodata/Moebius/Optolab, NexHub y Vektra ERP. Varios publican precios y planes; funciones y uso son claims no auditados. La cobertura de laboratorio y liquidaciones de obras sociales aparece en productos existentes. No se encontró una brecha residual independiente con comprador y presupuesto verificables.
 
-**Decisión:** NO-GO para otro SaaS generalista de ópticas. Investigación secundaria sin entrevistas, demos, pruebas, pilotos ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R64](../01-rubros/15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md).
+**Decisión:** NO-GO para otro SaaS generalista de ópticas. Investigación secundaria sin entrevistas, demos, pruebas, pilotos ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R61](../01-rubros/15-salud-visual-y-opticas/r59-software-gestion-opticas-argentina.md).
 
-## Última investigación anterior: R58
-R58 investigó software de gestión para residencias geriátricas y hogares de adultos mayores en Argentina.
+## Última investigación anterior: R56
+R56 investigó software de gestión para residencias geriátricas y hogares de adultos mayores en Argentina.
 
 **Compradores:** titulares y directores de residencias, administradores de grupos, responsables de enfermería y dirección médica. Un cruce secundario de registros abiertos publicado por BienCuidar informa 3.195 residencias activas al 08/10/2026; el propio informe aclara que es un piso por falta de un registro nacional único. Orbi publica 6.125 establecimientos, pero mezcla residencias con centros de jubilados, hogares y centros de día, por lo que no es comparable ni se adopta como TAM.
 
@@ -58,10 +58,10 @@ R58 investigó software de gestión para residencias geriátricas y hogares de a
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Precios y funciones son declaraciones públicas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R58 — software para residencias geriátricas](../01-rubros/05-salud-y-ciencias-de-vida/r58-software-residencias-geriatricas-argentina.md).
+Documento: [R56 — software para residencias geriátricas](../01-rubros/05-salud-y-ciencias-de-vida/r54-software-residencias-geriatricas-argentina.md).
 
-## Investigación anterior: R57
-R57 investigó software para inmobiliarias y administradores profesionales de alquileres en Argentina. Se identificaron compradores concretos (corredores, inmobiliarias y equipos administrativos), pero no un censo fiable de empresas compradoras. CUCICBA mantiene un directorio público con advertencia de datos incompletos; una referencia periodística cita alrededor de 40.000 corredores matriculados agrupados en COFECI, dato que no equivale a empresas ni compradores activos.
+## Investigación anterior: R55
+R55 investigó software para inmobiliarias y administradores profesionales de alquileres en Argentina. Se identificaron compradores concretos (corredores, inmobiliarias y equipos administrativos), pero no un censo fiable de empresas compradoras. CUCICBA mantiene un directorio público con advertencia de datos incompletos; una referencia periodística cita alrededor de 40.000 corredores matriculados agrupados en COFECI, dato que no equivale a empresas ni compradores activos.
 
 **Dolor:** fuentes comerciales y testimonios describen problemas de ajustes, pagos parciales, mora, comprobantes, arreglos y liquidaciones. La evidencia es cualitativa y en parte proviene de proveedores con interés comercial.
 
@@ -71,28 +71,28 @@ R57 investigó software para inmobiliarias y administradores profesionales de al
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R57 — administración de alquileres para inmobiliarias](../01-rubros/10-inmobiliario-y-administracion-de-alquileres/r57-administracion-alquileres-inmobiliarias-argentina.md).
+Documento: [R55 — administración de alquileres para inmobiliarias](../01-rubros/10-inmobiliario-y-administracion-de-alquileres/r53-administracion-alquileres-inmobiliarias-argentina.md).
 
-## Investigación anterior: R56
-R56 investigó software para clínicas y consultorios veterinarios. Un comparador sectorial releva 11 sistemas argentinos, nueve con precios publicados. Entre ellos GVET (ARS 15.000–20.000/mes), Aturna VET (gratis–ARS 120.000/mes), MASCOTia (ARS 20.000–30.000), NALIX (ARS 20.000), Vet 360iA (gratis–ARS 49.000), VetApp (ARS 29.999–119.000) y VetPanel (ARS 50.000–80.000). La oferta cubre agenda, historias, vacunas, stock, caja, ARCA, recordatorios, portal de tutores y asistentes IA.
+## Investigación anterior: R54
+R54 investigó software para clínicas y consultorios veterinarios. Un comparador sectorial releva 11 sistemas argentinos, nueve con precios publicados. Entre ellos GVET (ARS 15.000–20.000/mes), Aturna VET (gratis–ARS 120.000/mes), MASCOTia (ARS 20.000–30.000), NALIX (ARS 20.000), Vet 360iA (gratis–ARS 49.000), VetApp (ARS 29.999–119.000) y VetPanel (ARS 50.000–80.000). La oferta cubre agenda, historias, vacunas, stock, caja, ARCA, recordatorios, portal de tutores y asistentes IA.
 
 **Decisión:** NO-GO para otro SaaS generalista veterinario. Hay competencia local intensa. Problemas de integraciones, inventario, reportes y documentación aparecen en testimonios internacionales, pero no se validaron como brecha repetida ni pagable en Argentina. La documentación por voz integrada al PIMS queda como hipótesis no validada, no como GO.
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R56 — software para clínicas y consultorios veterinarios](../01-rubros/05-salud-y-ciencias-de-vida/r56-software-veterinarias.md).
+Documento: [R54 — software para clínicas y consultorios veterinarios](../01-rubros/05-salud-y-ciencias-de-vida/r52-software-veterinarias.md).
 
-## Investigación anterior: R55
-R55 investigó software para mandatarios y gestorías del automotor. La DNRPA mantiene SITE y un portal específico para mandatarios. Se encontraron Argestor (ARS 24.900–49.900/mes), Gestor AR (ARS 39.900/mes o ARS 379.900/año), Gestoría Automotor (ARS 15.999–49.999/mes) y Autoforms (planes anuales por volumen). Multita ofrece una herramienta complementaria de consulta/cotización de multas desde ARS 49.000/mes. Las funciones cubren trámites, clientes, vehículos, formularios, presupuestos, liquidaciones, caja, delegación, WhatsApp y portal.
+## Investigación anterior: R53
+R53 investigó software para mandatarios y gestorías del automotor. La DNRPA mantiene SITE y un portal específico para mandatarios. Se encontraron Argestor (ARS 24.900–49.900/mes), Gestor AR (ARS 39.900/mes o ARS 379.900/año), Gestoría Automotor (ARS 15.999–49.999/mes) y Autoforms (planes anuales por volumen). Multita ofrece una herramienta complementaria de consulta/cotización de multas desde ARS 49.000/mes. Las funciones cubren trámites, clientes, vehículos, formularios, presupuestos, liquidaciones, caja, delegación, WhatsApp y portal.
 
 **Decisión:** NO-GO para otro SaaS generalista de gestorías automotoras. No se encontró una brecha residual con evidencia independiente de repetición y disposición a pagar. Los precios prueban oferta, no ventas ni retención.
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R55 — mandatarios y gestorías del automotor](../01-rubros/03-comercio-finanzas-y-administracion/r55-mandatarios-gestorias-automotor.md).
+Documento: [R53 — mandatarios y gestorías del automotor](../01-rubros/03-comercio-finanzas-y-administracion/r51-mandatarios-gestorias-automotor.md).
 
-## Última investigación anterior: R46
-R46 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
+## Última investigación anterior: R44
+R44 investigó operadores de alquiler de baños químicos y sanitarios portátiles para obras, industrias y eventos. Se encontraron compras públicas de la Policía Federal (Licitación 0013/2026) y la UNLaM (dos unidades con limpieza semanal), además de operadores argentinos como Argentina Portátiles y ECO CANNING.
 
 **Competencia:** ServiceCore, PJR Software, PortaPro, CRO/RapidWorks, MCS Rental Software, Routeware y Tank Track ofrecen suites especializadas para unidades, rutas, entregas/retiros, servicios recurrentes, app de conductores, prueba de servicio y facturación. PJR aparece con precios secundarios publicados de USD 65/admin y USD 45/móvil al mes; confirmar directamente.
 
@@ -100,10 +100,10 @@ R46 investigó operadores de alquiler de baños químicos y sanitarios portátil
 
 **Límites:** investigación secundaria; compras públicas prueban demanda del servicio, no demanda de software. Sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R46 — baños químicos y sanitarios portátiles](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r46-banos-quimicos-y-sanitarios-portatiles.md).
+Documento: [R44 — baños químicos y sanitarios portátiles](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r42-banos-quimicos-y-sanitarios-portatiles.md).
 
-## Antecedente: R45
-R45 investigó empresas de control de plagas y fumigación. ANMAT regula productos domisanitarios y ciertos establecimientos según tipo de actividad y circulación interjurisdiccional; esto no equivale a una habilitación universal de aplicadores. Se identificaron PlagasApp, Emplag, Auvo, AteneaSoft, BCentral.tech, FumControl, Central MIP y FumiSYS.
+## Antecedente: R43
+R43 investigó empresas de control de plagas y fumigación. ANMAT regula productos domisanitarios y ciertos establecimientos según tipo de actividad y circulación interjurisdiccional; esto no equivale a una habilitación universal de aplicadores. Se identificaron PlagasApp, Emplag, Auvo, AteneaSoft, BCentral.tech, FumControl, Central MIP y FumiSYS.
 
 **Decisión:** NO-GO para SaaS genérico de control de plagas, agenda/órdenes recurrentes, certificados digitales, rutas, app de técnicos, trazabilidad de productos/dosis o portal de certificados. La oferta cubre estos flujos: PlagasApp, Emplag, Auvo y AteneaSoft tienen productos verticales; Central MIP cubre evidencia/portal de clientes. BCentral publica plan Plus de ARS 191.000/mes, precio que requiere confirmar alcance/ventas.
 
@@ -111,10 +111,10 @@ R45 investigó empresas de control de plagas y fumigación. ANMAT regula product
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R45 — control de plagas y fumigación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r45-control-plagas-y-fumigacion.md).
+Documento: [R43 — control de plagas y fumigación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r41-control-plagas-y-fumigacion.md).
 
-## Antecedente: R44
-R44 investigó autoescuelas y academias de conducción. La Ley 2148 de CABA incluye registros de alumnos, vehículos e instructores, seguro y requisitos de dotación; no se extrapolan esas reglas a otras jurisdicciones. Se identificaron Drivia, Volante by Kopia, 4driving, Vialsys, Digital Nexo, Mi Escuela de Manejo Digital, ManejoTotal, ConduceMax y CEACloud.
+## Antecedente: R42
+R42 investigó autoescuelas y academias de conducción. La Ley 2148 de CABA incluye registros de alumnos, vehículos e instructores, seguro y requisitos de dotación; no se extrapolan esas reglas a otras jurisdicciones. Se identificaron Drivia, Volante by Kopia, 4driving, Vialsys, Digital Nexo, Mi Escuela de Manejo Digital, ManejoTotal, ConduceMax y CEACloud.
 
 **Decisión:** NO-GO para SaaS generalista de autoescuelas, agenda, packs de horas, cobros, portales, flota, vencimientos, validación GPS de clases o CRM. La competencia ya cubre los flujos que parecían diferenciales. Drivia declara 40+ autoescuelas activas; Volante publica ARS 59.000 inicial y ARS 80.000/mes luego; Digital Nexo publica ARS 69.900/mes; estos datos son claims/precios de proveedores, no ventas verificadas.
 
@@ -122,10 +122,10 @@ R44 investigó autoescuelas y academias de conducción. La Ley 2148 de CABA incl
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R44 — autoescuelas y academias de conducción](../01-rubros/07-servicios-operativos-y-profesionales/r44-autoescuelas-y-academias-conduccion.md).
+Documento: [R42 — autoescuelas y academias de conducción](../01-rubros/07-servicios-operativos-y-profesionales/r40-autoescuelas-y-academias-conduccion.md).
 
-## Antecedente: R43
-R43 investigó talleres de reparación, servicios técnicos de electrónica/electrodomésticos y centros autorizados. Se revisaron la Ley 24.240, un directorio de services oficiales y la oferta de SAT Global, Mendly, STApp, SST 2.5, Nixora, Flicty, Fixtrack, Kontto y Líder Gestión.
+## Antecedente: R41
+R41 investigó talleres de reparación, servicios técnicos de electrónica/electrodomésticos y centros autorizados. Se revisaron la Ley 24.240, un directorio de services oficiales y la oferta de SAT Global, Mendly, STApp, SST 2.5, Nixora, Flicty, Fixtrack, Kontto y Líder Gestión.
 
 **Decisión:** NO-GO para SaaS genérico de órdenes de reparación, seguimiento de talleres, presupuestos, stock, caja, garantías o centros autorizados. La oferta local es amplia; SAT Global publica incluso funciones específicas para centros autorizados, garantías de fabricantes, certificados y expedientes. Mendly publica ARS 39.999/mes y STApp ARS 19.999/mes para sus planes consultados.
 
@@ -133,10 +133,10 @@ R43 investigó talleres de reparación, servicios técnicos de electrónica/elec
 
 **Límites:** investigación secundaria; sin entrevistas propias, pruebas funcionales, pilotos, clientes ni pagos. Métricas de proveedores no auditadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R43 — servicios técnicos y talleres de reparación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r43-servicios-tecnicos-y-talleres-reparacion.md).
+Documento: [R41 — servicios técnicos y talleres de reparación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r39-servicios-tecnicos-y-talleres-reparacion.md).
 
-## Antecedente: R42
-R42 investigó cocherías, empresas funerarias, planes de previsión y administración de cementerios. Se encontraron requisitos operativos y documentales en normativa, beneficios de entidades y pliegos públicos. La competencia incluye JKMATE, GEFU/LogTech, SFUN, FuneDev y Kindred para funerarias; SAIP, CiviTEC y SIGeMi para cementerios, además de opciones internacionales.
+## Antecedente: R40
+R40 investigó cocherías, empresas funerarias, planes de previsión y administración de cementerios. Se encontraron requisitos operativos y documentales en normativa, beneficios de entidades y pliegos públicos. La competencia incluye JKMATE, GEFU/LogTech, SFUN, FuneDev y Kindred para funerarias; SAIP, CiviTEC y SIGeMi para cementerios, además de opciones internacionales.
 
 **Decisión:** NO-GO para SaaS genérico de gestión funeraria, expediente digital, coordinación de servicios o administración de cementerios. La oferta vertical es profunda y cubre gran parte del circuito. No se halló evidencia independiente de una brecha actual, repetida y con comprador dispuesto a pagar.
 
@@ -144,27 +144,27 @@ R42 investigó cocherías, empresas funerarias, planes de previsión y administr
 
 **Límites:** investigación secundaria; no hubo entrevistas, pruebas funcionales, pilotos, clientes ni pagos. Las capacidades de proveedores son declaraciones comerciales; precios de competidores se tomaron de fuentes secundarias cuando no estaban publicados en primera parte. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R42 — servicios funerarios y gestión de cementerios](../01-rubros/07-servicios-operativos-y-profesionales/r42-servicios-funerarios-y-gestion-cementerios.md).
+Documento: [R40 — servicios funerarios y gestión de cementerios](../01-rubros/07-servicios-operativos-y-profesionales/r38-servicios-funerarios-y-gestion-cementerios.md).
 
-## Antecedente: R41
-R41 investigó lavanderías industriales y trazabilidad de ropa hospitalaria. Un pliego del Hospital del Bicentenario de Esteban Echeverría incluyó inventario por sector, movimientos, vida útil, envíos a lavandería externa, control de cargas y alertas por demoras. Lavadero Berazategui publica trazabilidad RFID; SMG Laundry describe un sistema propio; HID Acuity, Asis Idtrak y Tecnoimagen/Ibernex publican soluciones específicas.
+## Antecedente: R39
+R39 investigó lavanderías industriales y trazabilidad de ropa hospitalaria. Un pliego del Hospital del Bicentenario de Esteban Echeverría incluyó inventario por sector, movimientos, vida útil, envíos a lavandería externa, control de cargas y alertas por demoras. Lavadero Berazategui publica trazabilidad RFID; SMG Laundry describe un sistema propio; HID Acuity, Asis Idtrak y Tecnoimagen/Ibernex publican soluciones específicas.
 
 **Decisión:** NO-GO para software genérico de lavandería industrial, inventario textil o trazabilidad RFID. La necesidad operativa está documentada, pero existen proveedores especializados y desarrollos internos. No se identificó una brecha actual, repetida e independiente ni evidencia de compradores dispuestos a pagar por otra capa de software.
 
 **Pregunta residual:** conciliación independiente de cantidades, faltantes, daños, tiempos y reclamos entre hospitales y lavanderías que usan sistemas incompatibles. Es una hipótesis sin validación.
 
-Documento: [R41 — lavanderías industriales y trazabilidad textil](../01-rubros/07-servicios-operativos-y-profesionales/r41-lavanderias-industriales-trazabilidad-textil.md).
+Documento: [R39 — lavanderías industriales y trazabilidad textil](../01-rubros/07-servicios-operativos-y-profesionales/r37-lavanderias-industriales-trazabilidad-textil.md).
 
-## Antecedente: R40
-R40 investigó empresas de seguridad privada que coordinan guardias, turnos, reemplazos, asistencia, rondas y novedades. La Auditoría General de la Ciudad de Buenos Aires publicó en marzo de 2026 un informe sobre el ejercicio 2024 que describe control de cobertura, inspecciones físicas, verificación de dotación y actas; informa 30 verificadores y alrededor de 90 inspecciones diarias.
+## Antecedente: R38
+R38 investigó empresas de seguridad privada que coordinan guardias, turnos, reemplazos, asistencia, rondas y novedades. La Auditoría General de la Ciudad de Buenos Aires publicó en marzo de 2026 un informe sobre el ejercicio 2024 que describe control de cobertura, inspecciones físicas, verificación de dotación y actas; informa 30 verificadores y alrededor de 90 inspecciones diarias.
 
 La competencia vertical es amplia: Softnik, Guarnic, CGuardPro y Rondas Pro publican módulos para turnos, cobertura, fichaje, rondas, novedades, habilitaciones y portales de clientes. Trackforce/TrackTik y QR-Patrol cubren funciones similares. No se verificaron productos funcionalmente ni se encontraron pruebas independientes de una brecha actual que justifique otro sistema.
 
 **Decisión:** NO-GO para software genérico de operación de guardias, turnos, asistencia, rondas o novedades. La necesidad contractual está demostrada, pero la oferta ya cubre los flujos centrales y no hay evidencia de compradores dispuestos a pagar por una alternativa.
 
-**Pregunta residual:** posible auditoría del lado del cliente contratante que administra varias sedes y proveedores de seguridad. No está validada y debe competir con portales de clientes existentes. Próximo paso: cambiar de vertical en R41.
+**Pregunta residual:** posible auditoría del lado del cliente contratante que administra varias sedes y proveedores de seguridad. No está validada y debe competir con portales de clientes existentes. Próximo paso: cambiar de vertical en R39.
 
-## Última investigación: R48 — operadores de residuos patogénicos y peligrosos
+## Última investigación: R46 — operadores de residuos patogénicos y peligrosos
 
 **Decisión:** NO-GO para SaaS generalista de manifiestos, certificados, trazabilidad documental, portal de generadores o coordinación básica de retiros. La Provincia de Buenos Aires ya dispone de una plataforma de Manifiestos Electrónicos que permite generar, validar, rechazar, aprobar y cerrar manifiestos; emitir certificados; buscar documentos y cargar manifiestos patogénicos por lotes. SIMEL ofrece manifiesto electrónico nacional para residuos peligrosos bajo el ámbito de la Ley 24.051. SERPA/Flowcore publica una app para generadores con historial, manifiestos, disposición final, cancelación de visitas y SLA; INERTECH y GESTIONAR ofrecen trazabilidad/gestión del servicio.
 
@@ -176,11 +176,11 @@ La competencia vertical es amplia: Softnik, Guarnic, CGuardPro y Rondas Pro publ
 
 **Límites:** investigación secundaria; claims privados no auditados; registros GBA no son censo nacional; alcance de SIMEL sujeto a Ley 24.051. Licitaciones son de servicios, no software. Sin entrevistas, pruebas, pilotos ni pagos; sin estimaciones TAM/MRR/ROI.
 
-Documento: [R48 — residuos patogénicos y trazabilidad](../01-rubros/06-ambiente-servicios-publicos-y-energia/r48-residuos-patogenicos-trazabilidad.md).
+Documento: [R46 — residuos patogénicos y trazabilidad](../01-rubros/06-ambiente-servicios-publicos-y-energia/r44-residuos-patogenicos-trazabilidad.md).
 
-## Investigación anterior: R47 — cooperativas de agua potable
+## Investigación anterior: R45 — cooperativas de agua potable
 
-R47 investigó cooperativas argentinas proveedoras de agua potable. Un relevamiento de UNLP (2022) informó 157 cooperativas en la provincia de Buenos Aires y visitas a 50 localidades; la OCDE publicó una referencia nacional histórica de 1.407 cooperativas basada en SIPH 2016. Estos datos prueban la existencia de prestadores, no un mercado actual direccionable de software.
+R45 investigó cooperativas argentinas proveedoras de agua potable. Un relevamiento de UNLP (2022) informó 157 cooperativas en la provincia de Buenos Aires y visitas a 50 localidades; la OCDE publicó una referencia nacional histórica de 1.407 cooperativas basada en SIPH 2016. Estos datos prueban la existencia de prestadores, no un mercado actual direccionable de software.
 
 **Competencia:** SIA Coop, AquaGest, SINAP-ARG, Ñandutí/DeltaTec, CDS Cooperativas, Elim, GestBit SLME, CoopInfo, ADCP y Todosoft publican soluciones específicas para socios, conexiones, lecturas, medidores, facturación, cobranza, contabilidad, reclamos, portales y/o lectura móvil offline. Todosoft publica ARS 40.000/mes por razón social y ARS 10.000 por dispositivo adicional; no se verificaron ventas.
 
@@ -190,7 +190,7 @@ R47 investigó cooperativas argentinas proveedoras de agua potable. Un relevamie
 
 **Límites:** investigación secundaria; UNLP 2022 y OCDE/SIPH 2016 son referencias históricas. Claims de proveedores no auditados. Sin entrevistas, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R47 — cooperativas de agua potable](../01-rubros/06-ambiente-servicios-publicos-y-energia/r47-cooperativas-agua-potable.md).
+Documento: [R45 — cooperativas de agua potable](../01-rubros/06-ambiente-servicios-publicos-y-energia/r43-cooperativas-agua-potable.md).
 
 ## Gates para autorizar desarrollo
 1. Cinco empresas confirman el mismo dolor concreto.
@@ -208,9 +208,9 @@ No hay entrevistas propias, pilotos, clientes, pagos ni contactos comerciales do
 - Cada hipótesis debe poder recibir NO-GO.
 
 
-## Última investigación: R49
+## Última investigación: R47
 
-R49 investigó empresas que alquilan equipamiento médico domiciliario e institucional: concentradores de oxígeno, CPAP/BiPAP, ventiladores, aspiradores, camas y equipos relacionados.
+R47 investigó empresas que alquilan equipamiento médico domiciliario e institucional: concentradores de oxígeno, CPAP/BiPAP, ventiladores, aspiradores, camas y equipos relacionados.
 
 **Demanda del servicio:** se identificaron operadores argentinos como Labelec (declara más de 1.000 terapias en la región), Soporte Vital, ATEMED, RESPIRAR, Seamed, Casa Libra y Oxy Net. Compras públicas del GCBA en 2025 y 2026 documentan contrataciones de alquiler de concentradores de oxígeno. Estos importes corresponden al alquiler del equipo, no a software.
 
@@ -220,12 +220,12 @@ R49 investigó empresas que alquilan equipamiento médico domiciliario e institu
 
 **Límites:** investigación secundaria; no hubo entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. No se propone MVP.
 
-Documento: [R49 — alquiler de equipamiento médico domiciliario](../01-rubros/05-salud-y-ciencias-de-vida/r49-alquiler-equipamiento-medico-domiciliario.md).
+Documento: [R47 — alquiler de equipamiento médico domiciliario](../01-rubros/05-salud-y-ciencias-de-vida/r45-alquiler-equipamiento-medico-domiciliario.md).
 
 
-## Última investigación: R50
+## Última investigación: R48
 
-R50 investigó empresas argentinas de mantenimiento y recarga de extintores.
+R48 investigó empresas argentinas de mantenimiento y recarga de extintores.
 
 **Demanda del servicio:** IRAM informa presencia de su sello en más de 85 talleres; el GCBA mantiene un registro público de habilitados. Licitaciones nacionales y provinciales de 2026 compran mantenimiento, control, recarga y pruebas hidráulicas. Esto demuestra demanda del servicio técnico, no demanda de software.
 
@@ -237,10 +237,10 @@ R50 investigó empresas argentinas de mantenimiento y recarga de extintores.
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims comerciales no auditados. No se estimaron TAM, MRR, ROI ni ahorros. Los importes de licitaciones son por servicios, no software.
 
-Documento: [R50 — mantenimiento y recarga de extintores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r50-mantenimiento-recarga-extintores.md).
+Documento: [R48 — mantenimiento y recarga de extintores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r46-mantenimiento-recarga-extintores.md).
 
 
-## Última investigación: R51 — laboratorios de calibración metrológica
+## Última investigación: R49 — laboratorios de calibración metrológica
 
 **Pregunta:** ¿los laboratorios argentinos de calibración tienen una brecha repetida y pagable en órdenes, lecturas, incertidumbre, patrones, trazabilidad y certificados ISO/IEC 17025?
 
@@ -254,10 +254,10 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rubros/04-servi
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y claims de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R51 — laboratorios de calibración metrológica](../01-rubros/01-industria-manufactura-y-calidad/r51-laboratorios-calibracion-metrologica.md).
+**Documento:** [R49 — laboratorios de calibración metrológica](../01-rubros/01-industria-manufactura-y-calidad/r47-laboratorios-calibracion-metrologica.md).
 
 
-## Última investigación: R52 — laboratorios de análisis clínicos y bioquímicos
+## Última investigación: R50 — laboratorios de análisis clínicos y bioquímicos
 
 **Compradores y demanda:** laboratorios argentinos independientes y redes pequeñas/medianas que realizan análisis clínicos y bacteriológicos. La FBA informa alrededor de 900 laboratorios acreditados por su PAL en 18 provincias; no es censo completo del sector. Un directorio privado lista 6.255 laboratorios pero advierte que hay registros no verificados/desactualizados. CABA y PBA publican requisitos específicos de habilitación.
 
@@ -271,11 +271,11 @@ Documento: [R50 — mantenimiento y recarga de extintores](../01-rubros/04-servi
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. El PAL no es censo completo; el directorio privado no es registro oficial. Los precios y capacidades son declaraciones de proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R52 — laboratorios de análisis clínicos y bioquímicos](../01-rubros/05-salud-y-ciencias-de-vida/r52-laboratorios-analisis-clinicos.md).
+**Documento:** [R50 — laboratorios de análisis clínicos y bioquímicos](../01-rubros/05-salud-y-ciencias-de-vida/r48-laboratorios-analisis-clinicos.md).
 
 
-## Última investigación: R53
-R53 investigó software para profesionales independientes y consultoras argentinas de Higiene y Seguridad laboral. La Resolución SRT 905/2015 documenta obligaciones de relevamiento, evaluación de riesgos, capacitación, informes y mantenimiento de registros, pero no demuestra por sí misma demanda de un nuevo SaaS.
+## Última investigación: R51
+R51 investigó software para profesionales independientes y consultoras argentinas de Higiene y Seguridad laboral. La Resolución SRT 905/2015 documenta obligaciones de relevamiento, evaluación de riesgos, capacitación, informes y mantenimiento de registros, pero no demuestra por sí misma demanda de un nuevo SaaS.
 
 **Competencia:** Favax (ARS 100.000–130.000/mes en su página de precios; otra sección mostró ARS 99.000 promocional), SIGMETRÍA (planes publicados desde ARS 30.000), Inditia Safe (ARS 34.900–79.900), Gister (ARS 15.900–29.900), Safety Panel (USD 120–750), INTELI Gestión (desde ARS 129.900) y SystemIdea SeH. Los proveedores publican funciones de cartera multiempresa, visitas, informes, riesgos, mediciones, capacitaciones, EPP, vencimientos, contratos, facturación y portales. Precios y capacidades son declaraciones comerciales, no ventas verificadas.
 
@@ -283,11 +283,11 @@ R53 investigó software para profesionales independientes y consultoras argentin
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No hay censo fiable actual de consultoras/profesionales compradores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R53 — software para profesionales y consultoras de Higiene y Seguridad](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r53-consultoras-higiene-seguridad.md).
+Documento: [R51 — software para profesionales y consultoras de Higiene y Seguridad](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r49-consultoras-higiene-seguridad.md).
 
 
-## Última investigación: R54
-R54 investigó software para empresas conservadoras y mantenedoras argentinas de ascensores y otros medios de elevación. La normativa de CABA exige servicio de mantenimiento y asistencia técnica, registro de conservadoras y actualización del estado de conservación en el sistema oficial. La Cámara de Ascensores y Afines publica 44 empresas asociadas de varias categorías, no un censo de conservadoras.
+## Última investigación: R52
+R52 investigó software para empresas conservadoras y mantenedoras argentinas de ascensores y otros medios de elevación. La normativa de CABA exige servicio de mantenimiento y asistencia técnica, registro de conservadoras y actualización del estado de conservación en el sistema oficial. La Cámara de Ascensores y Afines publica 44 empresas asociadas de varias categorías, no un censo de conservadoras.
 
 **Competencia directa:** Elevar App publica gestión administrativa/técnica, remitos QR con GPS y firma, facturación masiva ARCA multi-CUIT, stock, gastos y asistente IA (prueba 15 días; precio no publicado). LiftManager publica ARS 99.000/mes con técnicos, órdenes, historial por equipo, QR y portal del consorcio. Ascento publica planes ARS 69.000, 119.000 y 169.000/mes, con límites por máquinas y técnicos y módulos de mantenimiento, órdenes, remitos, QR e informes.
 
@@ -295,11 +295,11 @@ R54 investigó software para empresas conservadoras y mantenedoras argentinas de
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos. Precios/capacidades son declaraciones comerciales. El listado CAA no es censo; la normativa CABA no se extrapola a todo el país. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R54 — empresas conservadoras de ascensores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r54-empresas-conservadoras-ascensores.md).
+Documento: [R52 — empresas conservadoras de ascensores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r50-empresas-conservadoras-ascensores.md).
 
 
-## Última investigación: R59
-R59 investigó software para empresas argentinas de catering, viandas recurrentes y comedores corporativos/institucionales.
+## Última investigación: R57
+R57 investigó software para empresas argentinas de catering, viandas recurrentes y comedores corporativos/institucionales.
 
 **Compradores:** dueños de empresas de viandas/catering, responsables de operaciones, producción, despacho y administración; del lado cliente, RR. HH., compras y administración de empresas con comedor o beneficio alimentario.
 
@@ -311,11 +311,11 @@ R59 investigó software para empresas argentinas de catering, viandas recurrente
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos, clientes ni pagos propios. Precios, métricas y testimonios comerciales se atribuyen a los proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-Documento: [R59 — software para catering, viandas y comedores corporativos](../01-rubros/11-alimentos-gastronomia-y-catering/r59-software-catering-viandas-comedores-argentina.md).
+Documento: [R57 — software para catering, viandas y comedores corporativos](../01-rubros/11-alimentos-gastronomia-y-catering/r55-software-catering-viandas-comedores-argentina.md).
 
 
-## Última investigación: R60
-R60 estudió software de gestión para clubes de barrio, asociaciones deportivas amateur, academias y complejos deportivos argentinos.
+## Última investigación: R58
+R58 estudió software de gestión para clubes de barrio, asociaciones deportivas amateur, academias y complejos deportivos argentinos.
 
 **Compradores:** comisiones directivas, tesorerías, secretarías, administradores de socios/cobranzas y coordinadores deportivos.
 
@@ -327,10 +327,10 @@ R60 estudió software de gestión para clubes de barrio, asociaciones deportivas
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, pilotos ni pagos propios. Las métricas de uso y mora de proveedores se atribuyen a ellos. Encuesta autoseleccionada y muestra de clientes no representativas. No se estimaron TAM, MRR ni ROI.
 
-Documento: [R60 — gestión de clubes deportivos](../01-rubros/12-deportes-y-clubes/r60-software-gestion-clubes-deportivos-argentina.md).
+Documento: [R58 — gestión de clubes deportivos](../01-rubros/12-deportes-y-clubes/r56-software-gestion-clubes-deportivos-argentina.md).
 
 
-## R61 — Software para operadores de turismo estudiantil y viajes de egresados (2026-11-29)
+## R59 — Software para operadores de turismo estudiantil y viajes de egresados (2026-11-29)
 
 **Veredicto: NO-GO** para otro ERP/SaaS generalista de turismo estudiantil. Los compradores identificables son operadores organizadores, agencias comercializadoras, titulares, responsables de administración/cobranzas y equipos de operaciones. La regulación exige CTE a organizadores que contratan directamente; los operadores cargan contratos y pólizas en la plataforma oficial y deben gestionar documentación de prestadores y destinos. Esto acredita complejidad administrativa, no una brecha comercial.
 
@@ -340,23 +340,23 @@ Documento: [R60 — gestión de clubes deportivos](../01-rubros/12-deportes-y-cl
 
 **Decisión:** NO-GO para otro sistema integral. No desarrollar ERP, CRM, portal de pagos ni gestor de pólizas genérico para este segmento. Solo reconsiderar ante evidencia de un flujo estrecho con fallas repetidas, comprador y presupuesto verificables.
 
-**Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, pilotos, clientes ni pagos. Precios, funcionalidades y métricas de uso son declaraciones comerciales, no ventas auditadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R61 — turismo estudiantil](../01-rubros/13-turismo-y-viajes/r61-software-turismo-estudiantil-argentina.md).
+**Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, pilotos, clientes ni pagos. Precios, funcionalidades y métricas de uso son declaraciones comerciales, no ventas auditadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R59 — turismo estudiantil](../01-rubros/13-turismo-y-viajes/r57-software-turismo-estudiantil-argentina.md).
 
 
-## R62 — Software para playas de estacionamiento y cocheras (2026-11-29)
+## R60 — Software para playas de estacionamiento y cocheras (2026-11-29)
 
 **Veredicto: NO-GO** para otro SaaS generalista. Compradores: dueños y administradores de playas, garages y operadores con varias sedes o abonados. Necesidades: tickets, patentes, tarifas, caja por turno, abonados, ocupación, reservas, ARCA, QR, cámaras y barreras. La oferta argentina incluye Staciona (ARS 9.900–39.900/mes), FAMA (ARS 30.000/mes), ParkOS, ParkGO, AdminParking (USD 99/mes hasta 50 espacios + USD 50 por bloque adicional de 50), FacilParking, ADDPark, E-PARKING, TicketControl, Yrix Park, Parqueadero.app, Sintesys, Grandi y Asociados, JR-Parking, Kaelco, ParkingNube, ZonaPark, uParking, Adiasoft y Partrax. Los precios de proveedores son declaraciones comerciales, no ventas verificadas. Caja, abonados, tickets, tarifas, facturación, ocupación, hardware y reservas están cubiertos por varias propuestas. No se encontró una brecha residual repetida con comprador y presupuesto verificables.
 
-**Límites:** investigación secundaria, sin entrevistas, pruebas, pilotos, clientes ni pagos propios. No se verificaron adopción, retención, ingresos ni calidad de integraciones. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R62 — estacionamientos y cocheras](../01-rubros/14-comercio-minorista-y-estacionamientos/r62-software-estacionamientos-cocheras-argentina.md).
+**Límites:** investigación secundaria, sin entrevistas, pruebas, pilotos, clientes ni pagos propios. No se verificaron adopción, retención, ingresos ni calidad de integraciones. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R60 — estacionamientos y cocheras](../01-rubros/14-comercio-minorista-y-estacionamientos/r58-software-estacionamientos-cocheras-argentina.md).
 
 
-## Última investigación: R66
-R66 evaluó software para distribuidoras argentinas de gas envasado. El RNIGLP, según informe de Jefatura de Gabinete ante Diputados, registra 376 distribuidores de envases de hasta 45 kg; el dato identifica un universo regulado, no compradores SaaS activos. Se identificaron AppDeliveryGas (plan gratuito para un vehículo y plan Empresa a cotizar), Reparto.cloud (planes publicados de ARS 39.999 a 99.999/mes), Adiasoft, XpertoGas y ERPgas. La cobertura pública incluye pedidos, rutas, envases retornables, cobranza, caja, apps de choferes y reportes. Adiasoft aclara que su facturación configurada para Argentina aún no emite comprobantes fiscales ARCA. No se encontró una brecha residual repetida y pagable que permita justificar otro sistema integral.
+## Última investigación: R63
+R63 evaluó software para distribuidoras argentinas de gas envasado. El RNIGLP, según informe de Jefatura de Gabinete ante Diputados, registra 376 distribuidores de envases de hasta 45 kg; el dato identifica un universo regulado, no compradores SaaS activos. Se identificaron AppDeliveryGas (plan gratuito para un vehículo y plan Empresa a cotizar), Reparto.cloud (planes publicados de ARS 39.999 a 99.999/mes), Adiasoft, XpertoGas y ERPgas. La cobertura pública incluye pedidos, rutas, envases retornables, cobranza, caja, apps de choferes y reportes. Adiasoft aclara que su facturación configurada para Argentina aún no emite comprobantes fiscales ARCA. No se encontró una brecha residual repetida y pagable que permita justificar otro sistema integral.
 
-**Decisión:** NO-GO. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y claims son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R66 — distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md).
+**Decisión:** NO-GO. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y claims son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R63 — distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r61-software-distribuidoras-gas-envasado-argentina.md).
 
 
-## Última investigación: R67
-R67 evaluó software para empresas argentinas de transporte escolar. La Provincia de Buenos Aires mantiene un marco de habilitación y fiscalización de estos servicios. La AGCBA auditó el circuito porteño de 2024 y observó debilidades documentales y de trazabilidad en una muestra de contrataciones públicas; estos hallazgos no representan a todos los operadores privados. Se identificaron Tu Combi (ARS 99.900–599.900+/mes según flota), CombiGo (ARS 87.000–250.000/mes según flota), miRuta School (ARS 79.000–115.000/mes), ServisX, Busbanz y GeoEscolar. Los productos cubren rutas, alumnos, conductores, seguimiento, asistencia, avisos, pagos y documentación en distintos grados.
+## Última investigación: R64
+R64 evaluó software para empresas argentinas de transporte escolar. La Provincia de Buenos Aires mantiene un marco de habilitación y fiscalización de estos servicios. La AGCBA auditó el circuito porteño de 2024 y observó debilidades documentales y de trazabilidad en una muestra de contrataciones públicas; estos hallazgos no representan a todos los operadores privados. Se identificaron Tu Combi (ARS 99.900–599.900+/mes según flota), CombiGo (ARS 87.000–250.000/mes según flota), miRuta School (ARS 79.000–115.000/mes), ServisX, Busbanz y GeoEscolar. Los productos cubren rutas, alumnos, conductores, seguimiento, asistencia, avisos, pagos y documentación en distintos grados.
 
-**Decisión:** NO-GO para otro SaaS integral. No se encontró una brecha residual repetida y con presupuesto verificable frente a la cobertura de competidores directos. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y funcionalidades son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R67 — transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/r67-software-transporte-escolar-argentina.md).
+**Decisión:** NO-GO para otro SaaS integral. No se encontró una brecha residual repetida y con presupuesto verificable frente a la cobertura de competidores directos. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y funcionalidades son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R64 — transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/r61-software-transporte-escolar-argentina.md).
