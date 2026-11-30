@@ -1,4 +1,4 @@
-# R40 — operación de guardias y cobertura de objetivos en empresas de seguridad privada
+# R38 — operación de guardias y cobertura de objetivos en empresas de seguridad privada
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria; no se aprueba producto.  
@@ -159,7 +159,7 @@ La hipótesis debe competir contra los portales de clientes ya ofrecidos por Sof
 
 ## 9. Próximo paso
 
-Cerrar la formulación genérica y cambiar de vertical en R41. Si se retoma la pregunta residual, debe hacerse desde el comprador que contrata seguridad, no desde el proveedor de guardias, y buscar pruebas de fallas actuales, costos y sistemas ya utilizados.
+Cerrar la formulación genérica y cambiar de vertical en R39. Si se retoma la pregunta residual, debe hacerse desde el comprador que contrata seguridad, no desde el proveedor de guardias, y buscar pruebas de fallas actuales, costos y sistemas ya utilizados.
 
 ## 10. Límites de investigación
 

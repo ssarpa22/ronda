@@ -1,4 +1,4 @@
-# R48 — operadores de residuos patogénicos y peligrosos
+# R46 — operadores de residuos patogénicos y peligrosos
 
 **Fecha:** 2026-11-29  
 **Pregunta:** ¿los generadores, transportistas y plantas de tratamiento de residuos patogénicos en Argentina tienen una brecha digital recurrente y desatendida en manifiestos, cadena de custodia, logística, certificados y documentación de cumplimiento?

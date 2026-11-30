@@ -1,4 +1,4 @@
-# R41 — lavanderías industriales y trazabilidad de ropa hospitalaria
+# R39 — lavanderías industriales y trazabilidad de ropa hospitalaria
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria  

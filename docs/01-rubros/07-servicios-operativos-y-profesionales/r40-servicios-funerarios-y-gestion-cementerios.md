@@ -1,4 +1,4 @@
-# R42 — servicios funerarios, cocherías y gestión de cementerios
+# R40 — servicios funerarios, cocherías y gestión de cementerios
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria.  
