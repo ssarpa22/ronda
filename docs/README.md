@@ -38,3 +38,6 @@ Los documentos de rondas antiguas que permanecen directamente en `docs/` son ver
 - No extrapolar una muestra o un caso aislado a todo un sector.
 - No estimar TAM, MRR, ROI, ahorros ni pérdidas evitables sin datos suficientes.
 - GO requiere comprador identificable, dolor no resuelto y evidencia de presupuesto o compromiso de piloto.
+
+
+- [R66 — software para distribuidoras de gas envasado](01-rubros/02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md) — NO-GO.
