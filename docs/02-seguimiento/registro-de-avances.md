@@ -796,7 +796,7 @@ Se identificaron nuevos candidatos con abonos publicados:
 
 **Interpretación:** la existencia de SaaS especializados no cierra la oportunidad. La pregunta comercial pasa a ser si una solución sencilla, accesible y enfocada puede servir mejor a una empresa que hoy resuelve procesos con chat, planillas y llamadas.
 
-**Documento:** [R35 ampliada: cadena de frío, pérdidas y brecha de adopción](trigesimoseptima-ronda-cadena-frio-perdidas-operativas-argentina-2026-11-29.md).
+**Documento:** [R35 ampliada: cadena de frío, pérdidas y brecha de adopción](../01-rubros/02-logistica-transporte-y-agro/r35-cadena-de-frio-y-perdidas-operativas.md).
 
 
 ## 2026-11-29 — R35 ampliación: contraste competitivo, precios y fricciones de flotas
@@ -816,7 +816,7 @@ Se identificaron nuevos candidatos con abonos publicados:
 
 **Límites:** precios tomados de páginas públicas, sujetos a cambios y sin cotización; claims de proveedores no verificados; Reddit aislado; G2 internacional; IDT de Avancargo con potencial sesgo comercial. No hubo entrevistas, pilotos, clientes ni pagos; no se estimó TAM, MRR, ROI ni ahorro.
 
-**Documento:** [R35 — contraste competitivo, precios y fricciones para flotas pequeñas y medianas](R35-contraste-competitivo-precios-y-fricciones-flotas-argentina-2026-11-29.md).
+**Documento:** [R35 — contraste competitivo, precios y fricciones para flotas pequeñas y medianas](../01-rubros/02-logistica-transporte-y-agro/r35-ampliacion-competencia-y-precios-flotas.md).
 
 
 ## 2026-11-29 — R35 ampliación: compradores, operación real y saturación de bolsas de cargas
@@ -837,7 +837,7 @@ Se identificaron nuevos candidatos con abonos publicados:
 
 **Límites:** investigación secundaria; no hubo entrevistas propias, contactos, pilotos, clientes, pagos ni acceso a datos privados. CFI y BID/UNSAM/GCBA aportan evidencia documental, pero tienen alcance y antigüedad específicos. IDT es de un actor comercial. Claims de plataformas no verificados. No se estimó TAM, MRR, ROI, ahorro ni disposición a pagar. Desarrollo continúa bloqueado.
 
-**Documento:** [R35 — compradores, operación real y saturación de bolsas de cargas](R35-compradores-operacion-real-y-saturacion-bolsas-cargas-argentina-2026-11-29.md).
+**Documento:** [R35 — compradores, operación real y saturación de bolsas de cargas](../01-rubros/02-logistica-transporte-y-agro/r35-ampliacion-compradores-y-bolsas-de-cargas.md).
 
 
 ## 2026-11-29 — R36: rendición de entregas y documentación en distribuidores regionales
@@ -857,7 +857,7 @@ Se identificaron nuevos candidatos con abonos publicados:
 
 **Limitaciones:** investigación secundaria; sin contactos, entrevistas, pilotos, clientes, pagos ni datos privados. Los avisos prueban tareas, no ineficiencia. Los casos comerciales son claims. El estudio NEA+ es una sola empresa. No se estimó TAM, MRR, ROI, ahorro ni pérdidas evitables.
 
-**Documento:** [R36 — rendición y documentación en distribuidores](../01-rondas/30-39/R34-rendicion-entregas-documentacion-distribuidores.md).
+**Documento:** [R36 — rendición y documentación en distribuidores](../01-rubros/02-logistica-transporte-y-agro/r36-rendicion-entregas-documentacion-distribuidores.md).
 
 
 ## 2026-11-29 — Apertura de oportunidad independiente: agenda docente institucional
@@ -939,7 +939,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas propias, pruebas, pilotos, clientes ni pagos. Los casos históricos no prueban prevalencia actual; Reddit es anecdótico; las capacidades y métricas de proveedores son declaraciones comerciales. No se estimó mercado, ingresos, ROI ni ahorro.
 
-**Documento:** [R37 — conciliación multiempresa y brecha residual](../01-rondas/30-39/R35-conciliacion-multiempresa-y-brecha-residual.md).
+**Documento:** [R37 — conciliación multiempresa y brecha residual](../01-rubros/02-logistica-transporte-y-agro/r37-conciliacion-multiempresa-y-brecha-residual.md).
 
 
 ## 2026-11-29 — R38: operación de guardias y seguridad privada
@@ -966,7 +966,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas propias, pruebas de producto, pilotos, clientes, pagos ni acceso a datos privados. La auditoría pública corresponde a CABA y al ejercicio 2024; la cifra sectorial procede de una nota secundaria; los módulos y problemas mencionados por proveedores son claims comerciales. No se estimó TAM, MRR, ROI, ahorro ni pérdidas evitables.
 
-**Documento:** [R38 — operación de guardias y seguridad privada](../01-rondas/40-49/R36-operacion-guardias-seguridad-privada.md).
+**Documento:** [R38 — operación de guardias y seguridad privada](../01-rubros/07-servicios-operativos-y-profesionales/r38-operacion-guardias-seguridad-privada.md).
 
 
 ## 2026-11-29 — R39: lavanderías industriales y trazabilidad textil
@@ -981,7 +981,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables. Desarrollo bloqueado.
 
-**Documento:** [R39 — lavanderías industriales y trazabilidad textil](../01-rondas/40-49/R37-lavanderias-industriales-trazabilidad-textil.md).
+**Documento:** [R39 — lavanderías industriales y trazabilidad textil](../01-rubros/07-servicios-operativos-y-profesionales/r39-lavanderias-industriales-trazabilidad-textil.md).
 
 
 ## 2026-11-29 — R40: servicios funerarios, cocherías y gestión de cementerios
@@ -1004,7 +1004,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Claims de proveedores no equivalen a resultados independientes; la comparación de SFUN tiene interés comercial explícito. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables.
 
-**Documento:** [R40 — servicios funerarios y gestión de cementerios](../01-rondas/40-49/R38-servicios-funerarios-y-gestion-cementerios.md).
+**Documento:** [R40 — servicios funerarios y gestión de cementerios](../01-rubros/07-servicios-operativos-y-profesionales/r40-servicios-funerarios-y-gestion-cementerios.md).
 
 
 ## 2026-11-29 — R41: servicios técnicos y talleres de reparación
@@ -1021,7 +1021,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas funcionales, altas en demos, pilotos, clientes ni pagos. Métricas y beneficios de proveedores son claims comerciales. No se estimaron TAM, MRR, ROI, ahorros ni pérdidas evitables.
 
-**Documento:** [R41 — servicios técnicos y talleres de reparación](../01-rondas/40-49/R39-servicios-tecnicos-y-talleres-reparacion.md).
+**Documento:** [R41 — servicios técnicos y talleres de reparación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r41-servicios-tecnicos-y-talleres-reparacion.md).
 
 
 ## 2026-11-29 — R42: autoescuelas y academias de conducción
@@ -1040,7 +1040,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Logos, adopción y testimonios son claims comerciales. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R42 — autoescuelas y academias de conducción](../01-rondas/40-49/R40-autoescuelas-y-academias-conduccion.md).
+**Documento:** [R42 — autoescuelas y academias de conducción](../01-rubros/07-servicios-operativos-y-profesionales/r42-autoescuelas-y-academias-conduccion.md).
 
 
 ## 2026-11-29 — R43: empresas de control de plagas y fumigación
@@ -1059,7 +1059,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Claims de proveedores no auditados. La normativa de productos no se confunde con requisitos locales de prestación del servicio. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R43 — control de plagas y fumigación](../01-rondas/40-49/R41-control-plagas-y-fumigacion.md).
+**Documento:** [R43 — control de plagas y fumigación](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r43-control-plagas-y-fumigacion.md).
 
 
 ## 2026-11-29 — R44: alquiler y operación de baños químicos/sanitarios portátiles
@@ -1076,7 +1076,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Licitaciones prueban compras de servicios, no problemas de software. Claims de proveedores no auditados; precios comparativos secundarios. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R44 — baños químicos y sanitarios portátiles](../01-rondas/40-49/R42-banos-quimicos-y-sanitarios-portatiles.md).
+**Documento:** [R44 — baños químicos y sanitarios portátiles](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r44-banos-quimicos-y-sanitarios-portatiles.md).
 
 
 ## 2026-11-29 — R45: cooperativas de agua potable
@@ -1095,7 +1095,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; UNLP 2022 y OCDE/SIPH 2016 son referencias históricas. Claims de proveedores no auditados; precio de Todosoft publicado pero sin ventas verificadas. Sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R45 — cooperativas de agua potable](../01-rondas/40-49/R43-cooperativas-agua-potable.md).
+**Documento:** [R45 — cooperativas de agua potable](../01-rubros/06-ambiente-servicios-publicos-y-energia/r45-cooperativas-agua-potable.md).
 
 
 ## 2026-11-29 — R46: operadores de residuos patogénicos y peligrosos
@@ -1114,7 +1114,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria. Las licitaciones prueban compra del servicio, no software; montos no atribuibles a tecnología. Claims privados no auditados; registros GBA no son censo nacional; SIMEL tiene alcance condicionado por Ley 24.051. Sin entrevistas, pruebas, pilotos ni pagos. Sin TAM/MRR/ROI.
 
-**Documento:** [R46 — residuos patogénicos y trazabilidad](../01-rondas/40-49/R44-residuos-patogenicos-trazabilidad.md).
+**Documento:** [R46 — residuos patogénicos y trazabilidad](../01-rubros/06-ambiente-servicios-publicos-y-energia/r46-residuos-patogenicos-trazabilidad.md).
 
 
 ## 2026-11-29 — R47: alquiler de equipamiento médico domiciliario
@@ -1129,7 +1129,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria. Sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros. Los montos de compras públicas corresponden al alquiler de equipos, no a software.
 
-**Documento:** [R47 — alquiler de equipamiento médico domiciliario](../01-rondas/40-49/R45-alquiler-equipamiento-medico-domiciliario.md).
+**Documento:** [R47 — alquiler de equipamiento médico domiciliario](../01-rubros/05-salud-y-ciencias-de-vida/r47-alquiler-equipamiento-medico-domiciliario.md).
 
 
 ## 2026-11-29 — R48: mantenimiento y recarga de extintores
@@ -1146,7 +1146,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R48 — mantenimiento y recarga de extintores](../01-rondas/40-49/R46-mantenimiento-recarga-extintores.md).
+**Documento:** [R48 — mantenimiento y recarga de extintores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r48-mantenimiento-recarga-extintores.md).
 
 
 ## 2026-11-29 — R49: laboratorios de calibración metrológica
@@ -1163,7 +1163,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Los precios y capacidades de proveedores son declaraciones publicadas, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R49 — laboratorios de calibración metrológica](../01-rondas/40-49/R47-laboratorios-calibracion-metrologica.md).
+**Documento:** [R49 — laboratorios de calibración metrológica](../01-rubros/01-industria-manufactura-y-calidad/r49-laboratorios-calibracion-metrologica.md).
 
 
 ## 2026-11-29 — R50: laboratorios de análisis clínicos y bioquímicos
@@ -1182,7 +1182,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. El dato de FBA no es censo total; el directorio privado no es registro oficial. Precios y capacidades de proveedores no equivalen a ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R50 — laboratorios de análisis clínicos y bioquímicos](../01-rondas/40-49/R48-laboratorios-analisis-clinicos.md).
+**Documento:** [R50 — laboratorios de análisis clínicos y bioquímicos](../01-rubros/05-salud-y-ciencias-de-vida/r50-laboratorios-analisis-clinicos.md).
 
 
 ## 2026-11-29 — R51: profesionales y consultoras de Higiene y Seguridad laboral
@@ -1199,7 +1199,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Claims de producto, clientes y resultados no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R51 — software para profesionales y consultoras de Higiene y Seguridad laboral](../01-rondas/40-49/R49-consultoras-higiene-seguridad.md).
+**Documento:** [R51 — software para profesionales y consultoras de Higiene y Seguridad laboral](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r51-consultoras-higiene-seguridad.md).
 
 
 ## 2026-11-29 — R52: empresas conservadoras de ascensores
@@ -1218,7 +1218,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas, pilotos, clientes ni pagos. Precios y capacidades son declaraciones comerciales no auditadas. La lista de CAA no es censo; la regulación de CABA no se extrapola automáticamente al país. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R52 — software para empresas conservadoras de ascensores](../01-rondas/40-49/R50-empresas-conservadoras-ascensores.md).
+**Documento:** [R52 — software para empresas conservadoras de ascensores](../01-rubros/04-servicios-tecnicos-y-mantenimiento/r52-empresas-conservadoras-ascensores.md).
 
 
 ## 2026-11-29 — R53: mandatarios y gestorías del automotor
@@ -1237,7 +1237,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios, funciones y claims de uso no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R53 — mandatarios y gestorías del automotor](../01-rondas/40-49/R51-mandatarios-gestorias-automotor.md).
+**Documento:** [R53 — mandatarios y gestorías del automotor](../01-rubros/03-comercio-finanzas-y-administracion/r53-mandatarios-gestorias-automotor.md).
 
 
 ## 2026-11-29 — R54: software para clínicas y consultorios veterinarios
@@ -1256,7 +1256,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, pruebas, contactos, pilotos, clientes ni pagos. Precios y funciones son declaraciones públicas; claims de usuarios/calificaciones no auditados. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R54 — software para clínicas y consultorios veterinarios](../01-rondas/40-49/R52-software-veterinarias.md).
+**Documento:** [R54 — software para clínicas y consultorios veterinarios](../01-rubros/05-salud-y-ciencias-de-vida/r54-software-veterinarias.md).
 
 
 ## 2026-11-29 — R55: administración de alquileres para inmobiliarias argentinas
@@ -1275,7 +1275,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Precios y funcionalidades son declaraciones públicas; no se verificaron ventas, retención ni adopción. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R55 — administración de alquileres para inmobiliarias](../01-rubros/10-inmobiliario-y-administracion-de-alquileres/R53-administracion-alquileres-inmobiliarias-argentina.md).
+**Documento:** [R55 — administración de alquileres para inmobiliarias](../01-rubros/10-inmobiliario-y-administracion-de-alquileres/r55-administracion-alquileres-inmobiliarias-argentina.md).
 
 
 ## 2026-11-29 — R56: software para residencias geriátricas y hogares de adultos mayores
@@ -1296,25 +1296,25 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, pruebas funcionales, pilotos, clientes ni pagos. Los precios y funcionalidades son declaraciones públicas. El recuento de BienCuidar es un cruce secundario de registros, no censo oficial nacional; el dato de Orbi incluye categorías distintas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R56 — software para residencias geriátricas](../01-rubros/05-salud-y-ciencias-de-vida/R54-software-residencias-geriatricas-argentina.md).
+**Documento:** [R56 — software para residencias geriátricas](../01-rubros/05-salud-y-ciencias-de-vida/r56-software-residencias-geriatricas-argentina.md).
 
 
 ## R57 — Catering, viandas y comedores corporativos en Argentina (2026-11-29)
-**Veredicto: NO-GO** para otro SaaS generalista. Se identificaron compradores operativos y demanda por servicios de alimentación, pero la oferta de software vertical ya cubre pedidos multicanal, menús, producción, compras, stock, despacho, conciliación, comedores, copagos y reportes. Competidores con precios públicos: Cookep (desde USD 100/mes), Punto Viandas (desde ARS 46.900/mes), Nexo Impulsa (ARS 39.990–79.990/mes) y Meal Track Hub (ARS 30.000–69.000/mes), además de SPA Lunch, HiFood, gesti.ar y Brinden. Cookep publica +145.000 comidas en tres meses y +80 empresas en una plataforma; Punto Viandas publica +60 empresas y más de 2,1 millones de pedidos a marzo de 2026. Son datos propios de proveedores, no auditorías independientes. La normativa de trazabilidad alimentaria no demuestra una brecha comercial desatendida. No se encontró un flujo residual con repetición independiente, comprador y presupuesto verificables. Investigación secundaria sin entrevistas, pilotos ni pagos propios. Documento: [R57](../01-rubros/11-alimentos-gastronomia-y-catering/R55-software-catering-viandas-comedores-argentina.md).
+**Veredicto: NO-GO** para otro SaaS generalista. Se identificaron compradores operativos y demanda por servicios de alimentación, pero la oferta de software vertical ya cubre pedidos multicanal, menús, producción, compras, stock, despacho, conciliación, comedores, copagos y reportes. Competidores con precios públicos: Cookep (desde USD 100/mes), Punto Viandas (desde ARS 46.900/mes), Nexo Impulsa (ARS 39.990–79.990/mes) y Meal Track Hub (ARS 30.000–69.000/mes), además de SPA Lunch, HiFood, gesti.ar y Brinden. Cookep publica +145.000 comidas en tres meses y +80 empresas en una plataforma; Punto Viandas publica +60 empresas y más de 2,1 millones de pedidos a marzo de 2026. Son datos propios de proveedores, no auditorías independientes. La normativa de trazabilidad alimentaria no demuestra una brecha comercial desatendida. No se encontró un flujo residual con repetición independiente, comprador y presupuesto verificables. Investigación secundaria sin entrevistas, pilotos ni pagos propios. Documento: [R57](../01-rubros/11-alimentos-gastronomia-y-catering/r57-software-catering-viandas-comedores-argentina.md).
 
 
 ## R58 — Software de gestión para clubes deportivos en Argentina (2026-11-29)
-**Veredicto: NO-GO** para otro SaaS generalista. Compradores identificados: comisiones directivas, tesorerías, secretarías, administradores y coordinadores deportivos. Dolores observados: morosidad, conciliación de pagos, padrones, becas, comunicación, acceso, aptos médicos, reservas, torneos y contabilidad. Infobae publicó cifras de CuotaQ sobre 400 clubes usuarios: mora media del 48% en 2025 y 52% en agosto de 2026; no son estadísticas oficiales. CuotaQ también cita encuesta Táctica de 325 respuestas autoseleccionadas. Competencia local numerosa: Clubin (gratis hasta 50; planes ARS 69.000–189.000), Clubbi (gratis hasta 60; ARS 25.000–120.000), GestiónClub (gratis hasta 65), Klub (ARS 14.990–54.990), CuotaQ (desde ARS 50.000 + IVA), Clubify (USD 20–100), Lila, GoClub, SIGCLU, BRIO y otros. Los flujos centrales están cubiertos por varios productos; no apareció una brecha residual pagable y repetida. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Documento: [R58](../01-rubros/12-deportes-y-clubes/R56-software-gestion-clubes-deportivos-argentina.md).
+**Veredicto: NO-GO** para otro SaaS generalista. Compradores identificados: comisiones directivas, tesorerías, secretarías, administradores y coordinadores deportivos. Dolores observados: morosidad, conciliación de pagos, padrones, becas, comunicación, acceso, aptos médicos, reservas, torneos y contabilidad. Infobae publicó cifras de CuotaQ sobre 400 clubes usuarios: mora media del 48% en 2025 y 52% en agosto de 2026; no son estadísticas oficiales. CuotaQ también cita encuesta Táctica de 325 respuestas autoseleccionadas. Competencia local numerosa: Clubin (gratis hasta 50; planes ARS 69.000–189.000), Clubbi (gratis hasta 60; ARS 25.000–120.000), GestiónClub (gratis hasta 65), Klub (ARS 14.990–54.990), CuotaQ (desde ARS 50.000 + IVA), Clubify (USD 20–100), Lila, GoClub, SIGCLU, BRIO y otros. Los flujos centrales están cubiertos por varios productos; no apareció una brecha residual pagable y repetida. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Documento: [R58](../01-rubros/12-deportes-y-clubes/r58-software-gestion-clubes-deportivos-argentina.md).
 
 
 ## 2026-11-29 — R59: operadores de turismo estudiantil y viajes de egresados
 
-**Veredicto: NO-GO** para otro ERP/SaaS generalista. La regulación argentina implica contratos, pólizas, prestadores, destinos y carga documental; sin embargo, existen competidores verticales directos. Pupil/Softur cubre contratos por colegio, pasajeros, liberados, cuotas, chequeras, cobranzas, reportes, autogestión, manifiestos y seguros. Pax Manager declara contratos, CRM, recaudación, conciliación bancaria, ARCA, portal de pasajeros y automatización de pólizas. iEVT cubre planes de cuotas por familia, ajustes, cobros y recordatorios; sus planes generales publicados son ARS 78.000/112.000 mensuales con pago trimestral, no precio confirmado del módulo estudiantil. GTOUR cubre contratos, chequeras, contingentes, recaudación, proveedores, logística y reporting. No se encontró evidencia independiente de una brecha residual repetida y pagable. Investigación secundaria, sin entrevistas, pruebas, pilotos ni pagos. Documento: [R59](../01-rubros/13-turismo-y-viajes/R57-software-turismo-estudiantil-argentina.md).
+**Veredicto: NO-GO** para otro ERP/SaaS generalista. La regulación argentina implica contratos, pólizas, prestadores, destinos y carga documental; sin embargo, existen competidores verticales directos. Pupil/Softur cubre contratos por colegio, pasajeros, liberados, cuotas, chequeras, cobranzas, reportes, autogestión, manifiestos y seguros. Pax Manager declara contratos, CRM, recaudación, conciliación bancaria, ARCA, portal de pasajeros y automatización de pólizas. iEVT cubre planes de cuotas por familia, ajustes, cobros y recordatorios; sus planes generales publicados son ARS 78.000/112.000 mensuales con pago trimestral, no precio confirmado del módulo estudiantil. GTOUR cubre contratos, chequeras, contingentes, recaudación, proveedores, logística y reporting. No se encontró evidencia independiente de una brecha residual repetida y pagable. Investigación secundaria, sin entrevistas, pruebas, pilotos ni pagos. Documento: [R59](../01-rubros/13-turismo-y-viajes/r59-software-turismo-estudiantil-argentina.md).
 
 
 ## 2026-11-29 — R60: software para playas de estacionamiento y cocheras
 
-**Veredicto: NO-GO** para otro SaaS generalista. Compradores identificables: dueños/administradores de playas, garages y operadores multi-sede. Necesidades: registro por patente, tickets, tarifas, caja por turno, abonados, ocupación, reservas, facturación ARCA, QR, cámaras y barreras. Competencia: Staciona (ARS 9.900–39.900/mes), FAMA (ARS 30.000/mes), ParkOS, ParkGO, AdminParking (USD 99/mes hasta 50 espacios + USD 50 por bloque adicional), FacilParking, ADDPark, E-PARKING, TicketControl, Yrix Park, Parqueadero.app, Sintesys, Grandi y Asociados, JR-Parking, Kaelco, ParkingNube, ZonaPark, uParking, Adiasoft y Partrax. La oferta cubre los flujos principales, desde soluciones mobile-first económicas hasta sistemas integrados con hardware. No se halló brecha residual con evidencia independiente de repetición y presupuesto. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos. Documento: [R60](../01-rubros/14-comercio-minorista-y-estacionamientos/R58-software-estacionamientos-cocheras-argentina.md).
+**Veredicto: NO-GO** para otro SaaS generalista. Compradores identificables: dueños/administradores de playas, garages y operadores multi-sede. Necesidades: registro por patente, tickets, tarifas, caja por turno, abonados, ocupación, reservas, facturación ARCA, QR, cámaras y barreras. Competencia: Staciona (ARS 9.900–39.900/mes), FAMA (ARS 30.000/mes), ParkOS, ParkGO, AdminParking (USD 99/mes hasta 50 espacios + USD 50 por bloque adicional), FacilParking, ADDPark, E-PARKING, TicketControl, Yrix Park, Parqueadero.app, Sintesys, Grandi y Asociados, JR-Parking, Kaelco, ParkingNube, ZonaPark, uParking, Adiasoft y Partrax. La oferta cubre los flujos principales, desde soluciones mobile-first económicas hasta sistemas integrados con hardware. No se halló brecha residual con evidencia independiente de repetición y presupuesto. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos. Documento: [R60](../01-rubros/14-comercio-minorista-y-estacionamientos/r60-software-estacionamientos-cocheras-argentina.md).
 
 
 ## 2026-11-29 — R61: software de gestión para ópticas en Argentina
@@ -1329,7 +1329,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R61 — software de gestión para ópticas](../01-rubros/15-salud-visual-y-opticas/R59-software-gestion-opticas-argentina.md).
+**Documento:** [R61 — software de gestión para ópticas](../01-rubros/15-salud-visual-y-opticas/r61-software-gestion-opticas-argentina.md).
 
 
 ## 2026-11-29 — R62: software para laboratorios dentales en Argentina
@@ -1344,7 +1344,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria, sin contactos ni entrevistas propias, demos, pruebas, pilotos, clientes o pagos. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R62 — laboratorios dentales](../01-rubros/05-salud-y-ciencias-de-vida/R60-software-laboratorios-dentales-argentina.md).
+**Documento:** [R62 — laboratorios dentales](../01-rubros/05-salud-y-ciencias-de-vida/r62-software-laboratorios-dentales-argentina.md).
 
 
 ## 2026-11-29 — R63: software para distribuidoras de gas envasado
@@ -1363,7 +1363,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y claims son declaraciones de proveedores, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R63 — software para distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/R61-software-distribuidoras-gas-envasado-argentina.md).
+**Documento:** [R63 — software para distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r63-software-distribuidoras-gas-envasado-argentina.md).
 
 
 ## 2026-11-29 — R64: software para empresas de transporte escolar en Argentina
@@ -1382,7 +1382,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y funciones son declaraciones de proveedores, no ventas verificadas. La auditoría AGCBA se limita a una muestra de contrataciones públicas de CABA. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R64 — software para empresas de transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/R61-software-transporte-escolar-argentina.md).
+**Documento:** [R64 — software para empresas de transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/r64-software-transporte-escolar-argentina.md).
 
 
 ## 2026-11-29 — R65: alquiler de mobiliario y equipamiento para eventos
