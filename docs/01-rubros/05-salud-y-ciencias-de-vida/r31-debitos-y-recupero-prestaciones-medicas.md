@@ -1,4 +1,4 @@
-# Ronda 33 — Débitos, rechazos y recupero de prestaciones médicas en Argentina
+# Ronda 31 — Débitos, rechazos y recupero de prestaciones médicas en Argentina
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria completada  
