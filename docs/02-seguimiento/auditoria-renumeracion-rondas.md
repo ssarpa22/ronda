@@ -39,9 +39,7 @@ Se encontraron tres piezas bajo R37: cadena de frío, contraste competitivo/prec
 
 ## Criterio de organización
 
-La renumeración no cambia la ubicación temática de las investigaciones. Cada documento permanece en su carpeta de rubro; solo cambia su número de ronda y la referencia cronológica en los índices principales.
-
-Los documentos históricos ampliados que viven directamente en `docs/` se conservan como archivo. No se eliminó contenido de investigación.
+La renumeración no cambia la ubicación temática de las investigaciones. Las fichas temáticas permanecen en sus carpetas de rubro; se actualizaron sus nombres, encabezados y referencias. Las copias históricas ampliadas que viven directamente en `docs/` se conservan como archivo y no se eliminaron.
 
 ## Límites de la auditoría
 

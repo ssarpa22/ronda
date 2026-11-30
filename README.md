@@ -12,8 +12,9 @@ Ronda busca oportunidades de software B2B con compradores identificables, proble
 2. [Investigaciones ordenadas por rubro](docs/01-rubros/README.md)
 3. [Estado actual y decisiones](docs/02-seguimiento/estado-actual.md)
 4. [Registro cronológico](docs/02-seguimiento/registro-de-avances.md)
-5. [Roadmap](docs/02-seguimiento/roadmap.md)
-6. [Validación comercial](docs/03-validacion/validacion-comercial.md)
+5. [Auditoría de numeración](docs/02-seguimiento/auditoria-renumeracion-rondas.md)
+6. [Roadmap](docs/02-seguimiento/roadmap.md)
+7. [Validación comercial](docs/03-validacion/validacion-comercial.md)
 
 ## Organización
 | Carpeta | Contenido |

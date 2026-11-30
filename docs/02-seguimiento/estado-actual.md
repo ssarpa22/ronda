@@ -4,6 +4,8 @@
 
 **Último avance:** R64 — software para empresas de transporte escolar (NO-GO).
 
+**Numeración:** secuencia compactada y auditada; consultar [auditoría de numeración](auditoria-renumeracion-rondas.md).
+
 ## Decisiones vigentes
 
 | Ronda / segmento | Veredicto | Motivo resumido |

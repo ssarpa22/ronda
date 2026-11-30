@@ -3,6 +3,7 @@
 ## Navegación principal
 - [Investigaciones por rubro](01-rubros/README.md) — índice temático de todas las rondas documentadas.
 - [Estado actual](02-seguimiento/estado-actual.md) — decisiones, hipótesis abiertas y última investigación.
+- [Auditoría de numeración](02-seguimiento/auditoria-renumeracion-rondas.md) — huecos detectados, regla de compactación y trazabilidad.
 - [Registro cronológico](02-seguimiento/registro-de-avances.md) — historial completo de decisiones.
 - [Roadmap](02-seguimiento/roadmap.md) — etapas y criterios para avanzar.
 - [Validación comercial](03-validacion/validacion-comercial.md) — gates antes de desarrollar.
