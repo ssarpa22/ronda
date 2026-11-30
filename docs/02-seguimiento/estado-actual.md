@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R64 — software para empresas de transporte escolar (NO-GO).
+**Último avance:** R65 — software para alquiler de mobiliario y equipamiento para eventos (NO-GO).
 
 **Numeración:** secuencia compactada y auditada; consultar [auditoría de numeración](auditoria-renumeracion-rondas.md).
 
@@ -10,6 +10,7 @@
 
 | Ronda / segmento | Veredicto | Motivo resumido |
 |---|---|---|
+| R65 — alquiler de mobiliario y equipamiento para eventos | NO-GO | RentalFlow, gesti.ar y FLAP cubren reservas por fecha, stock, presupuestos, entregas, devoluciones y faltantes; no se halló brecha residual pagable. |
 | R63 — distribuidoras de gas envasado | NO-GO | El nicho tiene competidores directos que cubren envases, reparto, cobros y operación móvil; no se halló brecha residual con presupuesto verificable. |
 | R62 — laboratorios dentales | NO-GO | Competidores verticales cubren órdenes, trazabilidad, técnicos, materiales, portales, cuentas y cobranza; no se encontró brecha residual pagable. |
 | R61 — ópticas | NO-GO | Múltiples suites verticales cubren recetas, laboratorio, obras sociales, inventario, caja y ARCA; no se halló brecha residual repetida y pagable. |
@@ -362,3 +363,18 @@ R63 evaluó software para distribuidoras argentinas de gas envasado. El RNIGLP, 
 R64 evaluó software para empresas argentinas de transporte escolar. La Provincia de Buenos Aires mantiene un marco de habilitación y fiscalización de estos servicios. La AGCBA auditó el circuito porteño de 2024 y observó debilidades documentales y de trazabilidad en una muestra de contrataciones públicas; estos hallazgos no representan a todos los operadores privados. Se identificaron Tu Combi (ARS 99.900–599.900+/mes según flota), CombiGo (ARS 87.000–250.000/mes según flota), miRuta School (ARS 79.000–115.000/mes), ServisX, Busbanz y GeoEscolar. Los productos cubren rutas, alumnos, conductores, seguimiento, asistencia, avisos, pagos y documentación en distintos grados.
 
 **Decisión:** NO-GO para otro SaaS integral. No se encontró una brecha residual repetida y con presupuesto verificable frente a la cobertura de competidores directos. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y funcionalidades son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R64 — transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/r61-software-transporte-escolar-argentina.md).
+
+
+## Última investigación: R65 — alquiler de mobiliario y equipamiento para eventos
+
+**Compradores:** titulares de empresas de alquiler de sillas, mesas, vajilla, mantelería, livings, carpas, estructuras y equipamiento; responsables comerciales, depósito y logística. Directorios sectoriales listan proveedores en varias ciudades, pero no constituyen un censo de empresas compradoras.
+
+**Dolores/procesos:** disponibilidad por fecha, reservas superpuestas, presupuestos, señas y saldos, preparación de pedidos, entregas/retiros, devoluciones parciales, roturas, faltantes y subalquiler.
+
+**Competencia:** RentalFlow (ARS 300.000 de setup + ARS 40.000/mes, según su web; muestra Chaina Rental, Ikono Utilleria y Ekeka Rental como clientes), gesti.ar (ARS 60.000/mes básico y ARS 80.000/mes Combo Alquiler), FLAP Alquileres (stock por cantidad, reservas por rango, devoluciones parciales y faltantes), además de Goodshuffle Pro, Booqable y Rentman en el mercado internacional. Los precios y testimonios son declaraciones de proveedores, no auditorías de facturación o retención.
+
+**Decisión:** NO-GO para otro SaaS generalista de alquiler de eventos. Los flujos principales ya tienen cobertura local y extranjera; no se encontró una brecha residual repetida con presupuesto verificable.
+
+**Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos propios. Los directorios y estimaciones de búsquedas no son censos ni TAM. No se estimaron MRR, ROI ni ahorros.
+
+Documento: [R65 — alquiler de equipamiento para eventos](../01-rubros/17-alquileres-y-equipamiento-para-eventos/r65-software-alquiler-equipamiento-eventos-argentina.md).
