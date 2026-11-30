@@ -41,3 +41,6 @@ Los documentos de rondas antiguas que permanecen directamente en `docs/` son ver
 
 
 - [R66 — software para distribuidoras de gas envasado](01-rubros/02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md) — NO-GO.
+
+
+- [R67 — software para empresas de transporte escolar](01-rubros/16-transporte-escolar-y-movilidad-escolar/r67-software-transporte-escolar-argentina.md) — NO-GO.
