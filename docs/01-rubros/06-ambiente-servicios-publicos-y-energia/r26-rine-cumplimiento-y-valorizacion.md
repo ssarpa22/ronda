@@ -1,4 +1,4 @@
-# Vigésima séptima ronda: RINE, cumplimiento ambiental y valorización de residuos industriales en Buenos Aires
+# Vigésima primera ronda: RINE, cumplimiento ambiental y valorización de residuos industriales en Buenos Aires
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria  

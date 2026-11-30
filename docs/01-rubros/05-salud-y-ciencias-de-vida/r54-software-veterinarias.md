@@ -1,4 +1,4 @@
-# R56 — software de gestión para clínicas y consultorios veterinarios
+# R54 — software de gestión para clínicas y consultorios veterinarios
 
 **Fecha:** 2026-11-29  
 **Segmento:** consultorios veterinarios independientes, clínicas pequeñas/medianas y hospitales veterinarios argentinos.  

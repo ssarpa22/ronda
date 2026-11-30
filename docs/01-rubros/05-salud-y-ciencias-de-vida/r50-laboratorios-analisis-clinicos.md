@@ -1,4 +1,4 @@
-# R52 — laboratorios de análisis clínicos y bioquímicos
+# R50 — laboratorios de análisis clínicos y bioquímicos
 
 **Fecha:** 2026-11-29  
 **Segmento:** laboratorios argentinos independientes y redes pequeñas/medianas que realizan análisis clínicos y bacteriológicos, con foco en el sistema de información de laboratorio (LIS), integración de analizadores, resultados, facturación y relación con pacientes/obras sociales.

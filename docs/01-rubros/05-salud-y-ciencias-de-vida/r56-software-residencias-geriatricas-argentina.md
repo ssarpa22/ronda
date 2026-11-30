@@ -1,4 +1,4 @@
-# R58 — Software para residencias geriátricas y hogares de adultos mayores en Argentina
+# R56 — Software para residencias geriátricas y hogares de adultos mayores en Argentina
 
 **Fecha:** 2026-11-29  
 **Rubro:** salud, cuidados de larga duración y residencias para personas mayores.  
@@ -13,7 +13,7 @@ Se distingue de:
 - Sistemas hospitalarios/HIS y software de clínicas generales.
 - Servicios de cuidado domiciliario individual.
 - Directorios o marketplaces para encontrar residencias.
-- Software veterinario (R56) y laboratorios clínicos (R52).
+- Software veterinario (R54) y laboratorios clínicos (R50).
 
 ## 2. Compradores y tamaño observable
 
@@ -111,7 +111,7 @@ El segmento tiene compradores concretos y procesos complejos, pero ya existen m�
 
 No se descarta todo el mercado de cuidados de larga duración. Se descarta la formulación de un sistema integral nuevo que compita con Geriapp, Gentrix, PERTS, GERIGES, MedIT Care, InReside, Inforint, Intway y SGG.
 
-No desarrollar ni prototipar esta idea. Continuar con una vertical distinta en R59.
+No desarrollar ni prototipar esta idea. Continuar con una vertical distinta en R57.
 
 ## 8. Límites de investigación
 

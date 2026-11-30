@@ -1,4 +1,4 @@
-# R65 — software de gestión para laboratorios dentales en Argentina
+# R62 — software de gestión para laboratorios dentales en Argentina
 
 **Fecha:** 2026-11-29  
 **Veredicto:** **NO-GO** para desarrollar otro sistema integral de gestión para laboratorios dentales.
@@ -80,4 +80,4 @@ No se encontró una brecha residual con evidencia independiente de repetición, 
 
 Investigación secundaria. Se revisaron páginas de proveedores y documentos académicos públicos; no se contactó a laboratorios ni se realizaron entrevistas propias, demos, pruebas, pilotos o ventas. No se verificaron clientes, adopción, retención, ingresos, calidad de integraciones ni resultados declarados por proveedores. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Conclusión operativa:** descartar esta formulación y continuar con R66 en otro rubro, sin desarrollar un producto para laboratorios dentales.
+**Conclusión operativa:** descartar esta formulación y continuar con R63 en otro rubro, sin desarrollar un producto para laboratorios dentales.

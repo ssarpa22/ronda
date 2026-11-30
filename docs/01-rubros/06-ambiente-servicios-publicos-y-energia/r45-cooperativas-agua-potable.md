@@ -1,4 +1,4 @@
-# R47 — cooperativas de agua potable y saneamiento
+# R45 — cooperativas de agua potable y saneamiento
 
 **Fecha:** 2026-11-29  
 **Pregunta:** ¿las cooperativas argentinas de agua potable tienen una brecha operativa recurrente y desatendida en padrón, medidores, lecturas, facturación, cobranza, mantenimiento o atención al socio?
