@@ -1,4 +1,4 @@
-# Vigésima primera ronda: conciliación de cuentas corrientes y cobranzas B2B en Argentina
+# Vigésima segunda ronda: conciliación de cuentas corrientes y cobranzas B2B en Argentina
 
 **Fecha:** 2026-11-29  
 **Tipo:** investigación secundaria manual  
