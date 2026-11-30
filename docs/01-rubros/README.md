@@ -145,3 +145,9 @@ Laboratorios dentales y protésicos, gestión de órdenes, producción, trazabil
 Distribución de GLP envasado, control de envases retornables y reparto.
 
 - [R66 — software para distribuidoras de gas envasado en Argentina](02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md)
+
+
+## Transporte escolar y movilidad escolar
+Empresas de transporte escolar, operadores de combis, colegios y prestadores institucionales.
+
+- [R67 — software para empresas de transporte escolar en Argentina](16-transporte-escolar-y-movilidad-escolar/r67-software-transporte-escolar-argentina.md)
