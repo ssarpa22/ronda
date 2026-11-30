@@ -1,4 +1,4 @@
-# R49 — alquiler de equipamiento médico domiciliario: software de operación y activos
+# R47 — alquiler de equipamiento médico domiciliario: software de operación y activos
 
 **Fecha:** 2026-11-29  
 **Segmento investigado:** empresas argentinas que alquilan equipamiento médico para uso domiciliario e institucional: concentradores de oxígeno, CPAP/BiPAP, ventiladores, aspiradores, camas ortopédicas y equipos relacionados.  

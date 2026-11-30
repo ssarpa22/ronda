@@ -1,4 +1,4 @@
-# R45 — empresas de control de plagas y fumigación
+# R43 — empresas de control de plagas y fumigación
 
 **Fecha:** 2026-11-29  
 **Estado:** investigación secundaria.  

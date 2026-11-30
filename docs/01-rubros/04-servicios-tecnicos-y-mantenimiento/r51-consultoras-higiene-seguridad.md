@@ -1,4 +1,4 @@
-# R53 — software para profesionales y consultoras de Higiene y Seguridad laboral
+# R51 — software para profesionales y consultoras de Higiene y Seguridad laboral
 
 **Fecha:** 2026-11-29  
 **Segmento:** profesionales independientes, estudios y consultoras argentinas que prestan servicios externos de Higiene y Seguridad laboral a múltiples empresas y establecimientos.  

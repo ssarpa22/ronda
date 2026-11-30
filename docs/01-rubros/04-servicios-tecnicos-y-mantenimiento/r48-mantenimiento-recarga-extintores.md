@@ -1,4 +1,4 @@
-# R50 — mantenimiento y recarga de extintores: software de taller, inspecciones y trazabilidad
+# R48 — mantenimiento y recarga de extintores: software de taller, inspecciones y trazabilidad
 
 **Fecha:** 2026-11-29  
 **Segmento:** empresas argentinas habilitadas para fabricar, reparar, mantener y recargar extintores portátiles.  

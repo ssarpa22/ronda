@@ -1,4 +1,4 @@
-# R54 — software para empresas conservadoras de ascensores
+# R52 — software para empresas conservadoras de ascensores
 
 **Fecha:** 2026-11-29  
 **Segmento:** empresas argentinas conservadoras y mantenedoras de ascensores, montacargas, escaleras mecánicas y otros medios de elevación.  
