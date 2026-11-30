@@ -1,153 +1,105 @@
 # Índice de investigaciones por rubro
 
-La ubicación de cada documento responde al **rubro o problema investigado**, no al orden cronológico. El número de ronda se conserva en el nombre para mantener trazabilidad. Una investigación puede relacionarse con más de un rubro; se asigna una ubicación principal para evitar duplicar documentos.
+La ubicación de cada documento responde al **rubro o problema investigado**, no al orden cronológico. Los números de ronda son correlativos según la auditoría; las carpetas mantienen la clasificación temática.
 
 ## Exploración transversal y metodología
-Hipótesis iniciales, criterios de selección, compradores y señales de demanda que no pertenecen a un único sector.
-
-- [R08 — control acuerdos y excepciones](00-exploracion-y-metodologia/r08498
-- [R09 — comparacion verticales](00-exploracion-y-metodologia/r09607
-- [R10 — compradores y senales de compra](00-exploracion-y-metodologia/r10700
-- [R11 — evidencia operativa auditorias y servicentral](00-exploracion-y-metodologia/r11811
+- [R08 — control de acuerdos y excepciones](00-exploracion-y-metodologia/r08-control-acuerdos-y-excepciones.md)
+- [R09 — comparación de verticales](00-exploracion-y-metodologia/r09-comparacion-verticales.md)
+- [R10 — compradores y señales de compra](00-exploracion-y-metodologia/r10-compradores-y-senales-de-compra.md)
+- [R11 — evidencia operativa, auditorías y ServiceCentral](00-exploracion-y-metodologia/r11-evidencia-operativa-auditorias-y-servicentral.md)
 
 ## Industria, manufactura y calidad
-Minería, contratistas, fabricación, dossiers, soldadura, ensayos no destructivos y calibración metrológica.
-
-- [R12 — control documental mineria y contratistas](01-industria-manufactura-y-calidad/r121096
-- [R13 — tamano segmento y competencia documental](01-industria-manufactura-y-calidad/r131233
-- [R14 — dossiers calidad industrial](01-industria-manufactura-y-calidad/r141368
-- [R15 — fabricantes y trazabilidad dossiers](01-industria-manufactura-y-calidad/r151477
-- [R16 — microflujos soldadura end](01-industria-manufactura-y-calidad/r161602
-- [R17 — competencia soldadura end](01-industria-manufactura-y-calidad/r171707
-- [R18 — portales end e intercambio informes](01-industria-manufactura-y-calidad/r181812
-- [R19 — multiproveedor end y validacion](01-industria-manufactura-y-calidad/r191937
-- [R49 — laboratorios calibracion metrologica](01-industria-manufactura-y-calidad/r492054
+- [R12 — control documental en minería y contratistas](01-industria-manufactura-y-calidad/r12-control-documental-mineria-y-contratistas.md)
+- [R13 — tamaño de segmento y competencia documental](01-industria-manufactura-y-calidad/r13-tamano-segmento-y-competencia-documental.md)
+- [R14 — dossiers de calidad industrial](01-industria-manufactura-y-calidad/r14-dossiers-calidad-industrial.md)
+- [R15 — fabricantes y trazabilidad de dossiers](01-industria-manufactura-y-calidad/r15-fabricantes-y-trazabilidad-dossiers.md)
+- [R16 — microflujos de soldadura y END](01-industria-manufactura-y-calidad/r16-microflujos-soldadura-end.md)
+- [R17 — competencia en soldadura y END](01-industria-manufactura-y-calidad/r17-competencia-soldadura-end.md)
+- [R18 — portales END e intercambio de informes](01-industria-manufactura-y-calidad/r18-portales-end-e-intercambio-informes.md)
+- [R19 — multiproveedor END y validación](01-industria-manufactura-y-calidad/r19-multiproveedor-end-y-validacion.md)
+- [R47 — laboratorios de calibración metrológica](01-industria-manufactura-y-calidad/r49-laboratorios-calibracion-metrologica.md)
 
 ## Logística, transporte y agro
-Granos, pesajes, patios, cadena de frío, flotas, bolsas de cargas, distribución y conciliación logística.
-
-- [R23 — liquidaciones pesajes mermas granos](02-logistica-transporte-y-agro/r232321
-- [R24 — auditoria liquidaciones granos](02-logistica-transporte-y-agro/r242442
-- [R25 — turnos patios espera camiones](02-logistica-transporte-y-agro/r252553
-- [R35 — ampliacion competencia y precios flotas](02-logistica-transporte-y-agro/r352662
-- [R35 — ampliacion compradores y bolsas de cargas](02-logistica-transporte-y-agro/r352791
-- [R35 — cadena de frio y perdidas operativas](02-logistica-transporte-y-agro/r352924
-- [R36 — rendicion entregas documentacion distribuidores](02-logistica-transporte-y-agro/r363047
-- [R37 — conciliacion multiempresa y brecha residual](02-logistica-transporte-y-agro/r373192
+- [R23 — liquidaciones, pesajes y mermas de granos](02-logistica-transporte-y-agro/r23-liquidaciones-pesajes-mermas-granos.md)
+- [R24 — auditoría de liquidaciones de granos](02-logistica-transporte-y-agro/r24-auditoria-liquidaciones-granos.md)
+- [R25 — turnos de patios y espera de camiones](02-logistica-transporte-y-agro/r25-turnos-patios-espera-camiones.md)
+- [R35 — ampliación: competencia y precios de flotas](02-logistica-transporte-y-agro/r35-ampliacion-competencia-y-precios-flotas.md)
+- [R35 — ampliación: compradores y bolsas de cargas](02-logistica-transporte-y-agro/r35-ampliacion-compradores-y-bolsas-de-cargas.md)
+- [R35 — cadena de frío y pérdidas operativas](02-logistica-transporte-y-agro/r35-cadena-de-frio-y-perdidas-operativas.md)
+- [R36 — rendición de entregas y documentación de distribuidores](02-logistica-transporte-y-agro/r36-rendicion-entregas-documentacion-distribuidores.md)
+- [R37 — conciliación multiempresa y brecha residual](02-logistica-transporte-y-agro/r37-conciliacion-multiempresa-y-brecha-residual.md)
+- [R63 — distribuidoras de gas envasado](02-logistica-transporte-y-agro/r63-software-distribuidoras-gas-envasado-argentina.md)
 
 ## Comercio, finanzas y administración
-Garantías y devoluciones B2B, conciliación, compras, proveedores, gasto tecnológico y gestorías del automotor.
-
-- [R21 — rma garantias devoluciones b2b](03-comercio-finanzas-y-administracion/r213481
-- [R22 — conciliacion cobranzas b2b](03-comercio-finanzas-y-administracion/r223599
-- [R27 — control compras y discrepancias](03-comercio-finanzas-y-administracion/r273709
-- [R28 — auditoria telecom cloud saas](03-comercio-finanzas-y-administracion/r283829
-- [R53 — mandatarios gestorias automotor](03-comercio-finanzas-y-administracion/r533943
+- [R21 — RMA, garantías y devoluciones B2B](03-comercio-finanzas-y-administracion/r21-rma-garantias-devoluciones-b2b.md)
+- [R22 — conciliación de cobranzas B2B](03-comercio-finanzas-y-administracion/r22-conciliacion-cobranzas-b2b.md)
+- [R27 — control de compras y discrepancias](03-comercio-finanzas-y-administracion/r27-control-compras-y-discrepancias.md)
+- [R28 — auditoría de telecom, cloud y SaaS](03-comercio-finanzas-y-administracion/r28-auditoria-telecom-cloud-saas.md)
+- [R53 — mandatarios y gestorías del automotor](03-comercio-finanzas-y-administracion/r53-mandatarios-gestorias-automotor.md)
 
 ## Servicios técnicos y mantenimiento
-Inspecciones, talleres, control de plagas, sanitarios portátiles, extintores, higiene y seguridad, ascensores.
-
-- [R29 — inspecciones certificaciones mantenimiento](04-servicios-tecnicos-y-mantenimiento/r294214
-- [R41 — servicios tecnicos y talleres reparacion](04-servicios-tecnicos-y-mantenimiento/r414356
-- [R43 — control plagas y fumigacion](04-servicios-tecnicos-y-mantenimiento/r434494
-- [R44 — banos quimicos y sanitarios portatiles](04-servicios-tecnicos-y-mantenimiento/r444606
-- [R48 — mantenimiento recarga extintores](04-servicios-tecnicos-y-mantenimiento/r484740
-- [R51 — consultoras higiene seguridad](04-servicios-tecnicos-y-mantenimiento/r514862
-- [R52 — empresas conservadoras ascensores](04-servicios-tecnicos-y-mantenimiento/r524978
+- [R29 — inspecciones, certificaciones y mantenimiento](04-servicios-tecnicos-y-mantenimiento/r29-inspecciones-certificaciones-mantenimiento.md)
+- [R41 — servicios técnicos y talleres de reparación](04-servicios-tecnicos-y-mantenimiento/r41-servicios-tecnicos-y-talleres-reparacion.md)
+- [R43 — control de plagas y fumigación](04-servicios-tecnicos-y-mantenimiento/r43-control-plagas-y-fumigacion.md)
+- [R44 — baños químicos y sanitarios portátiles](04-servicios-tecnicos-y-mantenimiento/r44-banos-quimicos-y-sanitarios-portatiles.md)
+- [R48 — mantenimiento y recarga de extintores](04-servicios-tecnicos-y-mantenimiento/r48-mantenimiento-recarga-extintores.md)
+- [R51 — consultoras de Higiene y Seguridad](04-servicios-tecnicos-y-mantenimiento/r51-consultoras-higiene-seguridad.md)
+- [R52 — empresas conservadoras de ascensores](04-servicios-tecnicos-y-mantenimiento/r52-empresas-conservadoras-ascensores.md)
 
 ## Salud y ciencias de la vida
-Prestaciones médicas, alquiler de equipamiento médico, laboratorios clínicos y veterinarias.
-
-- [R31 — debitos y recupero prestaciones medicas](05-salud-y-ciencias-de-vida/r315228
-- [R47 — alquiler equipamiento medico domiciliario](05-salud-y-ciencias-de-vida/r475354
-- [R50 — laboratorios analisis clinicos](05-salud-y-ciencias-de-vida/r505484
-- [R54 — software veterinarias](05-salud-y-ciencias-de-vida/r545592
-- [R56 — software para residencias geriátricas](05-salud-y-ciencias-de-vida/r565682
+- [R31 — débitos y recupero de prestaciones médicas](05-salud-y-ciencias-de-vida/r31-debitos-y-recupero-prestaciones-medicas.md)
+- [R47 — alquiler de equipamiento médico domiciliario](05-salud-y-ciencias-de-vida/r47-alquiler-equipamiento-medico-domiciliario.md)
+- [R50 — laboratorios de análisis clínicos](05-salud-y-ciencias-de-vida/r50-laboratorios-analisis-clinicos.md)
+- [R54 — software para veterinarias](05-salud-y-ciencias-de-vida/r54-software-veterinarias.md)
+- [R56 — residencias geriátricas](05-salud-y-ciencias-de-vida/r56-software-residencias-geriatricas-argentina.md)
+- [R62 — laboratorios dentales](05-salud-y-ciencias-de-vida/r62-software-laboratorios-dentales-argentina.md)
 
 ## Ambiente, servicios públicos y energía
-Residuos industriales y patogénicos, agua potable y costos energéticos.
-
-- [R26 — rine cumplimiento y valorizacion](06-ambiente-servicios-publicos-y-energia/r265925
-- [R33 — costos electricos y eficiencia](06-ambiente-servicios-publicos-y-energia/r336050
-- [R45 — cooperativas agua potable](06-ambiente-servicios-publicos-y-energia/r456171
-- [R46 — residuos patogenicos trazabilidad](06-ambiente-servicios-publicos-y-energia/r466282
+- [R26 — RINE, cumplimiento y valorización](06-ambiente-servicios-publicos-y-energia/r26-rine-cumplimiento-y-valorizacion.md)
+- [R33 — costos eléctricos y eficiencia](06-ambiente-servicios-publicos-y-energia/r33-costos-electricos-y-eficiencia.md)
+- [R45 — cooperativas de agua potable](06-ambiente-servicios-publicos-y-energia/r45-cooperativas-agua-potable.md)
+- [R46 — residuos patogénicos y trazabilidad](06-ambiente-servicios-publicos-y-energia/r46-residuos-patogenicos-trazabilidad.md)
 
 ## Servicios operativos y profesionales
-Limpieza, consorcios, seguridad privada, lavanderías, funerarias y autoescuelas.
-
-- [R20 — limpieza contable consorcios](07-servicios-operativos-y-profesionales/r206532
-- [R38 — operacion guardias seguridad privada](07-servicios-operativos-y-profesionales/r386648
-- [R39 — lavanderias industriales trazabilidad textil](07-servicios-operativos-y-profesionales/r396780
-- [R40 — servicios funerarios y gestion cementerios](07-servicios-operativos-y-profesionales/r406928
-- [R42 — autoescuelas y academias conduccion](07-servicios-operativos-y-profesionales/r427072
+- [R20 — limpieza contable para consorcios](07-servicios-operativos-y-profesionales/r20-limpieza-contable-consorcios.md)
+- [R38 — operación de guardias y seguridad privada](07-servicios-operativos-y-profesionales/r38-operacion-guardias-seguridad-privada.md)
+- [R39 — lavanderías industriales y trazabilidad textil](07-servicios-operativos-y-profesionales/r39-lavanderias-industriales-trazabilidad-textil.md)
+- [R40 — servicios funerarios y cementerios](07-servicios-operativos-y-profesionales/r40-servicios-funerarios-y-gestion-cementerios.md)
+- [R42 — autoescuelas y academias de conducción](07-servicios-operativos-y-profesionales/r42-autoescuelas-y-academias-conduccion.md)
 
 ## Construcción y seguros
-Adicionales y certificados de obra, siniestros y recupero de pérdidas empresariales.
-
-- [R32 — siniestros y recupero empresarial](08-construccion-y-seguros/r327315
-- [R34 — adicionales certificados claims construccion](08-construccion-y-seguros/r347427
+- [R32 — siniestros y recupero empresarial](08-construccion-y-seguros/r32-siniestros-y-recupero-empresarial.md)
+- [R34 — adicionales, certificados y claims de construcción](08-construccion-y-seguros/r34-adicionales-certificados-claims-construccion.md)
 
 ## Tecnología y datos
-Calidad de datos maestros, catálogos y gobierno de información.
+- [R30 — datos maestros y catálogos](09-tecnologia-y-datos/r30-datos-maestros-y-catalogos.md)
 
-- [R30 — datos maestros y catalogos](09-tecnologia-y-datos/r307649
+## Inmobiliario y administración de alquileres
+- [R55 — administración de alquileres para inmobiliarias](10-inmobiliario-y-administracion-de-alquileres/r55-administracion-alquileres-inmobiliarias-argentina.md)
+
+## Alimentos, gastronomía y catering
+- [R57 — catering, viandas y comedores corporativos](11-alimentos-gastronomia-y-catering/r57-software-catering-viandas-comedores-argentina.md)
+
+## Deportes y clubes
+- [R58 — gestión de clubes deportivos](12-deportes-y-clubes/r58-software-gestion-clubes-deportivos-argentina.md)
+
+## Turismo y viajes
+- [R59 — turismo estudiantil y viajes de egresados](13-turismo-y-viajes/r59-software-turismo-estudiantil-argentina.md)
+
+## Comercio minorista y estacionamientos
+- [R60 — estacionamientos y cocheras](14-comercio-minorista-y-estacionamientos/r60-software-estacionamientos-cocheras-argentina.md)
+
+## Salud visual y ópticas
+- [R61 — software de gestión para ópticas](15-salud-visual-y-opticas/r61-software-gestion-opticas-argentina.md)
+
+## Transporte escolar y movilidad escolar
+- [R64 — software para transporte escolar](16-transporte-escolar-y-movilidad-escolar/r64-software-transporte-escolar-argentina.md)
+
+## Alquileres y equipamiento para eventos
+- [R65 — alquiler de mobiliario y equipamiento para eventos](17-alquileres-y-equipamiento-para-eventos/r65-software-alquiler-equipamiento-eventos-argentina.md)
 
 ## Criterios de lectura
 - El número de ronda es una referencia histórica, no una categoría.
 - Los veredictos NO-GO descartan la formulación estudiada, no necesariamente todo el sector.
-- Las rondas exploratorias no siempre tienen un documento individual.
-- Las versiones ampliadas antiguas que siguen en la raíz de `docs/` se conservan como material histórico hasta consolidarlas; no se eliminan ni se consideran automáticamente duplicados.
-
-
-## Inmobiliario y administración de alquileres
-Inmobiliarias y operadores que administran contratos de alquiler, cobranzas, liquidaciones y mantenimiento de propiedades.
-
-- [R55 — administración de alquileres para inmobiliarias en Argentina](10-inmobiliario-y-administracion-de-alquileres/r558358
-
-
-## Alimentos, gastronomía y catering
-Empresas de viandas, catering recurrente y comedores corporativos/institucionales.
-
-- [R57 — software para catering, viandas y comedores corporativos en Argentina](11-alimentos-gastronomia-y-catering/r578657
-
-
-## Deportes y clubes
-Clubes de barrio, asociaciones deportivas amateur, academias y complejos deportivos.
-
-- [R58 — software de gestión para clubes deportivos en Argentina](12-deportes-y-clubes/r588936
-
-
-## Turismo y viajes
-Operadores de turismo estudiantil, agencias de viajes grupales y organización de contingentes.
-
-- [R59 — software para operadores de turismo estudiantil y viajes de egresados en Argentina](13-turismo-y-viajes/r599194
-
-
-## Comercio minorista y estacionamientos
-Operadores de playas de estacionamiento, cocheras comerciales y garages.
-
-- [R60 — software de gestión para playas de estacionamiento y cocheras en Argentina](14-comercio-minorista-y-estacionamientos/r609471
-
-
-## Salud y ciencias de vida
-Laboratorios dentales y protésicos, gestión de órdenes, producción, trazabilidad, materiales y relación con odontólogos.
-
-- [R62 — software para laboratorios dentales en Argentina](05-salud-y-ciencias-de-vida/r629802
-
-
-## Salud visual y ópticas
-Ópticas independientes y cadenas; recetas, laboratorio, obras sociales, stock y gestión comercial.
-
-- [R61 — software de gestión para ópticas en Argentina](15-salud-visual-y-opticas/r6110066
-
-
-## Logística, transporte y distribución especializada
-Distribución de GLP envasado, control de envases retornables y reparto.
-
-- [R63 — software para distribuidoras de gas envasado en Argentina](02-logistica-transporte-y-agro/r6310320
-
-
-## Transporte escolar y movilidad escolar
-Empresas de transporte escolar, operadores de combis, colegios y prestadores institucionales.
-
-- [R64 — software para empresas de transporte escolar en Argentina](16-transporte-escolar-y-movilidad-escolar/r6410613
+- Las rondas exploratorias iniciales pueden no tener una ficha individual.
+- Las fichas permanecen en su rubro principal; no se duplican para forzar una clasificación.
