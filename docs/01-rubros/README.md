@@ -139,3 +139,9 @@ Laboratorios dentales y protésicos, gestión de órdenes, producción, trazabil
 Ópticas independientes y cadenas; recetas, laboratorio, obras sociales, stock y gestión comercial.
 
 - [R64 — software de gestión para ópticas en Argentina](15-salud-visual-y-opticas/r64-software-gestion-opticas-argentina.md)
+
+
+## Logística, transporte y distribución especializada
+Distribución de GLP envasado, control de envases retornables y reparto.
+
+- [R66 — software para distribuidoras de gas envasado en Argentina](02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md)
