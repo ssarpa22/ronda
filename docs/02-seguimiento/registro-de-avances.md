@@ -1363,10 +1363,10 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y claims son declaraciones de proveedores, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R61 — software para distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/R59-software-distribuidoras-gas-envasado-argentina.md).
+**Documento:** [R63 — software para distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r63-software-distribuidoras-gas-envasado-argentina.md).
 
 
-## 2026-11-29 — R61: software para empresas de transporte escolar en Argentina
+## 2026-11-29 — R64: software para empresas de transporte escolar en Argentina
 
 **Pregunta:** ¿existe una brecha operativa repetida, desatendida y con presupuesto para un nuevo software dirigido a transportistas escolares independientes y empresas con flotas y rutas recurrentes?
 
@@ -1382,7 +1382,7 @@ Se abrió una carpeta separada en `docs/oportunidades/agenda-docente-institucion
 
 **Límites:** investigación secundaria; sin entrevistas, contactos, demos, pruebas, pilotos, clientes ni pagos. Los precios y funciones son declaraciones de proveedores, no ventas verificadas. La auditoría AGCBA se limita a una muestra de contrataciones públicas de CABA. No se estimaron TAM, MRR, ROI ni ahorros.
 
-**Documento:** [R61 — software para empresas de transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/R59-software-transporte-escolar-argentina.md).
+**Documento:** [R64 — software para empresas de transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/r64-software-transporte-escolar-argentina.md).
 
 
 ## 2026-11-29 — R65: alquiler de mobiliario y equipamiento para eventos
