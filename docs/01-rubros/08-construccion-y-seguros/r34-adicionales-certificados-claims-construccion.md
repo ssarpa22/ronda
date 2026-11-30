@@ -1,4 +1,4 @@
-# Ronda 36 — adicionales, certificados de avance y reclamos contractuales en construcción argentina
+# Ronda 34 — adicionales, certificados de avance y reclamos contractuales en construcción argentina
 
 **Fecha:** 2026-11-29  
 **Decisión:** NO-GO para SaaS genérico de certificados, adicionales, gestión de obra o claims.  
