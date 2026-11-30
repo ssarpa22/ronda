@@ -2,7 +2,7 @@
 
 **Corte:** 2026-11-29 · **Estado:** investigación secundaria · **Vertical aprobada:** ninguna · **Desarrollo:** bloqueado.
 
-**Último avance:** R66 — software para distribuidoras de gas envasado (NO-GO).
+**Último avance:** R67 — software para empresas de transporte escolar (NO-GO).
 
 ## Decisiones vigentes
 
@@ -354,3 +354,9 @@ Documento: [R60 — gestión de clubes deportivos](../01-rubros/12-deportes-y-cl
 R66 evaluó software para distribuidoras argentinas de gas envasado. El RNIGLP, según informe de Jefatura de Gabinete ante Diputados, registra 376 distribuidores de envases de hasta 45 kg; el dato identifica un universo regulado, no compradores SaaS activos. Se identificaron AppDeliveryGas (plan gratuito para un vehículo y plan Empresa a cotizar), Reparto.cloud (planes publicados de ARS 39.999 a 99.999/mes), Adiasoft, XpertoGas y ERPgas. La cobertura pública incluye pedidos, rutas, envases retornables, cobranza, caja, apps de choferes y reportes. Adiasoft aclara que su facturación configurada para Argentina aún no emite comprobantes fiscales ARCA. No se encontró una brecha residual repetida y pagable que permita justificar otro sistema integral.
 
 **Decisión:** NO-GO. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y claims son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R66 — distribuidoras de gas envasado](../01-rubros/02-logistica-transporte-y-agro/r66-software-distribuidoras-gas-envasado-argentina.md).
+
+
+## Última investigación: R67
+R67 evaluó software para empresas argentinas de transporte escolar. La Provincia de Buenos Aires mantiene un marco de habilitación y fiscalización de estos servicios. La AGCBA auditó el circuito porteño de 2024 y observó debilidades documentales y de trazabilidad en una muestra de contrataciones públicas; estos hallazgos no representan a todos los operadores privados. Se identificaron Tu Combi (ARS 99.900–599.900+/mes según flota), CombiGo (ARS 87.000–250.000/mes según flota), miRuta School (ARS 79.000–115.000/mes), ServisX, Busbanz y GeoEscolar. Los productos cubren rutas, alumnos, conductores, seguimiento, asistencia, avisos, pagos y documentación en distintos grados.
+
+**Decisión:** NO-GO para otro SaaS integral. No se encontró una brecha residual repetida y con presupuesto verificable frente a la cobertura de competidores directos. Investigación secundaria sin entrevistas, pruebas, pilotos ni pagos propios. Los precios y funcionalidades son declaraciones comerciales, no ventas verificadas. No se estimaron TAM, MRR, ROI ni ahorros. Documento: [R67 — transporte escolar](../01-rubros/16-transporte-escolar-y-movilidad-escolar/r67-software-transporte-escolar-argentina.md).
